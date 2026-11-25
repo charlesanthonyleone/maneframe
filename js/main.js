@@ -9,11 +9,12 @@ import { initAdSense, sponsorFor } from './ads.js';
 import { chBadge, href, tierChip, factChip, itemByRef, api, getj, post, deviceId } from './ui.js';
 import { badge } from './art.js';
 import { initTV } from './tvmode.js';
+import * as Achv from './achv.js';
 
 const VIEWS = {
   home: () => import('./v-home.js'), guide: () => import('./v-guide.js'), channel: () => import('./v-channel.js'), browse: () => import('./v-browse.js'), t: () => import('./v-title.js'), series: () => import('./v-title.js'),
   eras: () => import('./v-eras.js'), vault: () => import('./v-vault.js'), ranks: () => import('./v-vault.js'), live: () => import('./v-social.js'), parties: () => import('./v-social.js'), party: () => import('./v-social.js'),
-  premiere: () => import('./v-social.js'), vote: () => import('./v-social.js'), admin: () => import('./v-admin.js'), legal: () => import('./v-legal.js'), account: () => import('./v-vault.js')
+  premiere: () => import('./v-social.js'), vote: () => import('./v-social.js'), admin: () => import('./v-admin.js'), worlds: () => import('./v-collect.js'), world: () => import('./v-collect.js'), franchise: () => import('./v-collect.js'), person: () => import('./v-collect.js'), trophies: () => import('./v-collect.js'), legal: () => import('./v-legal.js'), account: () => import('./v-vault.js')
 };
 const ALIAS = { c: 'channel', guide: 'home', live: 'home', eras: 'browse' };
 let cleanup = null, curRoute = 'home', chs = [];
@@ -22,13 +23,13 @@ export const ctx = { Player, route: () => curRoute };
 boot().catch(e => { console.error(e); document.getElementById('view').innerHTML = `<div class="empty panel"><h2>ManeFrame could not start</h2><p>${esc(e.message)}</p></div>`; });
 
 async function boot() {
-  await loadAll(); await loadThemes(D.brand.apiOrigin || '');
+  await loadAll(); await Achv.loadWorlds(); Achv.init(); await loadThemes(D.brand.apiOrigin || '');
   document.title = `${D.brand.name}: ${D.brand.tagline}`;
   const th = await resolveInitial(D.brand); startSky($('#sky')); applyTheme(th);
   $$('[data-brand=wordmark]').forEach(e => e.innerHTML = `${esc(D.brand.nameParts[0])}<b>${esc(D.brand.nameParts[1])}</b>`);
   await syncClock(); initAdSense();
   chs = visibleChannels(theme());
-  Player.init(); buildHeader(); buildStrip(); buildChat(); initTV(); wire(); buildFoot();
+  Player.init(); buildHeader(); buildStrip(); buildChat(); initTV(); wire(); initHomeDock(); buildFoot();
   addEventListener('hashchange', route); await route();
   const last = store.get('mf.last', null); const start = chs.find(c => c.id === last) || chs.find(c => c.id === 'classics') || chs[0];
   Player.tune(start.id, { silent: true });
@@ -39,12 +40,27 @@ async function boot() {
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/sw.js').catch(() => { });
 }
 
+
+/* ---------- keep the picture docked while the TV page is scrolled into the guide ---------- */
+let homeDockOn = false;
+function undockHome() { const H = document.documentElement; H.classList.remove('dockit'); $('#frspace')?.remove(); homeDockOn = false; }
+function initHomeDock() {
+  if (!$('#dockbg')) { const d = document.createElement('div'); d.id = 'dockbg'; d.setAttribute('aria-hidden', 'true'); document.body.appendChild(d); }
+  const dockLink = $('#screen .dockbar a'); if (dockLink) dockLink.addEventListener('click', (e) => { if (curRoute === 'home') { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); } });
+  let tick = false; const run = () => { tick = false; if (curRoute !== 'home') { if (homeDockOn) undockHome(); return; } const f = $('#tv .frame'); if (!f) return; const hdr = $('#top')?.offsetHeight || 64; const anchor = homeDockOn ? $('#frspace') : f; if (!anchor) return; const r = anchor.getBoundingClientRect();
+    if (!homeDockOn && r.bottom < hdr + 8) { const sp = document.createElement('div'); sp.id = 'frspace'; sp.style.height = f.offsetHeight + 'px'; f.before(sp); document.documentElement.classList.add('dockit'); homeDockOn = true; }
+    else if (homeDockOn && r.bottom > hdr + 110) undockHome(); };
+  const kick = () => { if (!tick) { tick = true; requestAnimationFrame(run); } };
+  addEventListener('scroll', kick, { passive: true }); addEventListener('resize', () => { if (homeDockOn) undockHome(); kick(); });
+}
+
 /* ---------- router ---------- */
 function parse() { const h = location.hash.replace(/^#/, '') || '/'; const [path, qs] = h.split('?'); const seg = path.split('/').filter(Boolean).map(decodeURIComponent); return { name: seg[0] || 'home', args: seg.slice(1), q: Object.fromEntries(new URLSearchParams(qs || '')) }; }
 async function route() {
   let { name, args, q } = parse(); if (name === 'eras') { q = { ...q }; if (args[0]) q.era = args[0]; } const view = $('#view'); curRoute = VIEWS[ALIAS[name] || name] ? (ALIAS[name] || name) : 'home';
+  if (homeDockOn) undockHome();
   if (cleanup) { try { cleanup(); } catch { } cleanup = null; }
-  $('#shell').dataset.route = curRoute === 'home' ? 'home' : curRoute; $$('#nav [data-r]').forEach(a => a.classList.toggle('on', a.dataset.r === curRoute || (curRoute === 't' && a.dataset.r === 'browse') || false)); $('#acct').classList.toggle('on', ['vault', 'ranks', 'parties', 'party', 'vote', 'account'].includes(curRoute));
+  $('#shell').dataset.route = curRoute === 'home' ? 'home' : curRoute; $$('#nav [data-r]').forEach(a => a.classList.toggle('on', a.dataset.r === curRoute || (['t', 'worlds', 'world', 'franchise', 'person'].includes(curRoute) && a.dataset.r === 'browse') || false)); $('#acct').classList.toggle('on', ['vault', 'ranks', 'parties', 'party', 'vote', 'account', 'trophies'].includes(curRoute));
   document.documentElement.classList.remove('chatopen'); $('#nav').classList.remove('open'); $('#burger').setAttribute('aria-expanded', 'false'); closeDD();
   view.innerHTML = `<div class="vload"><span class="spin"></span></div>`; view.className = 'v-' + curRoute;
   try { const mod = await VIEWS[curRoute](); view.innerHTML = ''; cleanup = (await (mod[curRoute] || mod.render)(view, args, q, ctx)) || null; }

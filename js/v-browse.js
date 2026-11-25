@@ -1,5 +1,6 @@
 // Catalogue: cinematic showcase carousel, New Releases, Top Hits, genre rows, then filters + the full grid.
-import { $, $$, esc, debounce, store, etDate, fmtD } from './util.js';
+import { collectionsSection } from './v-collect.js';
+import { $, $$, esc, debounce, store, etDate, fmtD, fmtT } from './util.js';
 import { D, channelOf, visibleChannels } from './data.js';
 import * as vault from './vault.js';
 import { card, rail, head, empty, poster, synopsis, href, getj } from './ui.js';
@@ -16,7 +17,7 @@ function heroSlides(all) {
   const out = []; const used = new Set();
   const prem = (D.premieres || []).slice().sort((a, b) => a.date.localeCompare(b.date)).find(p => new Date(`${p.date}T${p.time}:00-05:00`).getTime() > now());
   const pit = prem && D.byId.get(prem.item);
-  if (pit) { out.push({ it: pit, kick: `Live premiere · ${fmtD(new Date(`${prem.date}T${prem.time}:00-05:00`).getTime())}, ${prem.time.replace(/^0/, '')} ET`, text: prem.blurb, cta: ['Details & reminder', `#/premiere/${prem.id}`] }); used.add(pit.id); }
+  if (pit) { out.push({ it: pit, kick: `Live premiere · ${fmtD(new Date(`${prem.date}T${prem.time}:00-05:00`).getTime())}, ${fmtT(new Date(`${prem.date}T${prem.time}:00-05:00`).getTime())} ET`, text: prem.blurb, cta: ['Details & reminder', `#/premiere/${prem.id}`] }); used.add(pit.id); }
   const pool = all.filter(i => i.kind === 'video' && i.dur >= 2400 && i.thumb && (i.desc || '').length >= 80 && !used.has(i.id));
   const fresh = pool.filter(i => (i.added || '') >= '2026-11-20').sort((a, b) => seedScore(b) - seedScore(a));
   const pd30 = pool.filter(i => i.year === 1930 && i.tier === 'verified').sort((a, b) => seedScore(b) - seedScore(a));
@@ -68,7 +69,9 @@ export async function browse(el, args, q0) {
     const pd = vids.filter(i => i.year === 1930 && i.tier === 'verified' && i.thumb).sort((a, b) => seedScore(b) - seedScore(a)).slice(0, 16);
     const C = D.coming; const days = C ? daysTo(C.at) : 0;
     const nr = `<section class="rail sec-new"><div class="rh"><h2>New Releases</h2><span class="rs">Newly streamable, and titles that just entered the public domain</span></div>
-      ${fresh.length ? `<div class="subh">New on ${esc(D.brand.name)}</div><div class="rr">${fresh.map(i => card(i, { cls: 'isnew' })).join('')}</div>` : ''}
+      ${fresh.length ? `<div class="subh">New on ${esc(D.brand.name)}</div><div class="rr">${fresh.map(i => card(i, { cls: 'isnew' })).join('')}</div>` : ''}</section>`;
+
+    const pdsec = `<section class="rail sec-pd"><div class="rh"><h2>New to the public domain</h2><span class="rs">Works whose copyright just expired</span></div>
       ${pd.length ? `<div class="subh">Entered the public domain on January 1, 2026 <small>(works first published in 1930)</small></div><div class="rr">${pd.map(i => card(i)).join('')}</div>` : ''}
       ${C ? `<div class="pdday panel orn"><div class="pdl"><div class="lbl">Coming ${days ? `in ${days} day${days === 1 ? '' : 's'}` : 'now'} · Jan 1, 2027</div><h3>${esc(C.headline)}</h3><p>${esc(C.blurb)}</p></div><ul class="pdc">${C.titles.map(t => `<li><b>${esc(t.t)}</b> <span>${t.y}</span><small>${esc(t.n)}</small></li>`).join('')}</ul><p class="dim pdn">${esc(C.caveat)} Source: <a href="${esc(C.source.url)}" target="_blank" rel="noopener">${esc(C.source.name)}</a>.</p></div>` : ''}</section>`;
     let plays = {}; try { const r = await getj('/api/plays'); (r.top || []).forEach(([id, n]) => plays[id] = n); } catch { }
@@ -78,7 +81,7 @@ export async function browse(el, args, q0) {
     const genres = chs.map(c => ({ c, list: all.filter(i => (i.ch === c.id || (i.also || []).includes(c.id)) && i.kind === 'video' && i.dur >= 120 && i.thumb) })).filter(g => g.list.length >= 8).sort((a, b) => b.list.length - a.list.length).slice(0, 10)
       .map(({ c, list }) => rail(c.name, list.sort((a, b) => score(b) - score(a)).slice(0, 18).map(i => card(i, { showCh: false })), { sub: esc(c.tagline), more: `#/browse?ch=${c.id}` })).join('');
     const cont = vault.continueList(12); const ct = rail('Continue watching', cont.map(x => card(x.item)), { sub: 'Pick up where you left off' });
-    $('#bshow').innerHTML = ct + nr + th + `<div class="rh gh"><h2>Browse by genre</h2></div>` + genres;
+    $('#bshow').innerHTML = ct + nr + th + pdsec + collectionsSection() + `<div class="rh gh"><h2>Browse by genre</h2></div>` + genres;
   };
 
   /* ---- filters + grid ---- */

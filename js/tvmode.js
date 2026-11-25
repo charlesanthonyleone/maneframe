@@ -25,7 +25,9 @@ function move(dir) {
   if (dir === 'ArrowDown' || dir === 'ArrowUp') { scrollBy({ top: dir === 'ArrowDown' ? innerHeight * .6 : -innerHeight * .6, behavior: 'smooth' }); return true; }
   return false;
 }
+let skipReveal = false;
 function reveal(e) {
+  if (skipReveal) return;
   const r = e.getBoundingClientRect(); const pad = 140;
   if (r.top < 90 + 20 || r.bottom > innerHeight - pad) e.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'smooth' });
   const sc = e.closest('.rail,.hrow,#srow,[data-scroll],.row'); if (sc && sc.scrollWidth > sc.clientWidth) { const x = e.offsetLeft - sc.clientWidth / 2 + e.clientWidth / 2; sc.scrollTo({ left: Math.max(0, x), behavior: 'smooth' }); }
@@ -45,8 +47,8 @@ export function initTV() {
   if (!store.get('mf.tvinit', false)) { store.set('mf.tvinit', true); store.set('mf.nochat', true); }
   document.documentElement.classList.add('nochat');
   const hint = document.createElement('div'); hint.id = 'tvhint';
-  hint.innerHTML = '<span><kbd>▲▼◀▶</kbd>Move</span><span><kbd>OK</kbd>Select</span><span><kbd>⏯</kbd>Mute / pause</span><span><kbd>≡</kbd>Chat</span><span><kbd>Back</kbd>Back</span>';
-  document.body.appendChild(hint); setTimeout(() => hint.classList.add('hide'), 12000);
+  hint.innerHTML = '<span><kbd>▲▼◀▶</kbd>Move</span><span><kbd>OK</kbd>Select</span><span><kbd>⏯</kbd>Mute / pause</span><span><kbd>≡</kbd>Chat</span><span><kbd>⟲</kbd>Back</span>';
+  ($('#strip') || document.body).after(hint); setTimeout(() => hint.classList.add('hide'), 20000);
   addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key; const inField = e.target.closest?.('input,textarea,select');
     if (k.startsWith('Arrow')) {
@@ -64,7 +66,7 @@ export function initTV() {
     else if (k === 'Escape' || k === 'GoBack' || k === 'BrowserBack' || k === 'Backspace') { if (backNav()) e.preventDefault(); }
   }, true);
   const pick = () => { const home = (location.hash || '#/') === '#/' || location.hash === ''; const order = home ? ['#tune', '.sc.on', '#main .btn'] : ['#main .mh-slide.on .btn[data-w]', '#main .tmain .btn', '#main .btn:not(.ghost)', '#main a.card', '#main button']; for (const q of order) { const e = $(q); if (e && vis(e)) return e; } return null; };
-  const settle = () => { let n = 0; const t = setInterval(() => { n++; const ae = document.activeElement; if (ae && ae !== document.body && vis(ae) && !ae.closest('#top')) { clearInterval(t); return; } const p = pick(); if (p) { p.focus({ preventScroll: true }); clearInterval(t); } else if (n > 14) clearInterval(t); }, 450); };
+  const settle = () => { let n = 0; const t = setInterval(() => { n++; const ae = document.activeElement; if (ae && ae !== document.body && vis(ae) && !ae.closest('#top')) { clearInterval(t); return; } const p = pick(); if (p) { skipReveal = true; p.focus({ preventScroll: true }); skipReveal = false; clearInterval(t); } else if (n > 14) clearInterval(t); }, 450); };
   addEventListener('hashchange', settle); settle();
   addEventListener('focusin', (e) => { if (e.target && e.target !== document.body) reveal(e.target); });
 }

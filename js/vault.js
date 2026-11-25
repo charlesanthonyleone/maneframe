@@ -5,10 +5,14 @@ const toast = (...a) => { if (!location.hash.startsWith('#/admin')) _toast(...a)
 import { D } from './data.js';
 import { now } from './lineup.js';
 const KEY = 'mf.vault.v1';
-const blank = () => ({ v: 1, created: Date.now(), handle: null, xp: 0, secs: 0, watch: {}, collected: [], collections: {}, ach: {}, streak: { last: null, count: 0, best: 0 }, today: { d: null, sec: 0 }, channels: {}, claimed: {}, voted: 0, parties: 0, prefs: { hostVoice: false, rankOptIn: false } });
+const blank = () => ({ v: 1, created: Date.now(), handle: null, xp: 0, secs: 0, watch: {}, collected: [], collections: {}, ach: {}, streak: { last: null, count: 0, best: 0 }, today: { d: null, sec: 0 }, channels: {}, claimed: {}, trophies: {}, voted: 0, parties: 0, prefs: { hostVoice: false, rankOptIn: false } });
 let S = Object.assign(blank(), store.get(KEY, {}));
 const save = () => { store.set(KEY, S); emit('vault', S); };
 export const vault = () => S;
+let _hook = null; export const onProgress = (f) => { _hook = f; };
+export const grantXP = (n) => { S.xp += n; checkRewards(); };
+export const persist = () => save();
+export const trophies = () => (S.trophies ||= {});
 export const LEVELS = [0, 100, 250, 450, 700, 1000, 1400, 1900, 2500, 3300, 4200];
 export const REWARDS = [
   { id: 'lv2', at: 2, kind: 'level', name: 'Bronze Crest frame', blurb: 'A bronze crest frame around your Vault card.' },
@@ -24,12 +28,13 @@ export const REWARDS = [
 ];
 export const level = (xp = S.xp) => { let l = 1; LEVELS.forEach((t, i) => { if (xp >= t) l = i + 1; }); return Math.min(l, LEVELS.length); };
 export const levelProgress = (xp = S.xp) => { const l = level(xp); const a = LEVELS[l - 1], b = LEVELS[l] ?? a + 1000; return { level: l, into: xp - a, need: b - a, pct: Math.min(1, (xp - a) / (b - a)) }; };
+const started = () => Object.values(S.watch).filter(w => w.sec >= 60 || w.done).length;
 const ACH = [
-  ['first', 'First Light', 'Watch your first title.', () => Object.keys(S.watch).length >= 1],
-  ['ten', 'Regular', 'Watch 10 different titles.', () => Object.keys(S.watch).length >= 10],
-  ['fifty', 'Connoisseur', 'Watch 50 different titles.', () => Object.keys(S.watch).length >= 50],
+  ['first', 'First Light', 'Watch your first title.', () => started() >= 1],
+  ['ten', 'Regular', 'Watch 10 different titles.', () => started() >= 10],
+  ['fifty', 'Connoisseur', 'Watch 50 different titles.', () => started() >= 50],
   ['finish5', 'Finisher', 'Finish 5 titles.', () => done().length >= 5],
-  ['finish25', 'Completionist', 'Finish 25 titles.', () => done().length >= 25],
+  ['finish25', 'Binge Finisher', 'Finish 25 titles.', () => done().length >= 25],
   ['hours10', 'Ten Hours', 'Watch for ten hours.', () => S.secs >= 36000],
   ['series', 'Box Set', 'Finish every episode of a series (3+ episodes).', () => seriesDone().length >= 1],
   ['eras', 'Time Traveller', 'Watch titles from 5 different decades.', () => new Set(done(true).map(i => i.era).filter(Boolean)).size >= 5],
@@ -61,7 +66,7 @@ export function track(itemId, sec, { pos, live = false, ch = null } = {}) {
   const d = etDate(now()); if (S.today.d !== d) S.today = { d, sec: 0 }; S.today.sec += sec; if (S.today.sec >= 300) bumpStreak(d);
   if (ch) S.channels[ch] = S.channels[ch] || Date.now();
   const hr = new Date(now()).toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hour12: false }); if (+hr % 24 < 5 && S.today.sec > 120 && !S.ach.__owl) S.ach.__owl = Date.now();
-  if (!w.done && (w.sec >= it.dur * .9 || (pos != null && pos >= it.dur * .93 && w.sec >= it.dur * .5))) { w.done = true; award(50); toast(`Finished “${it.title.slice(0, 40)}”  +50 XP`); emit('finished', it); }
+  if (!w.done && (w.sec >= it.dur * .9 || (pos != null && pos >= it.dur * .9 && w.sec >= it.dur * .4))) { w.done = true; award(50); toast(`Finished “${it.title.slice(0, 40)}”  +50 XP`); emit('finished', it); save(); setTimeout(() => _hook && _hook(), 1500); }
   else if (Math.floor(w.sec / 60) !== Math.floor((w.sec - sec) / 60)) award(2);
   if (Math.floor(S.secs) % 15 === 0) { checkAch(); checkRewards(); }
   if (Math.floor(S.secs) % 5 === 0) save();
@@ -70,7 +75,7 @@ export const visitChannel = (ch) => { if (!S.channels[ch]) { S.channels[ch] = Da
 export const progress = (id) => S.watch[id] || null;
 export function continueList(limit = 12) { return Object.entries(S.watch).filter(([, w]) => !w.done && w.pos > 20 && w.sec >= 60 && w.pos < (w.dur || 1e9) * .93).sort((a, b) => b[1].last - a[1].last).slice(0, limit).map(([id, w]) => ({ item: D.byId.get(id), w })).filter(x => x.item); }
 export const setPos = (id, pos, dur) => { const w = (S.watch[id] ||= { sec: 0, pos: 0, dur, done: false, last: 0 }); w.pos = pos; w.last = Date.now(); save(); };
-export const markWatched = (id, v = true) => { const it = D.byId.get(id); const w = (S.watch[id] ||= { sec: 0, pos: 0, dur: it?.dur || 0, done: false, last: Date.now() }); const was = w.done; w.done = v; if (v && !was) award(50); save(); checkAch(); };
+export const markWatched = (id, v = true) => { const it = D.byId.get(id); const w = (S.watch[id] ||= { sec: 0, pos: 0, dur: it?.dur || 0, done: false, last: Date.now() }); const was = w.done; w.done = v; if (v && !was) award(50); save(); checkAch(); _hook && _hook(); };
 export const isCollected = (id) => S.collected.includes(id);
 export function collect(id) { if (isCollected(id)) S.collected = S.collected.filter(x => x !== id); else { S.collected.push(id); award(5); toast('Collected into your Vault'); } checkAch(); save(); return isCollected(id); }
 export function addToCollection(name, id) { const c = (S.collections[name] ||= []); if (!c.includes(id)) c.push(id); checkAch(); save(); }

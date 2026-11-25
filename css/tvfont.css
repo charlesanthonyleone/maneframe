@@ -184,3 +184,51 @@ html.tv .card.isnew .cth::after{font-size:16px}
 html.tv .pdday h3{font-size:36px}
 html.tv .pdc small{font-size:16px}
 html.tv .pdn{font-size:16px}
+html.tv .wc-ic{font-size:34px}
+html.tv .wc-b b{font-size:27px}
+html.tv .wc-b small{font-size:17px}
+html.tv .wc-m{font-size:16px}
+html.tv .wc-soon{font-size:16px}
+html.tv .pc-av{font-size:20px}
+html.tv .pc-b b{font-size:19px}
+html.tv .pc-b small{font-size:16px}
+html.tv .pc-m{font-size:16px}
+html.tv .ch-ring small{font-size:20px}
+html.tv .ch-prog b{font-size:20px}
+html.tv .ch-prog span{font-size:16px}
+html.tv .fcard b{font-size:23px}
+html.tv .fcard small{font-size:16px}
+html.tv .fcard span{font-size:16px}
+html.tv .ep-n{font-size:18px}
+html.tv .ep-b b{font-size:20px}
+html.tv .ep-b small{font-size:16px}
+html.tv .ep-s{font-size:17px}
+html.tv .tc-ic{font-size:26px}
+html.tv .tcase:not(.on) .tc-ic{font-size:21px}
+html.tv .tc-tx b{font-size:19px}
+html.tv .tc-tx small{font-size:16px}
+html.tv .tc-tx em{font-size:16px}
+html.tv .tc-t{font-size:16px}
+html.tv .tcount i{font-size:29px}
+html.tv .tcount b{font-size:29px}
+html.tv .tcount small{font-size:16px}
+html.tv .cn-ic{font-size:26px}
+html.tv .canon b{font-size:19px}
+html.tv .canon small{font-size:16px}
+html.tv .ladder span{font-size:29px}
+html.tv .ladder em{font-size:16px}
+html.tv .tmo{font-size:18px}
+html.tv .tmo em{font-size:16px}
+html.tv .tmc span{font-size:26px}
+html.tv .tmc small{font-size:16px}
+html.tv .tt-ic{font-size:34px}
+html.tv .tt-tx small{font-size:16px}
+html.tv .tt-tx b{font-size:26px}
+html.tv .tt-tx em{font-size:16px}
+html.tv .tt-xp{font-size:17px}
+html.tv .ch-ring{font-size:29px}
+html.tv html.dockit #tv .frame .dockbar{font-size:16px}
+html.tv html.dockit #tv .frame .dockbar a{font-size:16px}
+html.tv #trophyToast .tt-ic{font-size:26px}
+html.tv #trophyToast .tt-tx b{font-size:23px}
+html.tv .ch-ring small{font-size:21px}

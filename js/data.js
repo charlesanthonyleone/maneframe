@@ -8,6 +8,7 @@ export async function loadAll() {
   for (const i of D.items) { D.byId.set(i.id, i); if (i.slug) D.bySlug.set(i.slug, i); }
   for (const i of cat.items) if (i.series) { const k = i.series; if (!D.series.has(k)) D.series.set(k, []); D.series.get(k).push(i); }
   try { const tm = await jget('/data/thumbs/index.json'); D.thumbs = new Set(tm); for (const i of D.items) if (D.thumbs.has(i.id)) { i.rawThumb = i.thumb; i.thumb = `/data/thumbs/${encodeURIComponent(i.id)}.jpg`; } } catch { D.thumbs = new Set(); }
+  try { const dk = await jget('/data/thumbs/dark.json'); for (const id of dk) { const it = D.byId.get(id); if (it) { it.darkThumb = true; it.thumb = ''; } } } catch { }
   try { D.coming = await jget('/data/coming.json'); D.premieres = (await jget('/data/premieres.json')).premieres; } catch { }
   return D;
 }

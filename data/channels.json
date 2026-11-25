@@ -17,7 +17,9 @@
    "comedy",
    "music"
   ],
-  "limited": true
+  "limited": true,
+  "hidden": false,
+  "videoHours": 8.5
  },
  {
   "id": "music",
@@ -31,7 +33,10 @@
    "style": "dj"
   },
   "order": 1,
-  "nights": []
+  "nights": [],
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.2
  },
  {
   "id": "comedy",
@@ -45,7 +50,9 @@
    "style": "showman"
   },
   "order": 2,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 10.9
  },
  {
   "id": "scifi",
@@ -59,7 +66,9 @@
    "style": "showman"
   },
   "order": 3,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 21.3
  },
  {
   "id": "classics",
@@ -89,7 +98,10 @@
     "from_h": 20,
     "to_h": 24
    }
-  ]
+  ],
+  "hidden": false,
+  "limited": true,
+  "videoHours": 7.8
  },
  {
   "id": "nature",
@@ -103,7 +115,9 @@
    "style": "historian"
   },
   "order": 5,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 26.0
  },
  {
   "id": "space",
@@ -126,7 +140,9 @@
     "from_h": 20,
     "to_h": 24
    }
-  ]
+  ],
+  "hidden": false,
+  "videoHours": 16.2
  },
  {
   "id": "americana",
@@ -140,7 +156,10 @@
    "style": "historian"
   },
   "order": 7,
-  "nights": []
+  "nights": [],
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "atlas",
@@ -160,7 +179,10 @@
    "americana",
    "rails"
   ],
-  "kind": "gallery"
+  "kind": "gallery",
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "flight",
@@ -180,7 +202,10 @@
    "war",
    "americana"
   ],
-  "kind": "gallery"
+  "kind": "gallery",
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "wild",
@@ -199,7 +224,10 @@
    "nature",
    "farm"
   ],
-  "kind": "gallery"
+  "kind": "gallery",
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "poster",
@@ -219,7 +247,10 @@
    "americana",
    "health"
   ],
-  "kind": "gallery"
+  "kind": "gallery",
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "botanica",
@@ -239,7 +270,10 @@
    "farm",
    "health"
   ],
-  "kind": "gallery"
+  "kind": "gallery",
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "farm",
@@ -253,7 +287,9 @@
    "style": "historian"
   },
   "order": 13,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 13.7
  },
  {
   "id": "harbor",
@@ -267,7 +303,10 @@
    "style": "historian"
   },
   "order": 14,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "limited": true,
+  "videoHours": 6.5
  },
  {
   "id": "rails",
@@ -281,7 +320,9 @@
    "style": "historian"
   },
   "order": 15,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 28.9
  },
  {
   "id": "war",
@@ -295,7 +336,9 @@
    "style": "historian"
   },
   "order": 16,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 38.5
  },
  {
   "id": "news",
@@ -309,7 +352,10 @@
    "style": "historian"
   },
   "order": 17,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "limited": true,
+  "videoHours": 9.5
  },
  {
   "id": "health",
@@ -323,7 +369,10 @@
    "style": "historian"
   },
   "order": 18,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "limited": true,
+  "videoHours": 5.6
  },
  {
   "id": "firehouse",
@@ -337,7 +386,9 @@
    "style": "historian"
   },
   "order": 19,
-  "nights": []
+  "nights": [],
+  "hidden": false,
+  "videoHours": 14.1
  },
  {
   "id": "sports",
@@ -355,7 +406,10 @@
   "borrow": [
    "americana",
    "news"
-  ]
+  ],
+  "hidden": false,
+  "limited": true,
+  "videoHours": 4.5
  },
  {
   "id": "archives",
@@ -375,7 +429,9 @@
    "space",
    "news"
   ],
-  "limited": true
+  "limited": true,
+  "hidden": false,
+  "videoHours": 8.9
  },
  {
   "id": "nightmare",
@@ -398,7 +454,9 @@
     "from_h": 22,
     "to_h": 30
    }
-  ]
+  ],
+  "hidden": false,
+  "videoHours": 12.3
  },
  {
   "id": "cult",
@@ -417,7 +475,9 @@
    "nightmare",
    "scifi"
   ],
-  "hidden": true
+  "hidden": true,
+  "limited": true,
+  "videoHours": 0.0
  },
  {
   "id": "spirituality",
@@ -436,7 +496,9 @@
    "theology",
    "nightmare"
   ],
-  "limited": true
+  "limited": true,
+  "hidden": false,
+  "videoHours": 4.5
  },
  {
   "id": "theology",
@@ -454,7 +516,9 @@
   "borrow": [
    "spirituality"
   ],
-  "limited": true
+  "limited": true,
+  "hidden": false,
+  "videoHours": 10.0
  },
  {
   "id": "forbidden",
@@ -483,7 +547,9 @@
   "borrow": [
    "nightmare"
   ],
-  "limited": true
+  "limited": true,
+  "hidden": true,
+  "videoHours": 2.4
  },
  {
   "id": "conspiracy",
@@ -518,7 +584,9 @@
    "disputed",
    "theory"
   ],
-  "limited": true
+  "limited": true,
+  "hidden": false,
+  "videoHours": 8.3
  },
  {
   "id": "yule",
@@ -542,6 +610,8 @@
    "from_": "12-01",
    "until": "01-06"
   },
-  "limited": true
+  "limited": true,
+  "hidden": false,
+  "videoHours": 1.4
  }
 ]

@@ -8,3 +8,5 @@ A living TV network and streaming catalogue of verifiably public-domain media. S
 - `ads.json`: ad configuration (house ads live now; IMA/VAST/AdSense wired but disabled until keys exist).
 - `themes/`: saved theme packages (default, christmas).
 - `docs/XATCAST-AUDIT.md`: audit of the prototype.
+- `docs/ACHIEVEMENTS.md`: achievements, collections, worlds, and the data pipeline order.
+- `docs/FIRETV.md`: the Fire TV app and its tunnel.
