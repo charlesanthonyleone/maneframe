@@ -15,7 +15,7 @@ export const REWARDS = [
   { id: 'lv4', at: 4, kind: 'level', name: 'Premiere reminders', blurb: 'One-tap reminders for every live premiere.' },
   { id: 'lv5', at: 5, kind: 'level', name: 'Silver Mane frame', blurb: 'A silver crest frame, and a second Vault collection shelf.' },
   { id: 'lv7', at: 7, kind: 'level', name: 'Gilded Mane frame', blurb: 'Gold filigree around your card on every leaderboard.' },
-  { id: 'lv10', at: 10, kind: 'level', name: 'Founder Crest', blurb: 'The Founder Crest, and double votes on the Licensing Fund.' },
+  { id: 'lv10', at: 10, kind: 'level', name: 'Founder Crest', blurb: 'The Founder Crest, and double votes on the request board.' },
   { id: 's3', at: 3, kind: 'streak', name: 'Ember badge', blurb: 'Three days in a row at the Court.' },
   { id: 's7', at: 7, kind: 'streak', name: 'Seven-day Crest + 100 XP', blurb: 'A full week of tuning in.', xp: 100 },
   { id: 's14', at: 14, kind: 'streak', name: 'Tide Keeper badge + 250 XP', blurb: 'Fourteen days. The sea knows your name.', xp: 250 },
@@ -60,7 +60,7 @@ export function track(itemId, sec, { pos, live = false, ch = null } = {}) {
   const d = etDate(now()); if (S.today.d !== d) S.today = { d, sec: 0 }; S.today.sec += sec; if (S.today.sec >= 300) bumpStreak(d);
   if (ch) S.channels[ch] = S.channels[ch] || Date.now();
   const hr = new Date(now()).toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hour12: false }); if (+hr % 24 < 5 && S.today.sec > 120 && !S.ach.__owl) S.ach.__owl = Date.now();
-  if (!w.done && (w.sec >= it.dur * .9 || (pos != null && pos >= it.dur * .93))) { w.done = true; award(50); toast(`Finished “${it.title.slice(0, 40)}”  +50 XP`); emit('finished', it); }
+  if (!w.done && (w.sec >= it.dur * .9 || (pos != null && pos >= it.dur * .93 && w.sec >= it.dur * .5))) { w.done = true; award(50); toast(`Finished “${it.title.slice(0, 40)}”  +50 XP`); emit('finished', it); }
   else if (Math.floor(w.sec / 60) !== Math.floor((w.sec - sec) / 60)) award(2);
   if (Math.floor(S.secs) % 15 === 0) { checkAch(); checkRewards(); }
   if (Math.floor(S.secs) % 5 === 0) save();
