@@ -74,7 +74,7 @@ What you should still do before applying: register the domain, put it behind HTT
 
 ```bash
 # edit ads.json in the repo, commit, then on the server:
-cd /opt/maneframe && git pull  # or copy the repo files
+cd /opt/maneframe   # copy the updated repo files here first (it is not a git checkout)
 docker compose up -d --build
 ```
 `ads.json` is static: viewers pick it up on their next load (cache is 5 minutes). Admin key for `/#/admin` (theme publish, curation) lives only in `/opt/maneframe/.env` on Contabo (`MF_ADMIN_KEY`); it is not in this repo.
