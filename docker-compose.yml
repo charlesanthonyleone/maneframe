@@ -1,0 +1,19 @@
+# ManeFrame: one small container. Bound to localhost; put your reverse proxy (Caddy/nginx/Cloudflare Tunnel) in front.
+# Secrets live in .env (never committed):  MF_ADMIN_KEY=<long random>   optional: MF_LLM_URL / MF_LLM_KEY / MF_LLM_MODEL
+services:
+  maneframe:
+    build: .
+    container_name: maneframe
+    restart: unless-stopped
+    env_file: .env
+    ports: ["127.0.0.1:${MF_PORT:-8099}:8080"]
+    volumes: ["mf-state:/data", "mf-lineup:/app/data/lineup"]
+    cpus: "0.75"
+    mem_limit: 512m
+    pids_limit: 256
+    read_only: true
+    tmpfs: ["/tmp:size=64m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+volumes: { mf-state: {}, mf-lineup: {} }

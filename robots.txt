@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /#/admin
+Sitemap: https://maneframe.tv/sitemap.xml
+# NOTE: maneframe.tv is a placeholder domain; update here and in brand.json once the real domain is registered.
