@@ -73,7 +73,7 @@ export async function party(el, args) {
 
 /* ================= Premiere ================= */
 export async function premiere(el, args) {
-  const p = (D.premieres || []).find(x => x.id === args[0]); if (!p) { el.innerHTML = empty('Premiere not found.', '<a class="btn" href="#/">Back to TV</a>'); return; }
+  const upc = (D.premieres || []).slice().sort((a, b) => a.date.localeCompare(b.date)); const p = args[0] ? upc.find(x => x.id === args[0]) : (upc.find(x => new Date(`${x.date}T${x.time}:00-05:00`).getTime() > now() - 3 * 3600e3) || upc[0]); if (!p) { el.innerHTML = empty('Premiere not found.', '<a class="btn" href="#/">Back to TV</a>'); return; }
   const ch = channelOf(p.channel); const it = D.byId.get(p.item); const at = new Date(`${p.date}T${p.time}:00-05:00`).getTime();
   const paint = () => { const left = at - now(); const live = left <= 0 && left > -(it?.dur || 3600) * 1000; const gone = left <= -(it?.dur || 3600) * 1000; const s = Math.max(0, Math.floor(left / 1000)); const dd = Math.floor(s / 86400), hh = Math.floor(s % 86400 / 3600), mm = Math.floor(s % 3600 / 60), ss = s % 60;
     $('#pcd').innerHTML = live ? `<span class="chipx live">On air now</span><button class="btn" id="ptune" type="button">▶ Tune in to ${esc(ch.name)}</button>` : gone ? `<span class="chipx">Aired ${fmtD(at)}</span>${it ? `<button class="btn" id="pdem" type="button">▶ Watch on demand</button>` : ''}` : `<div class="cdbig">${[[dd, 'days'], [hh, 'hours'], [mm, 'min'], [ss, 'sec']].map(([n, l]) => `<span><b>${String(n).padStart(2, '0')}</b><small>${l}</small></span>`).join('')}</div>`; $('#ptune')?.addEventListener('click', () => tuneTo(ch.id)); $('#pdem')?.addEventListener('click', () => watch(it, 0)); };

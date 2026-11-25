@@ -60,8 +60,8 @@
     <section id="view" aria-live="polite"></section>
   </div>
   <aside class="chat" id="chat" aria-label="Live chat">
-    <div class="chead"><span class="ct"><b>Live chat</b><i>xat</i></span><span class="hsp"></span><button class="ib sm" id="cpop" type="button" title="Pop out chat" aria-label="Pop out chat">⧉</button><button class="ib sm" id="cx" type="button" aria-label="Hide chat" title="Hide chat (C)">×</button></div>
-    <div class="cbody"><div class="cwait"><span class="spin"></span>Connecting to chat…</div><iframe id="chatf" title="Live chat (xat)" loading="lazy" allow="clipboard-write" referrerpolicy="origin"></iframe></div>
+    <div class="chead"><span class="ct"><b>Chat</b><span class="ctabs" role="tablist"><button class="ctab on" id="tabroom" type="button" role="tab" data-t="room">Room</button><button class="ctab" id="tabxat" type="button" role="tab" data-t="xat">xat</button></span></span><span class="hsp"></span><button class="ib sm" id="cpop" type="button" title="Pop out chat" aria-label="Pop out chat">⧉</button><button class="ib sm" id="cx" type="button" aria-label="Hide chat" title="Hide chat (C)">×</button></div>
+    <div class="cbody"><div class="rcwrap" id="rcwrap"></div><div class="cwait" hidden><span class="spin"></span>Connecting to chat…</div><iframe id="chatf" hidden title="Live chat (xat)" loading="lazy" allow="clipboard-write" referrerpolicy="origin"></iframe></div>
     <div class="cfoot"><span id="cnote">Chat by xat.</span> <a id="copen" target="_blank" rel="noopener">Open in a new tab</a></div>
     <div class="votebox" id="votebox" hidden></div>
   </aside>

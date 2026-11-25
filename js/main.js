@@ -87,7 +87,7 @@ const FMT = { film: 'Feature', episodes: 'Episodes', shorts: 'Short films', gall
 let nowCtx = null;
 on('tuning', () => { markStrip(); });
 on('tuned', async ({ ch, block, slot, ad }) => {
-  nowCtx = { ch, block, slot, ad }; markStrip(); paintNow(); dockTitle(); pollVote(); document.documentElement.style.setProperty('--ch', ch.color);
+  nowCtx = { ch, block, slot, ad }; Room.join(ch.id, ch.name); markStrip(); paintNow(); dockTitle(); pollVote(); document.documentElement.style.setProperty('--ch', ch.color);
   const it = slot && itemOf(slot.id); $('#bsave').textContent = it && vault.isCollected(it.id) ? '★ Collected' : '☆ Collect'; $('#vodctl').hidden = true; $('#vacts').style.display = '';
 });
 function paintNow() {
@@ -138,8 +138,12 @@ function wire() {
 
 /* ---------- chat + vote ---------- */
 let chatSet = false;
-function buildChat() { const c = D.brand.chat; $('#copen').href = c.openUrl; $('#cnote').textContent = c.note ? 'Chat by xat.' : ''; $('#cpop').onclick = () => window.open('/chat.html', 'mfchat', 'width=420,height=720'); }
-function ensureChat() { const visible = curRoute === 'home' ? !document.documentElement.classList.contains('nochat') : document.documentElement.classList.contains('chatopen'); if (!visible || chatSet) return; chatSet = true; const f = $('#chatf'); f.src = D.brand.chat.embedUrl; f.addEventListener('load', () => { }); setTimeout(() => { const w = $('.cwait'); if (w) w.innerHTML = `<span style="max-width:240px;text-align:center;line-height:1.5">Chat is provided by xat. If it does not appear here (some browsers block third-party chat),<br><a href="${esc(D.brand.chat.openUrl)}" target="_blank" rel="noopener">open it in a new tab</a>.</span>`; }, 5000); }
+import * as Room from './roomchat.js';
+let chatTab = store.get('mf.chattab', 'room');
+function setTab(t) { chatTab = t; store.set('mf.chattab', t); $('#tabroom').classList.toggle('on', t === 'room'); $('#tabxat').classList.toggle('on', t === 'xat'); $('#rcwrap').hidden = t !== 'room'; $('#chatf').hidden = t !== 'xat'; $('.cfoot').hidden = t !== 'xat'; $('#cpop').hidden = t !== 'xat'; if (t === 'xat') { $('.cwait').hidden = false; ensureXat(); } else $('.cwait').hidden = true; }
+function buildChat() { Room.mount($('#rcwrap')); $('#tabroom').onclick = () => setTab('room'); $('#tabxat').onclick = () => setTab('xat'); setTab(chatTab); const c = D.brand.chat; $('#copen').href = c.openUrl; $('#cnote').textContent = c.note ? 'Chat by xat.' : ''; $('#cpop').onclick = () => window.open('/chat.html', 'mfchat', 'width=420,height=720'); }
+function ensureChat() { if (nowCtx?.ch) Room.join(nowCtx.ch.id, nowCtx.ch.name); if (chatTab !== 'xat') return; ensureXat(); }
+function ensureXat() { const visible = curRoute === 'home' ? !document.documentElement.classList.contains('nochat') : document.documentElement.classList.contains('chatopen'); if (!visible || chatSet) return; chatSet = true; const f = $('#chatf'); f.src = D.brand.chat.embedUrl; f.addEventListener('load', () => { }); setTimeout(() => { const w = $('.cwait'); if (w) w.innerHTML = `<span style="max-width:240px;text-align:center;line-height:1.5">Chat is provided by xat. If it does not appear here (some browsers block third-party chat),<br><a href="${esc(D.brand.chat.openUrl)}" target="_blank" rel="noopener">open it in a new tab</a>.</span>`; }, 5000); }
 let voteT = null, voteState = null;
 async function pollVote() {
   clearTimeout(voteT); const ch = nowCtx?.ch; if (!ch || D.brand.features?.chatVote === false) return; const box = $('#votebox');

@@ -12,5 +12,5 @@
   "planetTint": { "ring": "#E9C46A", "blend": 0.18, "ornament": "bauble" },
   "effects": { "snow": true, "garland": true, "glow": 1.15, "vignette": 0.6 },
   "channels": ["yule"],
-  "bannerText": "Yule at the Court: the Yule channel is on air, 24 hours a day"
+  "bannerText": "The Yule channel is on air, 24 hours a day"
 }

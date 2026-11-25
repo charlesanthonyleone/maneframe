@@ -53,6 +53,9 @@ const rooms = new Map();
 const ALPHA = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const code6 = () => { for (;;) { const c = Array.from({ length: 6 }, () => ALPHA[crypto.randomInt(ALPHA.length)]).join(''); if (!rooms.has(c)) return c; } };
 const roomState = (r) => ({ playing: r.playing, pos: r.pos, at: r.at });
+const chatRooms = new Map(); const chanIds = new Set((rd('data/channels.json') || []).map((c) => c.id));
+const chatRoom = (id) => { let r = chatRooms.get(id); if (!r) chatRooms.set(id, r = { msgs: [], clients: new Set(), seq: 0, muted: new Set() }); return r; };
+const chatBcast = (r, o) => { const d = `data: ${JSON.stringify(o)}\n\n`; for (const c of r.clients) { try { c.res.write(d); } catch { } } };
 const bcast = (r, o) => { const d = `data: ${JSON.stringify(o)}\n\n`; for (const c of r.clients) { try { c.res.write(d); } catch { } } };
 const viewersOf = (r) => r.clients.size;
 setInterval(() => { const t = Date.now(); for (const [c, r] of rooms) { if (r.ended ? t - r.endedAt > 600e3 : t - r.touched > 3 * 3600e3 && !r.clients.size) { for (const x of r.clients) { try { x.res.end(); } catch { } } rooms.delete(c); } } }, 60000);
@@ -112,9 +115,22 @@ const server = http.createServer(async (req, res) => {
     if (p === '/api/ranks' && !post) { const board = q.get('board') || 'hours'; const key = { hours: 'secs', titles: 'finished', streak: 'best', level: 'level' }[board] || 'secs'; const rows = Object.values(S.ranks).filter(r => r.optIn).sort((a, b) => b[key] - a[key] || b.secs - a.secs).slice(0, 25).map(r => ({ handle: r.handle, secs: r.secs, finished: r.finished, best: r.best, level: r.level })); return send(res, 200, { rows }); }
     if (p === '/api/ranks' && post) { const b = await readBody(req, 600); const d = dev(b.dev); const handle = clean(b.handle, 24).replace(/[^\w\- ]/g, ''); if (!d) return send(res, 400, { error: 'bad' }); if (!b.optIn) { delete S.ranks[d]; markDirty(); return send(res, 200, { ok: 1 }); } if (handle.length < 2 || BAD.test(handle)) return send(res, 400, { error: 'pick another handle' }); if (Object.values(S.ranks).some(r => r.handle.toLowerCase() === handle.toLowerCase() && r !== S.ranks[d])) return send(res, 409, { error: 'handle taken' }); if (Object.keys(S.ranks).length > 5000 && !S.ranks[d]) return send(res, 507, { error: 'full' }); const n = (x, m) => Math.max(0, Math.min(m, +x || 0)); S.ranks[d] = { handle, optIn: true, secs: n(b.secs, 3e7), finished: n(b.finished, 5000), best: n(b.best, 4000), level: n(b.level, 11) || 1, t: Date.now() }; markDirty(); return send(res, 200, { ok: 1 }); }
     // parties
+    let m;
+    /* ----- built-in room chat (per channel, SSE) ----- */
+    if ((m = p.match(/^\/api\/chat\/([a-z0-9-]{2,24})(\/events)?$/))) {
+      const cid = m[1]; if (!chanIds.has(cid)) return send(res, 404, { error: 'no such channel' });
+      const cr = chatRoom(cid);
+      if (m[2]) { if (cr.clients.size >= 400) return send(res, 503, { error: 'room full' }); res.writeHead(200, { 'content-type': 'text/event-stream', 'cache-control': 'no-store', connection: 'keep-alive', 'x-accel-buffering': 'no' }); const c = { res }; cr.clients.add(c); res.write(`data: ${JSON.stringify({ type: 'init', msgs: cr.msgs.slice(-40), n: cr.clients.size })}\n\n`); chatBcast(cr, { type: 'n', n: cr.clients.size }); const ka = setInterval(() => { try { res.write(': k\n\n'); } catch { } }, 25000); req.on('close', () => { clearInterval(ka); cr.clients.delete(c); chatBcast(cr, { type: 'n', n: cr.clients.size }); }); return; }
+      if (post) { const b = await readBody(req, 800); const d = dev(b.dev); const text = clean(b.text, 200).replace(/\s+/g, ' '); const name = clean(b.name, 20).replace(/[^\w\- ]/g, '').trim() || 'Viewer';
+        if (!d || !text) return send(res, 400, { error: 'empty' });
+        if (!limit('chat:' + d, 4000, 1) || !limit('chatq:' + d, 300000, 25) || !limit('chatip:' + ip(req), 60000, 30)) return send(res, 429, { error: 'Slow down a little.' });
+        if (BAD.test(text + name) || /https?:\/\/|www\.|\.(com|net|org|ru|xyz)\b/i.test(text)) return send(res, 400, { error: 'Links and strong language are not allowed here.' });
+        if (cr.muted.has(d)) return send(res, 200, { ok: true });
+        const msg = { id: ++cr.seq, d: d.slice(0, 6), n: name, t: text, at: Date.now(), lv: Math.max(1, Math.min(11, +b.lv | 0 || 1)) }; cr.msgs.push(msg); if (cr.msgs.length > 120) cr.msgs.splice(0, cr.msgs.length - 120); chatBcast(cr, { type: 'msg', msg }); return send(res, 200, { ok: true }); }
+      return send(res, 200, { msgs: cr.msgs.slice(-40), n: cr.clients.size }); }
+    if (p === '/api/admin/chat/mute' && post) { if (!isAdmin(req)) return send(res, 401, { error: 'admin key required' }); const b = await readBody(req, 300); const cr = chatRoom(clean(b.ch, 24)); const d6 = clean(b.d, 6); for (const mm of cr.msgs) if (mm.d === d6) mm.t = '[removed]'; chatBcast(cr, { type: 'init', msgs: cr.msgs.slice(-40), n: cr.clients.size }); return send(res, 200, { ok: true }); }
     if (p === '/api/party' && !post) return send(res, 200, { rooms: [...rooms.values()].filter(r => !r.ended && r.clients.size).sort((a, b) => b.clients.size - a.clients.size).slice(0, 24).map(r => ({ code: r.code, name: r.name, item: r.item, viewers: viewersOf(r) })) });
     if (p === '/api/party' && post) { const b = await readBody(req, 600); const d = dev(b.dev); const it = byId.get(b.item); if (!d || !it || it.party === false) return send(res, 400, { error: 'This title cannot be shown in a party.' }); if (rooms.size >= 200 || !limit('pc:' + d, 3600e3, 6)) return send(res, 429, { error: 'too many rooms' }); const name = clean(b.name, 40) || 'Watch party'; if (BAD.test(name)) return send(res, 400, { error: 'bad name' }); const r = { code: code6(), hostKey: crypto.randomBytes(12).toString('hex'), name, item: it.id, playing: false, pos: 0, at: Date.now(), clients: new Set(), peak: 0, joined: new Set(), reactions: 0, created: Date.now(), touched: Date.now(), ended: false }; rooms.set(r.code, r); return send(res, 200, { code: r.code, hostKey: r.hostKey }); }
-    let m;
     if ((m = p.match(/^\/api\/party\/([A-Z0-9]{4,12})(\/(events|ctl|react|report))?$/))) {
       const r = rooms.get(m[1]); if (!r) return send(res, 404, { error: 'gone' }); const act = m[3]; r.touched = Date.now();
       if (!act) return send(res, 200, { code: r.code, name: r.name, item: r.item, state: roomState(r), viewers: viewersOf(r), ended: r.ended });
