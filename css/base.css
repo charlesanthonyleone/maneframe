@@ -15,9 +15,9 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:.00
 .top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:14px;height:var(--hdr);padding:0 22px;background:linear-gradient(180deg,rgba(4,9,19,.94),rgba(4,9,19,.78));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.55}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none!important}
-.brand .crest{filter:drop-shadow(0 0 8px rgba(217,180,69,calc(.35*var(--glow))))}
-.wm{font-family:var(--serif);font-weight:700;font-size:27px;letter-spacing:.02em;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
-.wm b{font-weight:600;font-style:italic;color:var(--ink);-webkit-text-fill-color:var(--ink);opacity:.92}
+.brand .crest{filter:drop-shadow(0 0 10px rgba(217,180,69,calc(.32*var(--glow))));margin-right:-2px}.brand .crest.mark{width:46px;height:46px}
+.wm{font-family:var(--serif);font-weight:700;font-size:29px;letter-spacing:.012em;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.wm b{font-weight:500;font-style:normal;color:#F3EACB;-webkit-text-fill-color:#F3EACB;opacity:1}
 .nav{display:flex;align-items:center;gap:2px;margin-left:10px}
 .nav>a,.ddb{font:600 13.5px var(--sans);color:var(--ink2);background:none;border:0;padding:9px 11px;border-radius:9px;cursor:pointer;text-decoration:none!important;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .nav>a:hover,.ddb:hover,.nav>a.on,.ddb[aria-expanded=true]{color:var(--gold-hi);background:rgba(217,180,69,.1)}
@@ -79,3 +79,13 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:.00
 @media (max-width:640px){.wm{font-size:23px}.acct .who{display:none}.house{grid-template-columns:auto 1fr;grid-template-areas:"c k" "c t" "b b" "cta cta";padding:12px 14px}.house .hc{justify-self:start;margin-top:6px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 *{font-feature-settings:"lnum" 1!important}
+/* Real moon: NASA/JPL Galileo photograph (public domain), glow + slow libration drift. Sits above the veil so it stays bright, below all content. */
+#moon{position:fixed;left:0;top:0;z-index:-1;width:var(--d,120px);height:var(--d,120px);transform:translate3d(var(--x,0),var(--y,0),0);pointer-events:none}
+#moon::before{content:"";position:absolute;inset:-70%;border-radius:50%;background:radial-gradient(circle,rgba(236,232,214,.2) 0,rgba(205,215,238,.09) 32%,transparent 62%);animation:moonglow 11s ease-in-out infinite alternate}
+#moon .mi{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 calc(var(--d)*.22) rgba(238,234,216,.32),0 0 calc(var(--d)*.7) rgba(190,205,235,.16);animation:moondrift 160s ease-in-out infinite alternate}
+#moon .mi::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,transparent 52%,rgba(3,7,16,.28) 78%,rgba(3,7,16,.6) 100%)}
+#moon img{position:absolute;inset:0;width:100%;height:100%;display:block;border-radius:50%;filter:brightness(1.04) contrast(1.04)}
+@keyframes moondrift{from{transform:translate(-6px,4px) rotate(-1.4deg)}to{transform:translate(7px,-5px) rotate(1.4deg)}}
+@keyframes moonglow{from{opacity:.75}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#moon .mi,#moon::before{animation:none}}
+html.tv #moon .mi,html.tv #moon::before{animation-duration:240s,16s}

@@ -1,4 +1,4 @@
-// Backdrop: an original night-ocean scene. Independently twinkling multicolour stars, a lit moon with a glint path on the water,
+// Backdrop: an original night-ocean scene. Independently twinkling multicolour stars, a photographic NASA moon (DOM layer) with a glint path on the water,
 // layered waves, a distant ringed planet, optional snow. Cheap on purpose (canvas 2D drawn at reduced resolution, ~24 fps, pauses when hidden or reduced motion).
 let cv, ctx, W = 0, H = 0, dpr = 1, cfg = null, stars = [], flakes = [], raf = 0, last = 0, t0 = performance.now(), running = false;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -7,11 +7,21 @@ function seed() {
   stars = Array.from({ length: Math.round((cfg.stars?.count ?? 200) * Math.min(1.6, W / 1200 + .3)) }, () => ({ x: Math.random(), y: Math.random() * .62, r: rnd(.35, 1.5), p: rnd(0, 6.28), s: rnd(.4, 2.4), c: cfg.stars.palette[Math.random() * cfg.stars.palette.length | 0], a: rnd(.35, 1) }));
   flakes = cfg.snow ? Array.from({ length: Math.round(W / 14) }, () => ({ x: Math.random(), y: Math.random(), r: rnd(.8, 2.6), v: rnd(.02, .07), d: rnd(-.01, .01), p: rnd(0, 6) })) : [];
 }
-function resize() { W = innerWidth; H = innerHeight; dpr = W > 1100 ? .5 : W > 700 ? .65 : .8; /* soft backdrop: draw small, let the browser scale it up. Keeps CPU/GPU cost low on weak devices. */ cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); if (cfg) seed(); draw(0); }
+function resize() { W = innerWidth; H = innerHeight; dpr = W > 1100 ? .5 : W > 700 ? .65 : .8; /* soft backdrop: draw small, let the browser scale it up. Keeps CPU/GPU cost low on weak devices. */ cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); if (cfg) seed(); draw(0); placeMoon(); }
+// The moon is a real photograph (NASA/JPL Galileo, public domain; see docs/CREDITS.md), laid over the canvas as a DOM element so it stays sharp
+// even though the canvas is drawn small. The canvas keeps the stars, the water and the glint path under the moon's position (MX, MY).
+let MX = 0, MY = 0, MR = 40, moonEl = null;
+function placeMoon() {
+  const wide = W >= 1100; MX = W * (wide ? .9 : .8); MY = H * (wide ? .27 : .19); /* wide screens: in the free margin beside the TV frame */ MR = Math.max(44, Math.min(96, Math.min(W, H) * .078));
+  if (!moonEl) { moonEl = document.createElement('div'); moonEl.id = 'moon'; moonEl.setAttribute('aria-hidden', 'true');
+    moonEl.innerHTML = '<div class="mi"><img alt="" decoding="async" draggable="false" src="/assets/moon/moon-512.webp" srcset="/assets/moon/moon-256.webp 256w, /assets/moon/moon-512.webp 512w, /assets/moon/moon-1024.webp 1024w"></div>'; cv.after(moonEl); }
+  const d = MR * 2; moonEl.style.setProperty('--d', d + 'px'); moonEl.style.setProperty('--x', (MX - MR) + 'px'); moonEl.style.setProperty('--y', (MY - MR) + 'px');
+  moonEl.querySelector('img').sizes = d + 'px'; moonEl.style.display = cfg && cfg.moon ? '' : 'none';
+}
 const hx = (h, a = 1) => { const n = parseInt(h.slice(1), 16); return `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${a})`; };
 function draw(t) {
   if (!cfg) return; const hz = H * .6; const g = ctx.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, cfg.sky[0]); g.addColorStop(.6, cfg.sky[1]); g.addColorStop(1, cfg.sky[2]); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-  const mx = W * .74, my = H * .2, mr = Math.max(26, Math.min(W, H) * .045);
+  const mx = MX, my = MY, mr = MR;
   // distant ringed planet
   { const px = W * .16, py = H * .24, pr = Math.max(34, Math.min(W, H) * .085); ctx.save(); ctx.globalAlpha = .55; ctx.translate(px, py); ctx.rotate(-.38);
     ctx.strokeStyle = hx(cfg.water.glint, .25); ctx.lineWidth = pr * .13; ctx.beginPath(); ctx.ellipse(0, 0, pr * 1.9, pr * .42, 0, Math.PI, 2 * Math.PI); ctx.stroke();
@@ -20,10 +30,6 @@ function draw(t) {
   // stars: each twinkles on its own phase and speed
   for (const s of stars) { const tw = .55 + .45 * Math.sin(t * s.s + s.p); ctx.globalAlpha = s.a * tw; ctx.fillStyle = s.c; const x = s.x * W, y = s.y * H; ctx.beginPath(); ctx.arc(x, y, s.r, 0, 7); ctx.fill(); if (s.r > 1.15 && tw > .85) { ctx.globalAlpha = s.a * .35; ctx.fillRect(x - s.r * 3, y - .4, s.r * 6, .8); ctx.fillRect(x - .4, y - s.r * 3, .8, s.r * 6); } }
   ctx.globalAlpha = 1;
-  if (cfg.moon) { // halo, disc with maria, lit limb
-    const h = ctx.createRadialGradient(mx, my, mr * .6, mx, my, mr * 5); h.addColorStop(0, hx(cfg.moonColor, .28)); h.addColorStop(1, hx(cfg.moonColor, 0)); ctx.fillStyle = h; ctx.fillRect(mx - mr * 5, my - mr * 5, mr * 10, mr * 10);
-    const d = ctx.createRadialGradient(mx - mr * .3, my - mr * .3, mr * .1, mx, my, mr); d.addColorStop(0, '#fffdf2'); d.addColorStop(.7, cfg.moonColor); d.addColorStop(1, '#b9b196'); ctx.fillStyle = d; ctx.beginPath(); ctx.arc(mx, my, mr, 0, 7); ctx.fill();
-    ctx.save(); ctx.beginPath(); ctx.arc(mx, my, mr, 0, 7); ctx.clip(); ctx.fillStyle = 'rgba(120,112,90,.22)'; for (const [a, b, c] of [[-.3, -.1, .32], [.25, .2, .24], [-.1, .45, .18], [.35, -.3, .14], [-.45, .25, .13]]) { ctx.beginPath(); ctx.arc(mx + a * mr, my + b * mr, c * mr, 0, 7); ctx.fill(); } ctx.restore(); }
   // ocean
   const wg = ctx.createLinearGradient(0, hz, 0, H); wg.addColorStop(0, cfg.water.top); wg.addColorStop(1, cfg.water.bottom); ctx.fillStyle = wg; ctx.fillRect(0, hz, W, H - hz);
   const hg = ctx.createLinearGradient(0, hz - 40, 0, hz + 30); hg.addColorStop(0, 'rgba(255,255,255,0)'); hg.addColorStop(.55, hx(cfg.water.glint, .16)); hg.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = hg; ctx.fillRect(0, hz - 40, W, 70);
@@ -36,4 +42,4 @@ function loop(ts) { raf = requestAnimationFrame(loop); if (ts - last < 42) retur
 export function startSky(canvas) { cv = canvas; ctx = cv.getContext('2d', { alpha: false }); addEventListener('resize', resize); document.addEventListener('visibilitychange', () => { document.hidden ? stop() : play(); }); reduce.addEventListener?.('change', () => (reduce.matches ? stop() : play())); resize(); }
 function play() { if (running || reduce.matches || document.hidden || !cfg) return; running = true; raf = requestAnimationFrame(loop); }
 function stop() { running = false; cancelAnimationFrame(raf); }
-export function setBackdrop(b) { cfg = b; seed(); draw(0); stop(); play(); }
+export function setBackdrop(b) { cfg = b; seed(); if (cv && W) placeMoon(); draw(0); stop(); play(); }

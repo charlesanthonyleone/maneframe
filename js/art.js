@@ -25,5 +25,7 @@ export function badge(c, size = 44, tint = null, opts = {}) {
 <circle cx="50" cy="50" r="48" fill="url(#${id}f)" stroke="url(#${id})" stroke-width="2.4"/><circle cx="50" cy="50" r="42.5" fill="none" stroke="url(#${id})" stroke-width=".9" opacity=".8"/>
 ${Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6; return `<path d="M${50 + 45.2 * Math.sin(a)} ${50 - 45.2 * Math.cos(a)} l${2.2 * Math.cos(a) - 0} ${2.2 * Math.sin(a)} l-2.2 2.2 l-2.2 -2.2Z" transform="rotate(0)" fill="none"/><circle cx="${50 + 45.2 * Math.sin(a)}" cy="${50 - 45.2 * Math.cos(a)}" r="${i % 3 ? 1.1 : 1.9}" fill="url(#${id})"/>`; }).join('')}</svg><span class="bplanet">${saturn(c, inner, tint)}</span></span>`;
 }
+/** Brand mark (Saturn). The lion crest stays as a secondary emblem on the Vault card only. */
+export const mark = (size = 40, cls = '') => `<img class="crest mark ${cls}" src="/assets/mark.svg" width="${size}" height="${size}" alt="" decoding="async">`;
 export const crest = (size = 32, cls = '') => `<img class="crest ${cls}" src="/assets/crest.svg" width="${size}" height="${size}" alt="" decoding="async">`;
 export const diamond = `<svg class="dia" viewBox="0 0 24 8" width="24" height="8" aria-hidden="true"><path d="M0 4h8M16 4h8" stroke="currentColor" stroke-width=".8"/><path d="M12 0.5l3.5 3.5-3.5 3.5-3.5-3.5z" fill="currentColor"/></svg>`;

@@ -1,5 +1,5 @@
 // ManeFrame service worker: makes repeat visits instant. Never touches the API, the clock, media or ad traffic.
-const V = 'mf-v1', SHELL = ['/', '/css/base.css', '/css/tv.css', '/css/views.css', '/js/main.js', '/assets/favicon.svg'];
+const V = 'mf-v2', SHELL = ['/', '/css/base.css', '/css/tv.css', '/css/views.css', '/js/main.js', '/assets/favicon.svg', '/assets/mark.svg'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()).catch(() => { })); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {

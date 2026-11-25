@@ -18,7 +18,7 @@ package com.maneframe.tv;
 final class BuildUrl { static final String ORIGIN = "$URL/"; static final String START = "$URL/?tv=1"; }
 J
 "$BT/aapt2" compile --dir res -o build/res.zip
-"$BT/aapt2" link -I "$JAR" --manifest AndroidManifest.xml --min-sdk-version 22 --target-sdk-version 28 --version-code 1 --version-name 1.0 -o build/base.apk build/res.zip --java build/gen
+"$BT/aapt2" link -I "$JAR" --manifest AndroidManifest.xml --min-sdk-version 22 --target-sdk-version 28 --version-code "${MF_VERSION_CODE:-2}" --version-name "${MF_VERSION_NAME:-1.1}" -o build/base.apk build/res.zip --java build/gen
 javac --release 8 -classpath "$JAR" -d build/cls src/com/maneframe/tv/*.java build/gen/BuildUrl.java $(find build/gen -name R.java)
 "$BT/d8" --release --lib "$JAR" --min-api 22 --output build $(find build/cls -name '*.class')
 cp build/base.apk build/unsigned.apk; (cd build && "$BT/aapt" add -k unsigned.apk classes.dex >/dev/null)

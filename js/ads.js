@@ -2,14 +2,14 @@
 // TV breaks: IMA SDK (Google Ad Manager / AdSense for Video) → built-in VAST player (any SSP) → house ads. Display slots: AdSense / GAM → house.
 import { $, esc, store, clock, uid, toast } from './util.js';
 import { D } from './data.js';
-import { crest } from './art.js';
+import { mark } from './art.js';
 import { now } from './lineup.js';
 const cfg = () => D.ads;
 export const consent = () => store.get('mf.consent', { personalized: false, decided: false });
 export const setConsent = (v) => store.set('mf.consent', { ...v, decided: true });
 let imaLoad = null;
 const loadIMA = () => imaLoad ||= new Promise((res, rej) => { const s = document.createElement('script'); s.src = cfg().networks.ima.sdk; s.onload = () => res(window.google?.ima); s.onerror = () => rej(new Error('IMA blocked')); document.head.appendChild(s); setTimeout(() => rej(new Error('IMA timeout')), 6000); });
-const houseCard = (h, extra = '') => `<a class="house" style="--hue:${h.hue}" href="${esc(h.url)}" ${/^https?:|^mailto:/.test(h.url) ? 'target="_blank" rel="noopener sponsored"' : ''}>${crest(40)}<span class="hk">${esc(h.kicker)}</span><b class="ht">${esc(h.title)}</b><span class="hb">${esc(h.body)}</span><span class="hc">${esc(h.cta)} →</span>${extra}</a>`;
+const houseCard = (h, extra = '') => `<a class="house" style="--hue:${h.hue}" href="${esc(h.url)}" ${/^https?:|^mailto:/.test(h.url) ? 'target="_blank" rel="noopener sponsored"' : ''}>${mark(48)}<span class="hk">${esc(h.kicker)}</span><b class="ht">${esc(h.title)}</b><span class="hb">${esc(h.body)}</span><span class="hc">${esc(h.cta)} →</span>${extra}</a>`;
 export function sponsorFor(channel, night) { const s = cfg().sponsorships; return (night && s.nights.find(n => n.night === night && (!n.channel || n.channel === channel))) || s.channels.find(c => c.channel === channel) || null; }
 export function breaksEnabledFor(ch) { const c = cfg(); return c.enabled && c.break.tiers[ch.adTier]; }
 let sess = 0;
@@ -19,7 +19,7 @@ export function runBreak(host, endMs, ctx) {
   host.innerHTML = `<div class="adbreak"><div class="abh"><span class="abl">Ad break</span><span class="abc" id="abcount"></span><span class="abx" id="abinfo"></span></div><div class="abstage" id="abstage"></div><div class="abfoot"><span>${esc(ctx.channelName)}</span><span id="abback"></span></div></div>`; host.hidden = false;
   const stage = $('#abstage', host), cnt = $('#abcount', host), info = $('#abinfo', host), back = $('#abback', host);
   const tick = setInterval(() => { const left = (endMs - now()) / 1000; cnt.textContent = left > 0 ? `Back in ${clock(left)}` : ''; back.textContent = ''; }, 250); cleanup.push(() => clearInterval(tick));
-  const houseLoop = async (fromIdx = 0) => { const list = A.house; let i = fromIdx; while (alive() && now() < endMs - 1500) { const h = list[i % list.length]; const left = Math.min(spot, (endMs - now()) / 1000); stage.innerHTML = `<div class="hslot">${houseCard(h)}</div>`; info.textContent = `Ad ${Math.min(i + 1, A.break.spots)} of ${A.break.spots} · ${A.houseAds.label}`; i++; if (i > A.break.spots + 1 && left > 12) { stage.innerHTML = `<div class="hslot slate"><div class="sl">${crest(54)}<b>${esc(D.brand.name)}</b><span>Back in a moment</span></div></div>`; info.textContent = ''; } await new Promise(r => { const t = setTimeout(r, Math.max(2000, left * 1000)); cleanup.push(() => clearTimeout(t)); }); if (i >= A.break.spots) { stage.innerHTML = `<div class="hslot slate"><div class="sl">${crest(54)}<b>${esc(D.brand.name)}</b><span>Back in a moment</span></div></div>`; info.textContent = ''; return; } } };
+  const houseLoop = async (fromIdx = 0) => { const list = A.house; let i = fromIdx; while (alive() && now() < endMs - 1500) { const h = list[i % list.length]; const left = Math.min(spot, (endMs - now()) / 1000); stage.innerHTML = `<div class="hslot">${houseCard(h)}</div>`; info.textContent = `Ad ${Math.min(i + 1, A.break.spots)} of ${A.break.spots} · ${A.houseAds.label}`; i++; if (i > A.break.spots + 1 && left > 12) { stage.innerHTML = `<div class="hslot slate"><div class="sl">${mark(54)}<b>${esc(D.brand.name)}</b><span>Back in a moment</span></div></div>`; info.textContent = ''; } await new Promise(r => { const t = setTimeout(r, Math.max(2000, left * 1000)); cleanup.push(() => clearTimeout(t)); }); if (i >= A.break.spots) { stage.innerHTML = `<div class="hslot slate"><div class="sl">${mark(54)}<b>${esc(D.brand.name)}</b><span>Back in a moment</span></div></div>`; info.textContent = ''; return; } } };
   (async () => {
     const n = A.networks; let played = false;
     try {
