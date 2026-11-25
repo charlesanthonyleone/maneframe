@@ -1,0 +1,37 @@
+/* ManeFrame 10-foot UI (html.tv): Fire TV / Android TV / ?tv=1. Type scale lives in tvfont.css (generated). */
+html.tv{--tvfocus:#ffe08a}
+html.tv body{overflow-x:hidden;cursor:none}
+html.tv .burger,html.tv #bpip,html.tv #bcast,html.tv #bparty,html.tv #bsleep,html.tv #btheater,html.tv .skip,html.tv .sarr,html.tv .tunex,html.tv .copen,html.tv #copen,html.tv .foot .fl a[href^="http"]{display:none!important}
+html.tv .nav{display:flex!important;position:static}
+html.tv .top{padding-block:14px;gap:18px}
+html.tv .nav>a{padding:12px 22px;border-radius:14px}
+html.tv .search input{min-height:48px;padding-inline:18px;width:260px}
+html.tv .chip.acct{min-height:48px;padding-inline:16px}
+html.tv .btn,html.tv .ib,html.tv .btn.sm{min-height:52px;padding:10px 20px;border-radius:14px}
+html.tv .ib{min-width:52px;height:52px}
+html.tv .vbar{gap:12px;flex-wrap:wrap}
+html.tv .card,html.tv .sc,html.tv .gb,html.tv .ddi,html.tv .lvcard,html.tv .ncard,html.tv .mh-dot,html.tv .mh-arrow{scroll-margin:120px}
+html.tv .sc{min-width:150px;min-height:92px}
+html.tv .cth{border-width:2px}
+/* hover-only affordances become focus-visible */
+html.tv .screen .lower{opacity:1;transform:none}
+html.tv .lti,html.tv .ltx{display:none!important}
+html.tv .tune{padding:16px 30px}
+/* the D-pad focus ring */
+html.tv a:focus,html.tv button:focus,html.tv input:focus,html.tv select:focus,html.tv [tabindex]:focus{outline:4px solid var(--tvfocus)!important;outline-offset:3px;border-radius:12px;box-shadow:0 0 0 7px rgba(255,224,138,.22),0 10px 30px rgba(0,0,0,.55)!important;position:relative;z-index:30}
+html.tv .card:focus,html.tv .card:focus-within{transform:scale(1.045);z-index:31;transition:transform .12s}
+html.tv .card:focus .cth,html.tv .sc:focus{border-color:var(--tvfocus)}
+html.tv .sc:focus{transform:scale(1.06)}
+html.tv #screen:focus{outline:none!important;box-shadow:none!important}
+html.tv *{scrollbar-width:none}html.tv ::-webkit-scrollbar{display:none}
+/* reserved dock rail: keep it, but never hover-dependent */
+html.tv .dock .dockbar button{min-height:44px}
+/* chat: hidden by default, toggled with the Chat button or the remote Menu key. No reactions, no canned replies. */
+html.tv.nochat #chatpanel,html.tv.nochat .chatcol{display:none}
+/* mini hint bar */
+#tvhint{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:9000;display:none;gap:22px;padding:10px 22px;background:rgba(2,5,12,.82);border:1px solid var(--line2,#2a3a55);border-radius:999px;font:600 16px/1 Manrope,system-ui,sans-serif;color:#d9e2f2;white-space:nowrap}
+html.tv #tvhint{display:flex}
+html.tv #tvhint.hide{display:none}
+#tvhint kbd{font:700 14px Manrope;background:#16233b;border:1px solid #38507a;border-radius:6px;padding:3px 8px;margin-right:6px;color:var(--tvfocus,#ffe08a)}
+html.tv .btn,html.tv .ib,html.tv .btn.sm{min-height:46px}
+@media (min-width:1100px){html.tv #shell[data-route="home"] #tv .frame{max-width:min(100%,calc((100vh - 290px)*16/9))}}

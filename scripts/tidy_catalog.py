@@ -43,11 +43,14 @@ def hold(i):
     if y >= 1931 and STUDIO.search(blob): return 'Studio-era title on an uploader declaration only: held until a rights review.'
     if y >= 1946 and feat: return 'Post-war feature on an uploader declaration only: held until a rights review.'
     return None
-JUNKS = re.compile(r'https?://|www\.|archive\.org|DV25|machines and players|compatibility before|file was made by|download\b|IMDb|imdb|click here|please (visit|see)|uploaded by|transferred from|dvd|vhs|torrent|subscribe|uncompressed|HD version|restored version|high-quality', re.I)
+JUNKS = re.compile(r'https?://|www\.|archive\.org|DV25|machines and players|compatibility before|file was made by|download\b|IMDb|imdb|click here|please (visit|see)|uploaded by|transferred from|dvd|vhs|torrent|subscribe|uncompressed|HD version|restored version|high-quality|laxatives|sleep meds|clean up the mess', re.I)
 def clean_desc(d):
     d = re.sub(r'\s+', ' ', d or '').strip()
     out = [x for x in re.split(r'(?<=[.!?])\s+', d) if x and not JUNKS.search(x)]
     d = ' '.join(out).strip()
+    if len(d) > 380:
+        cut = d[:380]; k = max(cut.rfind('. '), cut.rfind('! '), cut.rfind('? '))
+        d = cut[:k + 1] if k > 120 else cut[:cut.rfind(' ')].rstrip(',;:') + '…'
     return d if len(d) >= 25 else ''
 keep, seen = [], {}
 rank = {'verified': 3, 'attributed': 2, 'declared': 1}

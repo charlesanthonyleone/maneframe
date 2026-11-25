@@ -8,6 +8,7 @@ import * as vault from './vault.js';
 import { initAdSense, sponsorFor } from './ads.js';
 import { chBadge, href, tierChip, factChip, itemByRef, api, getj, post, deviceId } from './ui.js';
 import { badge } from './art.js';
+import { initTV } from './tvmode.js';
 
 const VIEWS = {
   home: () => import('./v-home.js'), guide: () => import('./v-guide.js'), channel: () => import('./v-channel.js'), browse: () => import('./v-browse.js'), t: () => import('./v-title.js'), series: () => import('./v-title.js'),
@@ -27,7 +28,7 @@ async function boot() {
   $$('[data-brand=wordmark]').forEach(e => e.innerHTML = `${esc(D.brand.nameParts[0])}<b>${esc(D.brand.nameParts[1])}</b>`);
   await syncClock(); initAdSense();
   chs = visibleChannels(theme());
-  Player.init(); buildHeader(); buildStrip(); buildChat(); wire(); buildFoot();
+  Player.init(); buildHeader(); buildStrip(); buildChat(); initTV(); wire(); buildFoot();
   addEventListener('hashchange', route); await route();
   const last = store.get('mf.last', null); const start = chs.find(c => c.id === last) || chs.find(c => c.id === 'classics') || chs[0];
   Player.tune(start.id, { silent: true });
