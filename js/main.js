@@ -34,6 +34,7 @@ async function boot() {
   setInterval(tickClock, 1000); tickClock(); setInterval(refreshStrip, 30000); refreshStrip();
   on('theme', () => { chs = visibleChannels(theme()); buildStrip(); buildHeader(); refreshStrip(); });
   on('vault', paintAcct); paintAcct();
+  const beat = () => { if (!document.hidden && Player.P.ch) fetch(api('/api/beat'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ch: Player.P.ch.id, dev: deviceId() }), keepalive: true }).catch(() => { }); }; setInterval(beat, 30000); setTimeout(beat, 4000);
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/sw.js').catch(() => { });
 }
 
