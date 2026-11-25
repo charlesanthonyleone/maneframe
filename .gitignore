@@ -1,0 +1,6 @@
+node_modules/
+data/lineup/
+data/*.log
+data/new-candidates*.json
+.env
+*.pid

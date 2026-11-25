@@ -1,0 +1,6 @@
+{ "premieres": [
+  { "id": "yule-open-2026", "channel": "yule", "date": "2026-12-04", "time": "20:00", "item": "ia-silent-santa-claus", "title": "Yule Opening Night: Santa Claus (1925)", "blurb": "The Yule channel opens its season with a 1925 silent fantasy, with the whole room in chat." },
+  { "id": "nosferatu-1211", "channel": "nightmare", "date": "2026-12-11", "time": "22:00", "item": "ia-Nosferatu_most_complete_version_93_mins.", "title": "Live Premiere: Nosferatu (1922)", "blurb": "The most complete version we could verify, shown once on the Midnight Marathon schedule, with a watch-along in chat." },
+  { "id": "musketeers-1218", "channel": "classics", "date": "2026-12-18", "time": "20:00", "item": "iav-The_Three_Musketeers", "title": "Silent Era Night: The Three Musketeers (1921)", "blurb": "Douglas Fairbanks swashbuckles through the 1921 original. Friday is Silent Era Night on Classics." },
+  { "id": "leagues-1219", "channel": "scifi", "date": "2026-12-19", "time": "20:00", "item": "iav-20000LeaguesUndertheSea", "title": "Live Premiere: 20,000 Leagues Under the Sea (1916)", "blurb": "Early cinema's deep-sea spectacle, with underwater photography that was astonishing in 1916." }
+] }

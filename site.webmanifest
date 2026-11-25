@@ -1,0 +1,1 @@
+{ "name": "ManeFrame", "short_name": "ManeFrame", "start_url": "/", "display": "standalone", "background_color": "#07101f", "theme_color": "#07101f", "icons": [{ "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

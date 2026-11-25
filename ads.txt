@@ -1,0 +1,4 @@
+# ManeFrame ads.txt: authorised sellers. Fill after account approval, then host at https://<domain>/ads.txt
+# Format: <ad system domain>, <publisher id>, DIRECT|RESELLER, <certification authority id>
+# Google AdSense / Ad Manager (replace pub-0000000000000000 with your real publisher ID):
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

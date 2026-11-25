@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ManeFrame: free, living public-domain TV</title>
+<meta name="description" content="A living TV network and streaming catalogue of verifiably public-domain films, shows, music and documentaries. New lineups every day.">
+<meta name="theme-color" content="#07101f">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/base.css"><link rel="stylesheet" href="/css/tv.css"><link rel="stylesheet" href="/css/views.css">
+</head>
+<body>
+<a class="skip" href="#screen">Skip to the live channel</a>
+<canvas id="sky" aria-hidden="true"></canvas><div class="veil" aria-hidden="true"></div>
+<div id="themeBanner" class="tbanner" hidden></div>
+<header class="top" id="top">
+  <a class="brand" href="#/" aria-label="Home"><img class="crest" src="/assets/crest.svg" width="34" height="34" alt=""><span class="wm" data-brand="wordmark"></span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#/" data-r="home">TV</a>
+    <div class="dd"><button class="ddb" id="ddch" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="ddchp">Channels <span class="ddcur" id="ddcur"></span><span class="chev">▾</span></button><div class="ddp" id="ddchp" hidden></div></div>
+    <div class="dd"><button class="ddb" id="ddgd" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="ddgdp">Guide <span class="chev">▾</span></button><div class="ddp" id="ddgdp" hidden></div></div>
+    <a href="#/browse" data-r="browse">Catalogue</a><a href="#/eras" data-r="eras">Eras</a><a href="#/live" data-r="live">Live &amp; Sports</a><a href="#/parties" data-r="parties">Parties</a><a href="#/vault" data-r="vault">Vault</a>
+  </nav>
+  <span class="hsp"></span>
+  <form class="search" id="search" role="search" autocomplete="off"><input id="q" type="search" placeholder="Search the catalogue" aria-label="Search the catalogue"><div class="sres" id="sres" hidden></div></form>
+  <span class="clockchip"><span class="dot"></span><span id="clock"></span> ET</span>
+  <a class="chip acct" id="acct" href="#/vault" title="Your Vault (anonymous, stored on this device)"><span class="lvl" id="acctL">Lv 1</span><span class="who" id="acctW">Anonymous</span></a>
+</header>
+<main id="shell" data-route="home">
+  <div id="main">
+    <section id="tv" class="tv" aria-label="Television">
+      <div class="frame"><div class="screen" id="screen" tabindex="-1" role="region" aria-label="Live channel">
+        <div class="media" id="media"><video id="mel" playsinline preload="auto" hidden></video></div>
+        <div class="art" id="art" hidden></div><div class="ident" id="ident" hidden></div><div class="adlayer" id="adlayer" hidden></div>
+        <div class="loading" id="loading"><span class="spin"></span><span>Tuning…</span></div>
+        <div class="bug" id="bug"></div>
+        <div class="hostcard" id="hostcard" hidden></div>
+        <span class="factchip" id="factchip" hidden></span>
+        <div class="lower" id="lower"><button class="ltx" id="ltx" aria-label="Hide info" title="Hide">×</button><div class="ltk" id="ltk"></div><div class="ltt" id="ltt"></div><div class="ltm" id="ltm"></div><div class="ltn" id="ltn"></div><div class="ltw" id="ltw"></div></div>
+        <button class="lti" id="lti" aria-label="Show info" title="Show info (I)">i</button>
+        <div class="upnext" id="upnext"><span class="unk">Up next</span><span id="unT"></span><span class="unt" id="unTime"></span></div>
+        <div class="progress"><i id="prog"></i></div>
+        <div class="sndp" id="sndp" hidden><button class="tune" id="tune" type="button">🔊 Turn on sound</button><button class="tunex" id="tunex" type="button" aria-label="Keep muted and stop asking">×</button></div>
+      </div></div>
+      <div class="vbar" id="vbar" role="toolbar" aria-label="Video controls">
+        <div class="volctl"><button class="ib" id="vmute" type="button" title="Mute (M)">🔊</button><input id="vol" type="range" min="0" max="100" step="1" aria-label="Volume" title="Volume"></div>
+        <span class="vsep"></span>
+        <div class="vodctl" id="vodctl" hidden><button class="ib" id="vpp" type="button" title="Play / pause">⏯</button><button class="ib" id="vb10" type="button" title="Back 10 s">⟲10</button><input id="vseek" type="range" min="0" max="1000" value="0" aria-label="Seek"><span class="vtime" id="vtime"></span><button class="ib" id="vf10" type="button" title="Forward 10 s">10⟳</button><button class="btn sm" id="vlive" type="button">Back to live</button></div>
+        <div class="vacts" id="vacts"><button class="btn sm" id="bsave" type="button" title="Collect this title (S)">☆ Collect</button><button class="btn sm" id="bstart" type="button" title="Open this title on demand">▶ Watch from start</button><button class="btn sm" id="bparty" type="button" title="Start a watch party for this title">⌘ Party</button><button class="btn sm" id="bpip" type="button" title="Picture in picture (P)">▭ PiP</button><button class="btn sm" id="bcast" type="button" title="Chromecast">⎘ Cast</button><button class="btn sm" id="bsleep" type="button" title="Sleep timer">☾ Sleep</button></div>
+        <span class="hsp"></span>
+        <button class="ib" id="bchat" type="button" title="Show / hide chat (C)" aria-pressed="true">💬</button><button class="ib" id="btheater" type="button" title="Theater mode (T)">▭</button><button class="ib" id="bfs" type="button" title="Fullscreen (F)">⛶</button>
+      </div>
+      <nav class="strip" id="strip" aria-label="Channels"><button class="sarr l" id="sl" aria-label="Scroll channels left">‹</button><div class="srow" id="srow"></div><button class="sarr r" id="sr" aria-label="Scroll channels right">›</button></nav>
+      <div class="onnow" id="onnow"></div>
+    </section>
+    <section id="view" aria-live="polite"></section>
+  </div>
+  <aside class="chat" id="chat" aria-label="Live chat">
+    <div class="chead"><span class="ct"><b>Live chat</b><i>xat</i></span><span class="hsp"></span><button class="ib sm" id="cpop" type="button" title="Pop out chat" aria-label="Pop out chat">⧉</button><button class="ib sm" id="cx" type="button" aria-label="Hide chat" title="Hide chat (C)">×</button></div>
+    <div class="cbody"><div class="cwait"><span class="spin"></span>Connecting to chat…</div><iframe id="chatf" title="Live chat (xat)" loading="lazy" allow="clipboard-write" referrerpolicy="origin"></iframe></div>
+    <div class="cfoot"><span id="cnote">Chat by xat.</span> <a id="copen" target="_blank" rel="noopener">Open in a new tab</a></div>
+    <div class="votebox" id="votebox" hidden></div>
+  </aside>
+</main>
+<footer class="foot" id="foot"></footer>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

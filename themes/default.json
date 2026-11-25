@@ -1,0 +1,15 @@
+{
+  "id": "default", "name": "Ocean Court", "version": 1, "description": "Navy, ocean and gold under a starlit sky.",
+  "vars": {
+    "--bg0": "#040913", "--bg1": "#07101f", "--bg2": "#0b1a33", "--panel": "rgba(10,22,44,.72)", "--panel2": "rgba(14,30,58,.82)",
+    "--line": "rgba(217,180,69,.28)", "--line2": "rgba(217,180,69,.55)",
+    "--gold": "#D9B445", "--gold-hi": "#FBEFB5", "--gold-lo": "#7C5A12", "--ocean": "#2E86C1", "--ocean-deep": "#12335e",
+    "--ink": "#F4EBD7", "--ink2": "#B9C2D6", "--ink3": "#7C88A3", "--accent": "#D9B445", "--live": "#E5484D", "--ok": "#4CC38A"
+  },
+  "backdrop": { "kind": "ocean", "sky": ["#030711", "#081634", "#0f2a52"], "moon": true, "moonColor": "#F3EBD0", "stars": { "count": 220, "palette": ["#ffffff", "#bcd7ff", "#ffe9b0", "#ffc4d6", "#c8b6ff", "#a8ffe9"] }, "water": { "top": "#0b2a52", "bottom": "#040b18", "glint": "#D9B445" }, "snow": false },
+  "ornaments": { "frame": "gold", "corner": "filigree", "divider": "diamond" },
+  "planetTint": null,
+  "effects": { "snow": false, "garland": false, "glow": 1, "vignette": 0.55 },
+  "channels": [],
+  "bannerText": ""
+}

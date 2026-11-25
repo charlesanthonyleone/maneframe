@@ -1,0 +1,50 @@
+[
+ {
+  "id": "pathe",
+  "name": "Path\u00e9",
+  "color": "#C9A46A",
+  "about": "Official British Path\u00e9 newsreel archive, embedded from the rights-holder."
+ },
+ {
+  "id": "nfb",
+  "name": "NFB",
+  "color": "#7FDBFF",
+  "about": "Documentary and animation from the National Film Board of Canada's official channel."
+ },
+ {
+  "id": "baseball",
+  "name": "Baseball",
+  "color": "#C6FF00",
+  "about": "Full classic MLB games from MLB Vault; official MLB live when streaming."
+ },
+ {
+  "id": "gridiron",
+  "name": "Gridiron",
+  "color": "#FF8A3D",
+  "about": "Complete pro football games from the leagues' own channels."
+ },
+ {
+  "id": "raceday",
+  "name": "Raceday",
+  "color": "#FF2D55",
+  "about": "Live official race streams when on air (INDYCAR, NASCAR, WEC, IMSA)."
+ },
+ {
+  "id": "pitch",
+  "name": "Pitch",
+  "color": "#2ECC71",
+  "about": "Full soccer matches from MLS and Concacaf official channels."
+ },
+ {
+  "id": "rink",
+  "name": "Rink",
+  "color": "#5AC8FA",
+  "about": "Full NHL game replays from the NHL's own channel."
+ },
+ {
+  "id": "esports",
+  "name": "Esports",
+  "color": "#FF3DF0",
+  "about": "Official League of Legends Esports live matches and full VODs."
+ }
+]

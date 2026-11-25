@@ -1,0 +1,16 @@
+{
+  "id": "christmas", "name": "Yule at the Court", "version": 1, "description": "Snow on the ocean, gold and red ornaments on the lion crest, holly garland, and the Yule channel.",
+  "vars": {
+    "--bg0": "#07100e", "--bg1": "#0a1814", "--bg2": "#0e2a22", "--panel": "rgba(10,30,24,.74)", "--panel2": "rgba(16,42,34,.84)",
+    "--line": "rgba(233,196,106,.32)", "--line2": "rgba(233,196,106,.62)",
+    "--gold": "#E9C46A", "--gold-hi": "#FFF1C2", "--gold-lo": "#8A5F14", "--ocean": "#2F8F83", "--ocean-deep": "#0f3a35",
+    "--ink": "#FBF3E2", "--ink2": "#C9D8CF", "--ink3": "#86A396", "--accent": "#E9C46A", "--live": "#E5484D", "--ok": "#6BD39B",
+    "--holly": "#1F8A4C", "--berry": "#C62828"
+  },
+  "backdrop": { "kind": "ocean", "sky": ["#030b0a", "#0a2420", "#123c36"], "moon": true, "moonColor": "#FFF3D6", "stars": { "count": 200, "palette": ["#ffffff", "#ffe9b0", "#ffd0d0", "#d6ffe4", "#fff7c2"] }, "water": { "top": "#0d3a36", "bottom": "#03100e", "glint": "#F2D58A" }, "snow": true },
+  "ornaments": { "frame": "gold-holly", "corner": "holly", "divider": "star" },
+  "planetTint": { "ring": "#E9C46A", "blend": 0.18, "ornament": "bauble" },
+  "effects": { "snow": true, "garland": true, "glow": 1.15, "vignette": 0.6 },
+  "channels": ["yule"],
+  "bannerText": "Yule at the Court: the Yule channel is on air, 24 hours a day"
+}

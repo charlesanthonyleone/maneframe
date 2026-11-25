@@ -1,0 +1,534 @@
+[
+ {
+  "id": "art",
+  "name": "Art",
+  "group": "core",
+  "color": "#F9C931",
+  "adTier": "A",
+  "tagline": "Masterworks, art cinema and golden-age animation",
+  "host": {
+   "name": "Odile",
+   "style": "curator"
+  },
+  "order": 0,
+  "nights": [],
+  "borrow": [
+   "classics",
+   "comedy",
+   "music"
+  ]
+ },
+ {
+  "id": "music",
+  "name": "Music",
+  "group": "core",
+  "color": "#3D8BFF",
+  "adTier": "A",
+  "tagline": "Public-domain recordings by the hour, plus soundies and screen musicals",
+  "host": {
+   "name": "Marlowe",
+   "style": "dj"
+  },
+  "order": 1,
+  "nights": []
+ },
+ {
+  "id": "comedy",
+  "name": "Comedy",
+  "group": "core",
+  "color": "#FF8A00",
+  "adTier": "A",
+  "tagline": "Slapstick, screwball and silent clowns around the clock",
+  "host": {
+   "name": "Buster",
+   "style": "showman"
+  },
+  "order": 2,
+  "nights": []
+ },
+ {
+  "id": "scifi",
+  "name": "Sci-Fi",
+  "group": "core",
+  "color": "#9B5CFF",
+  "adTier": "A",
+  "tagline": "Creature features, rocket serials and atomic-age marvels",
+  "host": {
+   "name": "Orrin",
+   "style": "showman"
+  },
+  "order": 3,
+  "nights": []
+ },
+ {
+  "id": "classics",
+  "name": "Classics",
+  "group": "core",
+  "color": "#FF5FA2",
+  "adTier": "A",
+  "tagline": "Noir, westerns, melodrama and classic television",
+  "host": {
+   "name": "Vivian",
+   "style": "curator"
+  },
+  "order": 4,
+  "nights": [
+   {
+    "dow": 5,
+    "name": "Silent Era Night",
+    "blurb": "Restored silents from the pioneering decades, before sound changed everything.",
+    "filter": {
+     "maxYear": 1929
+    },
+    "borrow": [
+     "comedy",
+     "art",
+     "nightmare"
+    ],
+    "from_h": 20,
+    "to_h": 24
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "name": "Nature",
+  "group": "core",
+  "color": "#2EE6C9",
+  "adTier": "A",
+  "tagline": "Science, wildlife and the natural world on film",
+  "host": {
+   "name": "Elias",
+   "style": "historian"
+  },
+  "order": 5,
+  "nights": []
+ },
+ {
+  "id": "space",
+  "name": "Space",
+  "group": "core",
+  "color": "#4FC3F7",
+  "adTier": "A",
+  "tagline": "Spaceflight and the cosmos from NASA, in the public domain",
+  "host": {
+   "name": "Callisto",
+   "style": "historian"
+  },
+  "order": 6,
+  "nights": [
+   {
+    "dow": 2,
+    "name": "Space Race Night",
+    "blurb": "NASA and newsreel footage from the age of Sputnik, Mercury, Gemini and Apollo.",
+    "filter": {},
+    "from_h": 20,
+    "to_h": 24
+   }
+  ]
+ },
+ {
+  "id": "americana",
+  "name": "Americana",
+  "group": "core",
+  "color": "#C8A26B",
+  "adTier": "A",
+  "tagline": "Mid-century America from the Prelinger Archives and the Library of Congress",
+  "host": {
+   "name": "Hal",
+   "style": "historian"
+  },
+  "order": 7,
+  "nights": []
+ },
+ {
+  "id": "atlas",
+  "name": "Atlas",
+  "group": "core",
+  "color": "#C9A66B",
+  "adTier": "A",
+  "tagline": "Historic maps from the Library of Congress, 1500-1926",
+  "host": {
+   "name": "Cartier",
+   "style": "curator"
+  },
+  "order": 8,
+  "nights": [],
+  "borrow": [
+   "harbor",
+   "americana",
+   "rails"
+  ]
+ },
+ {
+  "id": "flight",
+  "name": "Flight",
+  "group": "core",
+  "color": "#90CAF9",
+  "adTier": "A",
+  "tagline": "Aircraft and aviators from the Smithsonian Air and Space Museum",
+  "host": {
+   "name": "Amelia",
+   "style": "historian"
+  },
+  "order": 9,
+  "nights": [],
+  "borrow": [
+   "space",
+   "war",
+   "americana"
+  ]
+ },
+ {
+  "id": "wild",
+  "name": "Wild",
+  "group": "core",
+  "color": "#8BC34A",
+  "adTier": "A",
+  "tagline": "Wildlife photography from Wikimedia Commons",
+  "host": {
+   "name": "Fern",
+   "style": "historian"
+  },
+  "order": 10,
+  "nights": [],
+  "borrow": [
+   "nature",
+   "farm"
+  ]
+ },
+ {
+  "id": "poster",
+  "name": "Poster",
+  "group": "core",
+  "color": "#E57373",
+  "adTier": "A",
+  "tagline": "WPA posters, 1936-1943, from the Library of Congress",
+  "host": {
+   "name": "Gus",
+   "style": "curator"
+  },
+  "order": 11,
+  "nights": [],
+  "borrow": [
+   "war",
+   "americana",
+   "health"
+  ]
+ },
+ {
+  "id": "botanica",
+  "name": "Botanica",
+  "group": "core",
+  "color": "#66BB6A",
+  "adTier": "A",
+  "tagline": "Botanical plates from Koehler's Medizinal-Pflanzen (1887)",
+  "host": {
+   "name": "Flora",
+   "style": "curator"
+  },
+  "order": 12,
+  "nights": [],
+  "borrow": [
+   "nature",
+   "farm",
+   "health"
+  ]
+ },
+ {
+  "id": "farm",
+  "name": "Farm",
+  "group": "core",
+  "color": "#9CCC65",
+  "adTier": "A",
+  "tagline": "Farms, crops, soil and rural life on film",
+  "host": {
+   "name": "Wendell",
+   "style": "historian"
+  },
+  "order": 13,
+  "nights": []
+ },
+ {
+  "id": "harbor",
+  "name": "Harbor",
+  "group": "core",
+  "color": "#2F7FBF",
+  "adTier": "A",
+  "tagline": "Ships, sailors, harbors and lighthouses from the public record",
+  "host": {
+   "name": "Captain Reed",
+   "style": "historian"
+  },
+  "order": 14,
+  "nights": []
+ },
+ {
+  "id": "rails",
+  "name": "Rails",
+  "group": "core",
+  "color": "#B5651D",
+  "adTier": "A",
+  "tagline": "Steam, diesel and the railroads that built a continent",
+  "host": {
+   "name": "Conductor Dell",
+   "style": "historian"
+  },
+  "order": 15,
+  "nights": []
+ },
+ {
+  "id": "war",
+  "name": "War",
+  "group": "history",
+  "color": "#FF3636",
+  "adTier": "B",
+  "tagline": "Documentaries, newsreels and wartime cinema from the public record",
+  "host": {
+   "name": "Major Hale",
+   "style": "historian"
+  },
+  "order": 16,
+  "nights": []
+ },
+ {
+  "id": "news",
+  "name": "News",
+  "group": "history",
+  "color": "#E8E8F0",
+  "adTier": "B",
+  "tagline": "Newsreels and documentaries from the public record",
+  "host": {
+   "name": "Lowell",
+   "style": "historian"
+  },
+  "order": 17,
+  "nights": []
+ },
+ {
+  "id": "health",
+  "name": "Health",
+  "group": "history",
+  "color": "#6FCF97",
+  "adTier": "B",
+  "tagline": "Vintage health, hygiene and medicine films",
+  "host": {
+   "name": "Dr. Pell",
+   "style": "historian"
+  },
+  "order": 18,
+  "nights": []
+ },
+ {
+  "id": "firehouse",
+  "name": "Firehouse",
+  "group": "history",
+  "color": "#FF4D2E",
+  "adTier": "B",
+  "tagline": "Firefighters, fire prevention and the fire service on film",
+  "host": {
+   "name": "Chief Marren",
+   "style": "historian"
+  },
+  "order": 19,
+  "nights": []
+ },
+ {
+  "id": "sports",
+  "name": "Sports",
+  "group": "history",
+  "color": "#00B168",
+  "adTier": "B",
+  "tagline": "Sports movies, newsreels and photographs from the golden age",
+  "host": {
+   "name": "Rocco",
+   "style": "showman"
+  },
+  "order": 20,
+  "nights": [],
+  "borrow": [
+   "americana",
+   "news"
+  ]
+ },
+ {
+  "id": "archives",
+  "name": "Public Domain Archives",
+  "group": "midnight",
+  "color": "#B0BEC5",
+  "adTier": "A",
+  "tagline": "National Archives and similar federal footage, straight from the record",
+  "host": {
+   "name": "The Archivist",
+   "style": "historian"
+  },
+  "order": 21,
+  "nights": [],
+  "borrow": [
+   "war",
+   "space",
+   "news"
+  ]
+ },
+ {
+  "id": "nightmare",
+  "name": "Nightmare",
+  "group": "midnight",
+  "color": "#D81B60",
+  "adTier": "B",
+  "tagline": "Atmosphere, dread and the uncanny. No gore, ever",
+  "host": {
+   "name": "The Night Porter",
+   "style": "mystic"
+  },
+  "order": 22,
+  "nights": [
+   {
+    "dow": 6,
+    "name": "Midnight Marathon",
+    "blurb": "Back-to-back uncanny cinema from 10 PM until dawn. Atmosphere only; no gore.",
+    "filter": {},
+    "from_h": 22,
+    "to_h": 30
+   }
+  ]
+ },
+ {
+  "id": "cult",
+  "name": "Cult",
+  "group": "midnight",
+  "color": "#E08A2E",
+  "adTier": "B",
+  "tagline": "Cult favourites and glorious oddities that pass the no-gore filter",
+  "host": {
+   "name": "Reel Reverend",
+   "style": "showman"
+  },
+  "order": 23,
+  "nights": [],
+  "borrow": [
+   "nightmare",
+   "scifi"
+  ]
+ },
+ {
+  "id": "spirituality",
+  "name": "Spirituality",
+  "group": "midnight",
+  "color": "#F4C27A",
+  "adTier": "B",
+  "tagline": "Contemplative, devotional and world-tradition films",
+  "host": {
+   "name": "Sister Aurel",
+   "style": "mystic"
+  },
+  "order": 24,
+  "nights": [],
+  "borrow": [
+   "theology",
+   "nightmare"
+  ]
+ },
+ {
+  "id": "theology",
+  "name": "Theology",
+  "group": "midnight",
+  "color": "#E7D9A6",
+  "adTier": "B",
+  "tagline": "Scripture on screen, histories of doctrine and the world's sacred texts",
+  "host": {
+   "name": "Brother Ansel",
+   "style": "historian"
+  },
+  "order": 25,
+  "nights": [],
+  "borrow": [
+   "spirituality"
+  ]
+ },
+ {
+  "id": "forbidden",
+  "name": "Forbidden Knowledge",
+  "group": "midnight",
+  "color": "#7E57C2",
+  "adTier": "B",
+  "tagline": "Animal magnetism, mesmerism, astral projection, spiritualism: presented as history",
+  "host": {
+   "name": "The Keeper",
+   "style": "mystic"
+  },
+  "order": 26,
+  "nights": [
+   {
+    "dow": 4,
+    "name": "The Mesmerists",
+    "blurb": "From animal magnetism to the stage hypnotist: a night inside the history of the hidden mind.",
+    "filter": {
+     "theme": "Mesmerism & Animal Magnetism"
+    },
+    "from_h": 20,
+    "to_h": 24
+   }
+  ],
+  "borrow": [
+   "nightmare"
+  ]
+ },
+ {
+  "id": "conspiracy",
+  "name": "Conspiracy",
+  "group": "midnight",
+  "color": "#A4B21B",
+  "adTier": "B",
+  "tagline": "Declassified fact, disputed record and folklore, each clearly labelled",
+  "host": {
+   "name": "Agent Vale",
+   "style": "historian"
+  },
+  "order": 27,
+  "nights": [
+   {
+    "dow": 3,
+    "name": "Declassified Night",
+    "blurb": "Primary-source federal records only: films and documents the government itself released.",
+    "filter": {
+     "fact": "declassified"
+    },
+    "from_h": 20,
+    "to_h": 24
+   }
+  ],
+  "borrow": [
+   "archives",
+   "war"
+  ],
+  "labels": [
+   "declassified",
+   "disputed",
+   "theory"
+  ]
+ },
+ {
+  "id": "yule",
+  "name": "Yule",
+  "group": "seasonal",
+  "color": "#E53935",
+  "adTier": "A",
+  "tagline": "Holiday classics from the public domain, wrapped for the season",
+  "host": {
+   "name": "Old Nick",
+   "style": "showman"
+  },
+  "order": 28,
+  "nights": [],
+  "borrow": [
+   "classics",
+   "americana"
+  ],
+  "seasonal": {
+   "theme": "christmas",
+   "from_": "12-01",
+   "until": "01-06"
+  }
+ }
+]

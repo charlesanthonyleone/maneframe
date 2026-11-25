@@ -1,0 +1,122 @@
+[
+ {
+  "name": "INDYCAR",
+  "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+  "url": "https://www.youtube.com/@IndyCar",
+  "live": true,
+  "group": "raceday",
+  "note": "Official INDYCAR channel: live races and full replays"
+ },
+ {
+  "name": "NASCAR",
+  "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+  "url": "https://www.youtube.com/@NASCAR",
+  "live": true,
+  "group": "raceday",
+  "note": "Official NASCAR channel"
+ },
+ {
+  "name": "FIA WEC",
+  "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+  "url": "https://www.youtube.com/@FIAWEC",
+  "live": true,
+  "group": "raceday",
+  "note": "FIA World Endurance Championship"
+ },
+ {
+  "name": "IMSA",
+  "channelId": "UC58em84jwiyM20qR-iqBDZw",
+  "url": "https://www.youtube.com/@IMSAOfficial",
+  "live": true,
+  "group": "raceday",
+  "note": "Live WeatherTech broadcasts and replays"
+ },
+ {
+  "name": "MotoGP",
+  "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+  "url": "https://www.youtube.com/@MotoGP",
+  "live": true,
+  "group": "raceday",
+  "note": "Classic full races"
+ },
+ {
+  "name": "Formula E",
+  "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+  "url": "https://www.youtube.com/@FIAFormulaE",
+  "live": true,
+  "group": "raceday",
+  "note": "ABB FIA Formula E"
+ },
+ {
+  "name": "MLB",
+  "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+  "url": "https://www.youtube.com/@MLB",
+  "live": true,
+  "group": "baseball",
+  "note": "Free live games when MLB streams them on YouTube"
+ },
+ {
+  "name": "MLB Vault",
+  "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+  "url": "https://www.youtube.com/@mlbvault",
+  "live": false,
+  "group": "baseball",
+  "note": "Full classic games"
+ },
+ {
+  "name": "UFL",
+  "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+  "url": "https://www.youtube.com/@TheUFL",
+  "live": false,
+  "group": "gridiron",
+  "note": "Complete game broadcasts"
+ },
+ {
+  "name": "MLS",
+  "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+  "url": "https://www.youtube.com/@MLS",
+  "live": false,
+  "group": "pitch",
+  "note": "Classic full matches"
+ },
+ {
+  "name": "Concacaf",
+  "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+  "url": "https://www.youtube.com/@Concacaf",
+  "live": false,
+  "group": "pitch",
+  "note": "Gold Cup and Nations League matches"
+ },
+ {
+  "name": "NHL",
+  "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+  "url": "https://www.youtube.com/@NHL",
+  "live": false,
+  "group": "rink",
+  "note": "Full game replays"
+ },
+ {
+  "name": "LoL Esports",
+  "channelId": "UCvqRdlKsE5Q8mf8YXbdIJLw",
+  "url": "https://www.youtube.com/@lolesports",
+  "live": true,
+  "group": "esports",
+  "note": "Live matches and VODs"
+ },
+ {
+  "name": "British Path\u00e9",
+  "channelId": "UCGp4u0WHLsK8OAxnvwiTyhA",
+  "url": "https://www.youtube.com/@BritishPathe",
+  "live": false,
+  "group": "pathe",
+  "note": "1896-1976 newsreels"
+ },
+ {
+  "name": "NFB",
+  "channelId": "UCeihXBww7ckKsKDF3JX13gA",
+  "url": "https://www.youtube.com/@NFB",
+  "live": false,
+  "group": "nfb",
+  "note": "Documentaries and animation from Canada's public producer"
+ }
+]

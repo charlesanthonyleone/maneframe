@@ -1,0 +1,26 @@
+{
+  "name": "ManeFrame",
+  "nameParts": ["Mane", "Frame"],
+  "tagline": "The classics, alive, all day. Free.",
+  "description": "ManeFrame is a living TV network and streaming catalogue of verifiably public-domain films, shows, music and documentaries. New lineups every day, chat beside the picture, nothing to sign up for.",
+  "domain": "maneframe.tv",
+  "domainStatus": "placeholder: register before launch",
+  "canonicalOrigin": "https://maneframe.tv",
+  "apiOrigin": "",
+  "company": "Charles Leone Productions",
+  "contactEmail": "hello@maneframe.tv",
+  "logo": { "crest": "/assets/crest.svg", "wordmark": "text", "favicon": "/assets/favicon.svg" },
+  "chat": {
+    "provider": "xat",
+    "embedUrl": "https://xat.com/embed/chat.php#id=4&gn=Flirt",
+    "openUrl": "https://xat.com/Flirt",
+    "title": "Live chat",
+    "note": "Chat is provided by xat (third party). ManeFrame has its own chat platform planned."
+  },
+  "channelNoun": "channel",
+  "timezone": "America/New_York",
+  "activeTheme": "default",
+  "legal": { "dmcaAgent": "dmca@maneframe.tv", "adultAudience": true, "minAge": 17, "note": "Adult audience; no kids mode. No 18+ material on this site." },
+  "account": { "mode": "anonymous", "leoneIdIssuer": "https://id.xatmarket.com", "syncEnabled": false },
+  "features": { "watchParties": true, "premieres": true, "chatVote": true, "hostVoice": true, "rewards": true }
+}

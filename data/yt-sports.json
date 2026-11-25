@@ -1,0 +1,5415 @@
+{
+ "note": "Official league YouTube uploads (full games/races), embedded via the YouTube IFrame player. Built by scripts/ingest-yt-sports.py.",
+ "videos": [
+  {
+   "station": "xatmotor",
+   "id": "vbmNvRGLZFs",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Mission Foods Grand Prix of Monterey",
+   "durationSec": 8756,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260908",
+   "url": "https://www.youtube.com/watch?v=vbmNvRGLZFs"
+  },
+  {
+   "station": "xatmotor",
+   "id": "BGAtZqsHsZI",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Snap-on Makers and Fixers 250 from Milwaukee",
+   "durationSec": 8298,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260901",
+   "url": "https://www.youtube.com/watch?v=BGAtZqsHsZI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "aIp5sUcFQas",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Snap-on Milwaukee Mile 250",
+   "durationSec": 8039,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260831",
+   "url": "https://www.youtube.com/watch?v=aIp5sUcFQas"
+  },
+  {
+   "station": "xatmotor",
+   "id": "TKZKvNk63sA",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Freedom 250 Grand Prix of Washington, D.C.",
+   "durationSec": 10699,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260825",
+   "url": "https://www.youtube.com/watch?v=TKZKvNk63sA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ce-Q70K3eHg",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Ontario Honda Dealers Indy at Markham",
+   "durationSec": 9153,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260817",
+   "url": "https://www.youtube.com/watch?v=ce-Q70K3eHg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "9NuTZ1yoc0g",
+   "title": "2026 NTT INDYCAR SERIES Full Race | OnlyBulls Grand Prix of Portland",
+   "durationSec": 7870,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260811",
+   "url": "https://www.youtube.com/watch?v=9NuTZ1yoc0g"
+  },
+  {
+   "station": "xatmotor",
+   "id": "pT6UiUZu0r4",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Nashville Superspeedway",
+   "durationSec": 7218,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260721",
+   "url": "https://www.youtube.com/watch?v=pT6UiUZu0r4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "kWpOxcdZ-4s",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Honda Indy 200 at Mid-Ohio",
+   "durationSec": 7595,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260707",
+   "url": "https://www.youtube.com/watch?v=kWpOxcdZ-4s"
+  },
+  {
+   "station": "xatmotor",
+   "id": "CptKcD5ccBE",
+   "title": "2026 NTT INDYCAR SERIES Full Race | XPEL Grand Prix at Road America",
+   "durationSec": 7311,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260623",
+   "url": "https://www.youtube.com/watch?v=CptKcD5ccBE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "FotTL-8mL38",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Bommarito Automotive Group 500 from WWT Raceway",
+   "durationSec": 12129,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260610",
+   "url": "https://www.youtube.com/watch?v=FotTL-8mL38"
+  },
+  {
+   "station": "xatmotor",
+   "id": "f5YzsaqgG7Q",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Chevrolet Detroit Grand Prix",
+   "durationSec": 7995,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260602",
+   "url": "https://www.youtube.com/watch?v=f5YzsaqgG7Q"
+  },
+  {
+   "station": "xatmotor",
+   "id": "3rArTW6NrI0",
+   "title": "2026 NTT INDYCAR SERIES Full Race | 110th Indianapolis 500",
+   "durationSec": 13004,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260526",
+   "url": "https://www.youtube.com/watch?v=3rArTW6NrI0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MYajcle2DWo",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Sonsio Grand Prix at Indianapolis",
+   "durationSec": 7790,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260511",
+   "url": "https://www.youtube.com/watch?v=MYajcle2DWo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "kR7Fl_xnqV8",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Acura Grand Prix of Long Beach",
+   "durationSec": 7645,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260421",
+   "url": "https://www.youtube.com/watch?v=kR7Fl_xnqV8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ulLOoS7c8UA",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Children's of Alabama Indy Grand Prix from Barber",
+   "durationSec": 8033,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260331",
+   "url": "https://www.youtube.com/watch?v=ulLOoS7c8UA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "b23ceFh2jC4",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Java House Grand Prix of Arlington",
+   "durationSec": 8330,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260317",
+   "url": "https://www.youtube.com/watch?v=b23ceFh2jC4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "m1xHOreGH4Q",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Good Ranchers 250 from Phoenix Raceway",
+   "durationSec": 6953,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260309",
+   "url": "https://www.youtube.com/watch?v=m1xHOreGH4Q"
+  },
+  {
+   "station": "xatmotor",
+   "id": "qFeoTRihdGg",
+   "title": "2026 NTT INDYCAR SERIES Full Race | Firestone Grand Prix of St. Petersburg",
+   "durationSec": 8027,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20260302",
+   "url": "https://www.youtube.com/watch?v=qFeoTRihdGg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "TV4QflfBqo4",
+   "title": "2025 INDYCAR SERIES Full Race: Borchetta Bourbon Music City Grand Prix | Nashville Superspeedway",
+   "durationSec": 7696,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250901",
+   "url": "https://www.youtube.com/watch?v=TV4QflfBqo4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "iXBGyW8qSNM",
+   "title": "2025 INDYCAR SERIES Full Race: Snap-on Milwaukee Mile 250",
+   "durationSec": 7755,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250826",
+   "url": "https://www.youtube.com/watch?v=iXBGyW8qSNM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "cItpofH0cf4",
+   "title": "2025 INDYCAR SERIES Full Race: BITNILE.COM Grand Prix of Portland | Portland International Raceway",
+   "durationSec": 8896,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250812",
+   "url": "https://www.youtube.com/watch?v=cItpofH0cf4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "-o9Uvh5lxM0",
+   "title": "2025 INDYCAR SERIES Full Race: Java House Grand Prix of Monterey | WeatherTech Raceway Laguna Seca",
+   "durationSec": 8547,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250729",
+   "url": "https://www.youtube.com/watch?v=-o9Uvh5lxM0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "UO4c-wMLhso",
+   "title": "2025 INDYCAR SERIES Full Race: Ontario Honda Dealers Indy Toronto | Exhibition Place",
+   "durationSec": 7759,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250722",
+   "url": "https://www.youtube.com/watch?v=UO4c-wMLhso"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Y3KGL7_H5Eg",
+   "title": "2025 INDYCAR SERIES Full Race: Farm to Finish 275 powered by Sukup | Iowa Speedway",
+   "durationSec": 7613,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250715",
+   "url": "https://www.youtube.com/watch?v=Y3KGL7_H5Eg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Ro0ZKi-IA-Y",
+   "title": "2025 INDYCAR SERIES Full Race: Synk 275 powered by Sukup | Iowa Speedway",
+   "durationSec": 7986,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250714",
+   "url": "https://www.youtube.com/watch?v=Ro0ZKi-IA-Y"
+  },
+  {
+   "station": "xatmotor",
+   "id": "FEV-zYjg_8E",
+   "title": "2025 INDYCAR SERIES Full Race: Honda Indy 200 at Mid-Ohio | Mid-Ohio Sports Car Course",
+   "durationSec": 7809,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250708",
+   "url": "https://www.youtube.com/watch?v=FEV-zYjg_8E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "lcy_KPxBp6E",
+   "title": "2025 INDYCAR SERIES Full Race: XPEL Grand Prix at Road America",
+   "durationSec": 8049,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250623",
+   "url": "https://www.youtube.com/watch?v=lcy_KPxBp6E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "BWdGAjYFM34",
+   "title": "Full Race | 2025 Bommarito 500 from World Wide Technology Raceway | INDYCAR SERIES",
+   "durationSec": 9600,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250617",
+   "url": "https://www.youtube.com/watch?v=BWdGAjYFM34"
+  },
+  {
+   "station": "xatmotor",
+   "id": "NOBHV4B6ohY",
+   "title": "Full Race | 2025 Chevrolet Detroit Grand Prix | INDYCAR SERIES",
+   "durationSec": 8828,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250602",
+   "url": "https://www.youtube.com/watch?v=NOBHV4B6ohY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "5E8r4jGTYgo",
+   "title": "Full Race | 2025 Indianapolis 500 from Indianapolis Motor Speedway | INDYCAR SERIES",
+   "durationSec": 11691,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250526",
+   "url": "https://www.youtube.com/watch?v=5E8r4jGTYgo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "f6EQyJ64KXM",
+   "title": "Full Race | 2025 Sonsio Grand Prix from Indianapolis Motor Speedway | INDYCAR SERIES",
+   "durationSec": 7859,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250511",
+   "url": "https://www.youtube.com/watch?v=f6EQyJ64KXM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MKMf3TuBxWw",
+   "title": "Full Race | 2025 Children's of Alabama Indy Grand Prix from Barber | INDYCAR SERIES",
+   "durationSec": 8025,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250505",
+   "url": "https://www.youtube.com/watch?v=MKMf3TuBxWw"
+  },
+  {
+   "station": "xatmotor",
+   "id": "3HRxG01JU_g",
+   "title": "Full Race | 2025 Acura Grand Prix of Long Beach | INDYCAR SERIES",
+   "durationSec": 7721,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250414",
+   "url": "https://www.youtube.com/watch?v=3HRxG01JU_g"
+  },
+  {
+   "station": "xatmotor",
+   "id": "GgoDs__TV-w",
+   "title": "Full Race | 2025 The Thermal Club INDYCAR Grand Prix | INDYCAR SERIES",
+   "durationSec": 7015,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250324",
+   "url": "https://www.youtube.com/watch?v=GgoDs__TV-w"
+  },
+  {
+   "station": "xatmotor",
+   "id": "YL3_VZDYa78",
+   "title": "Full Race | 2025 Firestone Grand Prix of St. Petersburg | INDYCAR SERIES",
+   "durationSec": 7848,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250303",
+   "url": "https://www.youtube.com/watch?v=YL3_VZDYa78"
+  },
+  {
+   "station": "xatmotor",
+   "id": "AcA3TDqzLGI",
+   "title": "2024 Big Machine Music City Grand Prix from Nashville Superspeedway | INDYCAR Full Race Replay",
+   "durationSec": 8470,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250131",
+   "url": "https://www.youtube.com/watch?v=AcA3TDqzLGI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "2WP5qOK2U-U",
+   "title": "2024 Hy-Vee Milwaukee Mile 250s - Race 2 from the Milwaukee Mile | INDYCAR SERIES Full Race Replay",
+   "durationSec": 7913,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250128",
+   "url": "https://www.youtube.com/watch?v=2WP5qOK2U-U"
+  },
+  {
+   "station": "xatmotor",
+   "id": "7-sv3_ly3fM",
+   "title": "2024 Hy-Vee Milwaukee Mile 250s - Race 1 from the Milwaukee Mile | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8865,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250124",
+   "url": "https://www.youtube.com/watch?v=7-sv3_ly3fM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MI4wE6aKCoo",
+   "title": "2024 BITNILE.COM Grand Prix of Portland | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8428,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250121",
+   "url": "https://www.youtube.com/watch?v=MI4wE6aKCoo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "1YXb6lUjDPY",
+   "title": "2024 Bommarito 500 from World Wide Technology Raceway | INDYCAR SERIES Full Race Replay",
+   "durationSec": 9907,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250117",
+   "url": "https://www.youtube.com/watch?v=1YXb6lUjDPY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "PJ4eos2HvZA",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Talladega Superspeedway",
+   "durationSec": 12548,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20261027",
+   "url": "https://www.youtube.com/watch?v=PJ4eos2HvZA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "d0dBHLvi8UQ",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Phoenix Raceway",
+   "durationSec": 11205,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20261020",
+   "url": "https://www.youtube.com/watch?v=d0dBHLvi8UQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "YNXRzfG2_Jg",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Charlotte Motor Speedway",
+   "durationSec": 10739,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20261013",
+   "url": "https://www.youtube.com/watch?v=YNXRzfG2_Jg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "H3xmYxMf6GU",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Las Vegas Motor Speedway",
+   "durationSec": 10140,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20261006",
+   "url": "https://www.youtube.com/watch?v=H3xmYxMf6GU"
+  },
+  {
+   "station": "xatmotor",
+   "id": "WU7yPaUe2LQ",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Kansas Speedway",
+   "durationSec": 10710,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260929",
+   "url": "https://www.youtube.com/watch?v=WU7yPaUe2LQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "rnTV8Ju2DSU",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Bristol Motor Speedway",
+   "durationSec": 12005,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260922",
+   "url": "https://www.youtube.com/watch?v=rnTV8Ju2DSU"
+  },
+  {
+   "station": "xatmotor",
+   "id": "TkeSuY3t6iY",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 World Wide Technology Raceway",
+   "durationSec": 14222,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260915",
+   "url": "https://www.youtube.com/watch?v=TkeSuY3t6iY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "1Dwui77-P8I",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Darlington Raceway",
+   "durationSec": 15288,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260908",
+   "url": "https://www.youtube.com/watch?v=1Dwui77-P8I"
+  },
+  {
+   "station": "xatmotor",
+   "id": "hDw6KI5RMtU",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 Daytona International Speedway",
+   "durationSec": 11058,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260901",
+   "url": "https://www.youtube.com/watch?v=hDw6KI5RMtU"
+  },
+  {
+   "station": "xatmotor",
+   "id": "o3Xeb5AHn1M",
+   "title": "NASCAR Cup Series Full Race Replay | 2026 New Hampshire Motor Speedway",
+   "durationSec": 12561,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260825",
+   "url": "https://www.youtube.com/watch?v=o3Xeb5AHn1M"
+  },
+  {
+   "station": "xatmotor",
+   "id": "inBeru9P_kQ",
+   "title": "NASCAR Cup Series Full Race Replay | Richmond Raceway",
+   "durationSec": 11135,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260818",
+   "url": "https://www.youtube.com/watch?v=inBeru9P_kQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "iyRNXEYQXs0",
+   "title": "NASCAR Cup Series Full Race Replay | Iowa Speedway",
+   "durationSec": 10915,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260811",
+   "url": "https://www.youtube.com/watch?v=iyRNXEYQXs0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "bYLzOrulYXQ",
+   "title": "NASCAR Cup Series Full Race Replay | Indianapolis Motor Speedway",
+   "durationSec": 11671,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260728",
+   "url": "https://www.youtube.com/watch?v=bYLzOrulYXQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "m0_EkPFbxEA",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 North Wilkesboro Speedway",
+   "durationSec": 10622,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260721",
+   "url": "https://www.youtube.com/watch?v=m0_EkPFbxEA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ZnKhHP-02_o",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 EchoPark Speedway",
+   "durationSec": 10524,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260714",
+   "url": "https://www.youtube.com/watch?v=ZnKhHP-02_o"
+  },
+  {
+   "station": "xatmotor",
+   "id": "0UPlwfFpLqE",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Chicagoland Speedway",
+   "durationSec": 11720,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260707",
+   "url": "https://www.youtube.com/watch?v=0UPlwfFpLqE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "i1JyVBAhHfc",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Sonoma Raceway",
+   "durationSec": 9928,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260630",
+   "url": "https://www.youtube.com/watch?v=i1JyVBAhHfc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ee1ANki3R0Y",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Naval Base Coronado",
+   "durationSec": 14078,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260623",
+   "url": "https://www.youtube.com/watch?v=ee1ANki3R0Y"
+  },
+  {
+   "station": "xatmotor",
+   "id": "IO1zJngNEy8",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Pocono Raceway",
+   "durationSec": 10974,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260616",
+   "url": "https://www.youtube.com/watch?v=IO1zJngNEy8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Qfhc-UNoZa4",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Michigan International Speedway",
+   "durationSec": 13316,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260609",
+   "url": "https://www.youtube.com/watch?v=Qfhc-UNoZa4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "WLNwokC-0IY",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Nashville Superspeedway",
+   "durationSec": 13958,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260602",
+   "url": "https://www.youtube.com/watch?v=WLNwokC-0IY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ZH6XAJCW5d0",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Coca-Cola 600",
+   "durationSec": 18234,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260526",
+   "url": "https://www.youtube.com/watch?v=ZH6XAJCW5d0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "KLTdVduLQuw",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 All-Star Race at Dover Motor Speedway",
+   "durationSec": 14908,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260519",
+   "url": "https://www.youtube.com/watch?v=KLTdVduLQuw"
+  },
+  {
+   "station": "xatmotor",
+   "id": "q4lOiwdl4-E",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Watkins Glen International",
+   "durationSec": 9415,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260512",
+   "url": "https://www.youtube.com/watch?v=q4lOiwdl4-E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "7stFyRCcaGQ",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Texas Motor Speedway",
+   "durationSec": 11824,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260505",
+   "url": "https://www.youtube.com/watch?v=7stFyRCcaGQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "fH2etFHkKt0",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Talladega Superspeedway",
+   "durationSec": 13377,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260428",
+   "url": "https://www.youtube.com/watch?v=fH2etFHkKt0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "vyaTfaqhS2U",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Kansas Speedway",
+   "durationSec": 10509,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260421",
+   "url": "https://www.youtube.com/watch?v=vyaTfaqhS2U"
+  },
+  {
+   "station": "xatmotor",
+   "id": "vnYXZLB4LOQ",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Bristol Motor Speedway",
+   "durationSec": 11301,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260414",
+   "url": "https://www.youtube.com/watch?v=vnYXZLB4LOQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "FBFMrkE8bng",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Martinsville Speedway",
+   "durationSec": 10529,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260331",
+   "url": "https://www.youtube.com/watch?v=FBFMrkE8bng"
+  },
+  {
+   "station": "xatmotor",
+   "id": "esr4uRfjO1c",
+   "title": "NASCAR Cup Series Full Race Replay: 2026 Darlington Raceway",
+   "durationSec": 11885,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260324",
+   "url": "https://www.youtube.com/watch?v=esr4uRfjO1c"
+  },
+  {
+   "station": "xatmotor",
+   "id": "uIjkjzGHCKA",
+   "title": "2026 Las Vegas Motor Speedway | NASCAR Cup Series Full Race Replay",
+   "durationSec": 10111,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260317",
+   "url": "https://www.youtube.com/watch?v=uIjkjzGHCKA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "cQnFHz4wGfM",
+   "title": "2026 Phoenix Raceway | NASCAR Cup Series Full Race Replay",
+   "durationSec": 13382,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260310",
+   "url": "https://www.youtube.com/watch?v=cQnFHz4wGfM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "7qFHXrIbPq4",
+   "title": "2026 Circuit of the Americas | NASCAR Cup Series Full Race Replay",
+   "durationSec": 11155,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260303",
+   "url": "https://www.youtube.com/watch?v=7qFHXrIbPq4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "qOvWbWcf6Ys",
+   "title": "2026 EchoPark Speedway at Atlanta | NASCAR Cup Series Full Race Replay",
+   "durationSec": 13994,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260224",
+   "url": "https://www.youtube.com/watch?v=qOvWbWcf6Ys"
+  },
+  {
+   "station": "xatmotor",
+   "id": "vIhaXEOh5OU",
+   "title": "2026 Daytona 500 | NASCAR Cup Series Full Race Replay",
+   "durationSec": 14428,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260217",
+   "url": "https://www.youtube.com/watch?v=vIhaXEOh5OU"
+  },
+  {
+   "station": "xatmotor",
+   "id": "DUrY9VLCP5E",
+   "title": "2026 NASCAR Cup Series Full Race: Cook Out Clash at Bowman Gray Stadium",
+   "durationSec": 11159,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20260207",
+   "url": "https://www.youtube.com/watch?v=DUrY9VLCP5E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "-K-GkXe70Vk",
+   "title": "1979 Daytona 500 | NASCAR Classic Full Race Replay",
+   "durationSec": 10872,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20170925",
+   "url": "https://www.youtube.com/watch?v=-K-GkXe70Vk"
+  },
+  {
+   "station": "xatmotor",
+   "id": "dsq4za8C_xI",
+   "title": "NASCAR Full Race Replay: 2005 Daytona 500",
+   "durationSec": 11778,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200211",
+   "url": "https://www.youtube.com/watch?v=dsq4za8C_xI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "uv6Xf6o2Gfk",
+   "title": "NASCAR Full Race Replay: 2004 Daytona 500",
+   "durationSec": 10864,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200206",
+   "url": "https://www.youtube.com/watch?v=uv6Xf6o2Gfk"
+  },
+  {
+   "station": "xatmotor",
+   "id": "xlSII0KF5jQ",
+   "title": "2003 Darlington Raceway: 'No, I've never!' | NASCAR Classic Full Race Replay",
+   "durationSec": 12688,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200514",
+   "url": "https://www.youtube.com/watch?v=xlSII0KF5jQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "wooxoA5PkGE",
+   "title": "2001 Pepsi 400 from Daytona International Speedway | NASCAR Classic Full Race Replay",
+   "durationSec": 8285,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200828",
+   "url": "https://www.youtube.com/watch?v=wooxoA5PkGE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "70tyWDK26-I",
+   "title": "2005 UAW-Ford 500 from Talladega Superspeedway | Classic NASCAR Full Race Replay",
+   "durationSec": 13640,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20210422",
+   "url": "https://www.youtube.com/watch?v=70tyWDK26-I"
+  },
+  {
+   "station": "xatmotor",
+   "id": "RdeNqB7ahh4",
+   "title": "Dale Jr. drives No. 3 to Victory Lane | 2010 Subway Jalapeno 250 | NASCAR Classic Full Race Replay",
+   "durationSec": 5807,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20201217",
+   "url": "https://www.youtube.com/watch?v=RdeNqB7ahh4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "JUAAalG4YeU",
+   "title": "1992 Hooters 500 from Atlanta Motor Speedway | NASCAR Classic Full Race Replay",
+   "durationSec": 12721,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20201229",
+   "url": "https://www.youtube.com/watch?v=JUAAalG4YeU"
+  },
+  {
+   "station": "xatmotor",
+   "id": "1ADmmABclOE",
+   "title": "2000 Coca-Cola 600 Charlotte Motor Speedway: Classic NASCAR Full Race Replay | NASCAR Cup Series",
+   "durationSec": 13121,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200528",
+   "url": "https://www.youtube.com/watch?v=1ADmmABclOE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "K7W1de6ruLA",
+   "title": "NASCAR Classic Full Race: 2013 Daytona 500 | Jimmie Johnson's second Daytona 500 win",
+   "durationSec": 12635,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200408",
+   "url": "https://www.youtube.com/watch?v=K7W1de6ruLA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "sL7Dq1WQciA",
+   "title": "NASCAR Classic Full Race: 1985 Valleydale 500 from Bristol Motor Speedway",
+   "durationSec": 12045,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200409",
+   "url": "https://www.youtube.com/watch?v=sL7Dq1WQciA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "RbhwDChKnHM",
+   "title": "Gordon door slams Busch | 2011 Subway Fresh Fit 500 from Phoenix | NASCAR Classic Full Race Replay",
+   "durationSec": 12873,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20201105",
+   "url": "https://www.youtube.com/watch?v=RbhwDChKnHM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "5fLV88Zd3Q8",
+   "title": "1999 Winston 500 from Talladega Superspeedway | NASCAR Classic Full Race Replay",
+   "durationSec": 8871,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20211216",
+   "url": "https://www.youtube.com/watch?v=5fLV88Zd3Q8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Yxx9oXU5ZF0",
+   "title": "NASCAR Classic Full Race: Dale Earnhardt rattles Terry Labonte's cage | 1999 Bristol Night Race",
+   "durationSec": 9195,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200407",
+   "url": "https://www.youtube.com/watch?v=Yxx9oXU5ZF0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "GsSDgeC0ni4",
+   "title": "NASCAR Full Race Replay: 2002 Daytona 500",
+   "durationSec": 12745,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200130",
+   "url": "https://www.youtube.com/watch?v=GsSDgeC0ni4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "1cN6FoNGQX8",
+   "title": "2012 Irwin Tools Night Race at Bristol Motor Speedway | NASCAR Classic Full Race Replays",
+   "durationSec": 12283,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200917",
+   "url": "https://www.youtube.com/watch?v=1cN6FoNGQX8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "wdYmRTgiTY4",
+   "title": "NASCAR Full Race Replay: 2006 Daytona 500 | Daytona International Speedway",
+   "durationSec": 10413,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200213",
+   "url": "https://www.youtube.com/watch?v=wdYmRTgiTY4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "4b79IQXoBD4",
+   "title": "2012 Quicken Loans 400 from Michigan Internatonal Speedway | NASCAR Classic Full Race Replay",
+   "durationSec": 12712,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200618",
+   "url": "https://www.youtube.com/watch?v=4b79IQXoBD4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "jlbQiBHCFBA",
+   "title": "NASCAR Classic Full Race: Jeff Gordon vs. Rusty Wallace, Round 2 : 2002 Bristol Motor Speedway",
+   "durationSec": 10206,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200403",
+   "url": "https://www.youtube.com/watch?v=jlbQiBHCFBA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MSB6ZwmCzuQ",
+   "title": "NASCAR Full Race Replay: Stewart wins title over Edwards | Homestead-Miami Speedway 2011",
+   "durationSec": 3091,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20140515",
+   "url": "https://www.youtube.com/watch?v=MSB6ZwmCzuQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "3RcJCG55-dQ",
+   "title": "Classic NASCAR Full Race Replay: Tony Stewart wins 2011 championship at Homestead-Miami",
+   "durationSec": 14142,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=3RcJCG55-dQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "HJzhM1iXRlc",
+   "title": "NASCAR Classic Full Race: Jeff Gordon vs. Rusty Wallace, Round 1 : 1997 Bristol Motor Speedway",
+   "durationSec": 9457,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200402",
+   "url": "https://www.youtube.com/watch?v=HJzhM1iXRlc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "_m8NlERsNDo",
+   "title": "Classic Full Race Replay: Bill Elliott's first win | 1983 Winston Western 500 | Riverside",
+   "durationSec": 11897,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200227",
+   "url": "https://www.youtube.com/watch?v=_m8NlERsNDo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "y-5nQprMLFg",
+   "title": "NASCAR Full Race Replay: 2003 Daytona 500",
+   "durationSec": 10424,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200204",
+   "url": "https://www.youtube.com/watch?v=y-5nQprMLFg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "J5e8ZDP1hx8",
+   "title": "NASCAR Classic Full Race: Jeff Gordon and Jeff Burton tangle at Texas | 2010 Texas Motor Speedway",
+   "durationSec": 13707,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200401",
+   "url": "https://www.youtube.com/watch?v=J5e8ZDP1hx8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "gWlw6KxhF1s",
+   "title": "Dale Jr. coins 'It's Bristol Baby' 2004 Sharpie 500 | Classic full race replay",
+   "durationSec": 11228,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20210401",
+   "url": "https://www.youtube.com/watch?v=gWlw6KxhF1s"
+  },
+  {
+   "station": "xatmotor",
+   "id": "p-93-BdOw4A",
+   "title": "'Here kitty kitty': Tony Stewart's 2007 Brickyard 400 win at Indy : NASCAR Classic Full Race Replay",
+   "durationSec": 13880,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200702",
+   "url": "https://www.youtube.com/watch?v=p-93-BdOw4A"
+  },
+  {
+   "station": "xatmotor",
+   "id": "U9kG-vW7zG0",
+   "title": "2002 Aaron's 499 | Dale Jr. goes back-to-back at Talladega | NASCAR Classic Full Race Replay",
+   "durationSec": 10998,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20211202",
+   "url": "https://www.youtube.com/watch?v=U9kG-vW7zG0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "coUFKLxwpUs",
+   "title": "1995 Miller Genuine Draft 500 from Dover | NASCAR Classic Full Race Replay",
+   "durationSec": 11976,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20210513",
+   "url": "https://www.youtube.com/watch?v=coUFKLxwpUs"
+  },
+  {
+   "station": "xatmotor",
+   "id": "GLL7gjjPPO8",
+   "title": "2009 Southern 500 from Darlington Raceway | NASCAR Cup Series Classic Full Race Replay",
+   "durationSec": 11545,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20210902",
+   "url": "https://www.youtube.com/watch?v=GLL7gjjPPO8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "GHn1I9oOm6A",
+   "title": "1998 NASCAR Thunder Special Motegi 500 | NASCAR in Japan | NASCAR Classic Full Race Replay",
+   "durationSec": 8048,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20201124",
+   "url": "https://www.youtube.com/watch?v=GHn1I9oOm6A"
+  },
+  {
+   "station": "xatmotor",
+   "id": "2XZHf77w_30",
+   "title": "NASCAR Full Race Replay: 1987 Holly Farms 400 | North Wilkesboro Speedway",
+   "durationSec": 7726,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20191213",
+   "url": "https://www.youtube.com/watch?v=2XZHf77w_30"
+  },
+  {
+   "station": "xatmotor",
+   "id": "-6p_B-MYcfM",
+   "title": "1998 Pepsi 400 from Daytona International Speedway | NASCAR Classic Full Race Replays",
+   "durationSec": 8742,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200827",
+   "url": "https://www.youtube.com/watch?v=-6p_B-MYcfM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "2MHNS1ajQ8Y",
+   "title": "2005 Dickies 500 from Texas Motor Speedway | NASCAR Classic Full Race Replay",
+   "durationSec": 12745,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20201022",
+   "url": "https://www.youtube.com/watch?v=2MHNS1ajQ8Y"
+  },
+  {
+   "station": "xatmotor",
+   "id": "QUojh5tcg-o",
+   "title": "NASCAR Classic Full Race: Dale Earnhardt vs. Terry Labonte, Round 1 | 1995 Bristol Night Race",
+   "durationSec": 9770,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200406",
+   "url": "https://www.youtube.com/watch?v=QUojh5tcg-o"
+  },
+  {
+   "station": "xatmotor",
+   "id": "1mS2P0DT8tc",
+   "title": "Dale Jr. & Tony Stewart tangle at Pikes Peak | 1998 Lycos.com 250 | NASCAR Classic Full Race Replay",
+   "durationSec": 7617,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20201210",
+   "url": "https://www.youtube.com/watch?v=1mS2P0DT8tc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ICru5eztIDM",
+   "title": "1998 NAPA Autocare 500 from Martinsville Speedway | NASCAR Classic Full Race Replay",
+   "durationSec": 13383,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20211028",
+   "url": "https://www.youtube.com/watch?v=ICru5eztIDM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "i2VrbPwt1DA",
+   "title": "NASCAR Full Race Replay: 1987 First Union 400 | North Wilkesboro Speedway",
+   "durationSec": 8206,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20191213",
+   "url": "https://www.youtube.com/watch?v=i2VrbPwt1DA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Kdp_V2mc15w",
+   "title": "Full Race Replay: 1994 Southern 500 | Darlington Raceway | Junior Johnson's last win as a car owner",
+   "durationSec": 11072,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20200109",
+   "url": "https://www.youtube.com/watch?v=Kdp_V2mc15w"
+  },
+  {
+   "station": "xatmotor",
+   "id": "u0Oq-9eeTqQ",
+   "title": "1989 Daytona 500 | NASCAR Classic Full Race Replay",
+   "durationSec": 10258,
+   "channel": "NASCAR",
+   "channelId": "UCuN9hYw2RpoAW8rZ3VK3isA",
+   "uploadDate": "20220120",
+   "url": "https://www.youtube.com/watch?v=u0Oq-9eeTqQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Yjuc17SFX2o",
+   "title": "Full Race | TotalEnergies 6 Hours of Spa 2026 | FIA WEC",
+   "durationSec": 25216,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20260529",
+   "url": "https://www.youtube.com/watch?v=Yjuc17SFX2o"
+  },
+  {
+   "station": "xatmotor",
+   "id": "NzwInFiJnM4",
+   "title": "Full Race | 6 Hours of COTA 2026 | FIA WEC",
+   "durationSec": 25252,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20261004",
+   "url": "https://www.youtube.com/watch?v=NzwInFiJnM4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "a3FokMAJ4zE",
+   "title": "Full Race | 6 Hours of Imola 2026 | FIA WEC",
+   "durationSec": 25323,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20260513",
+   "url": "https://www.youtube.com/watch?v=a3FokMAJ4zE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "F0nKaSoBZ9E",
+   "title": "Full Race | 24 Hours of Le Mans 2025 | FIA WEC",
+   "durationSec": 92312,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20251213",
+   "url": "https://www.youtube.com/watch?v=F0nKaSoBZ9E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "TmHyWOes_w0",
+   "title": "Full Race | Rolex 6 Hours of S\u00e3o Paulo 2026 | FIA WEC",
+   "durationSec": 25317,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20260802",
+   "url": "https://www.youtube.com/watch?v=TmHyWOes_w0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "717RAK0T9OM",
+   "title": "Full Race | 24 Hours of Le Mans 2026 | FIA WEC",
+   "durationSec": 94921,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20260705",
+   "url": "https://www.youtube.com/watch?v=717RAK0T9OM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "6OLHXDTcI_8",
+   "title": "Full Race | 6 Hours of Fuji 2026 | FIA WEC",
+   "durationSec": 25394,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20261025",
+   "url": "https://www.youtube.com/watch?v=6OLHXDTcI_8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "XTqHhCzcQhw",
+   "title": "Full Race I 2024 24 Hours of Le Mans I FIA WEC",
+   "durationSec": 94486,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240709",
+   "url": "https://www.youtube.com/watch?v=XTqHhCzcQhw"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MxVhEygWR10",
+   "title": "Full Race | TotalEnergies 6 Hours of Spa 2025 | FIA WEC",
+   "durationSec": 25679,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20250517",
+   "url": "https://www.youtube.com/watch?v=MxVhEygWR10"
+  },
+  {
+   "station": "xatmotor",
+   "id": "7x4eNfpi5VM",
+   "title": "Full Race | 6 Hours of Fuji 2025 | FIA WEC",
+   "durationSec": 25640,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20251005",
+   "url": "https://www.youtube.com/watch?v=7x4eNfpi5VM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "YMNl63CpLyc",
+   "title": "Full Race | Bapco Energies 8 Hours of Bahrain 2025 | FIA WEC",
+   "durationSec": 33401,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20251115",
+   "url": "https://www.youtube.com/watch?v=YMNl63CpLyc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "q9Y8Ijn1DKg",
+   "title": "Full Race | 6 Hours of Imola 2025 | FIA WEC",
+   "durationSec": 25428,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20250427",
+   "url": "https://www.youtube.com/watch?v=q9Y8Ijn1DKg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "en3VGUWKaYI",
+   "title": "Full Race | 6 Hours of COTA 2025 | FIA WEC",
+   "durationSec": 25474,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20250913",
+   "url": "https://www.youtube.com/watch?v=en3VGUWKaYI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ciSNHrKrkeQ",
+   "title": "Full Race I 2023 24 Hours of Le Mans I FIA WEC",
+   "durationSec": 94307,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20230701",
+   "url": "https://www.youtube.com/watch?v=ciSNHrKrkeQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "By5yJHPDAVA",
+   "title": "Full Race | 24 Hours of Le Mans 2015 | FIA WEC",
+   "durationSec": 91900,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20260608",
+   "url": "https://www.youtube.com/watch?v=By5yJHPDAVA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "l627yZDiGqU",
+   "title": "Full Race I 2023 1000 Miles of Sebring I FIA WEC",
+   "durationSec": 32402,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20230326",
+   "url": "https://www.youtube.com/watch?v=l627yZDiGqU"
+  },
+  {
+   "station": "xatmotor",
+   "id": "tHPKqTHGzBo",
+   "title": "Full Race I 2024 TotalEnergies 6 Hours of Spa I FIA WEC",
+   "durationSec": 31906,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240519",
+   "url": "https://www.youtube.com/watch?v=tHPKqTHGzBo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "BA9Yc8LMraM",
+   "title": "FULL RACE | 2018 6 Hours of Shanghai | FIA WEC",
+   "durationSec": 25654,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20181209",
+   "url": "https://www.youtube.com/watch?v=BA9Yc8LMraM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "XC-0jRaA_G4",
+   "title": "Full Race I 2025 Qatar 1812 KM I FIA WEC",
+   "durationSec": 39709,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20250307",
+   "url": "https://www.youtube.com/watch?v=XC-0jRaA_G4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "8TSDqSO3npQ",
+   "title": "Full Race I 2024 Bapco Energies 8 Hours of Bahrain I FIA WEC",
+   "durationSec": 32869,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20241109",
+   "url": "https://www.youtube.com/watch?v=8TSDqSO3npQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "c5MzqYFFH2M",
+   "title": "Full Race | Rolex 6 Hours of S\u00e3o Paulo 2025 | FIA WEC",
+   "durationSec": 25649,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20250719",
+   "url": "https://www.youtube.com/watch?v=c5MzqYFFH2M"
+  },
+  {
+   "station": "xatmotor",
+   "id": "0tcBTlU2rrk",
+   "title": "FULL RACE | 2012 6 Hours of Spa | FIA WEC",
+   "durationSec": 25450,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20220512",
+   "url": "https://www.youtube.com/watch?v=0tcBTlU2rrk"
+  },
+  {
+   "station": "xatmotor",
+   "id": "b00gYutqcdo",
+   "title": "FULL RACE | 2017 24 Hours of Le Mans | Race Start | FIA WEC",
+   "durationSec": 5310,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20170714",
+   "url": "https://www.youtube.com/watch?v=b00gYutqcdo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "oQTPBLh3_0k",
+   "title": "FULL RACE | 6 Hours of Spa-Francorchamps 2015",
+   "durationSec": 25206,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20220501",
+   "url": "https://www.youtube.com/watch?v=oQTPBLh3_0k"
+  },
+  {
+   "station": "xatmotor",
+   "id": "lsz4XnErrhw",
+   "title": "FULL RACE | 2017 6 Hours of Silverstone | FIA WEC",
+   "durationSec": 25500,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20170505",
+   "url": "https://www.youtube.com/watch?v=lsz4XnErrhw"
+  },
+  {
+   "station": "xatmotor",
+   "id": "shYGo4KwC0k",
+   "title": "Full Race I 2024 6 Hours of Imola I FIA WEC",
+   "durationSec": 25288,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240428",
+   "url": "https://www.youtube.com/watch?v=shYGo4KwC0k"
+  },
+  {
+   "station": "xatmotor",
+   "id": "H9_qSQj9ifM",
+   "title": "Full Race I 2024 6 Hours of COTA I FIA WEC",
+   "durationSec": 25479,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240908",
+   "url": "https://www.youtube.com/watch?v=H9_qSQj9ifM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "_HDLL94sbB0",
+   "title": "Full Race I 2023 8 Hours of Bahrain I FIA WEC",
+   "durationSec": 32376,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20231112",
+   "url": "https://www.youtube.com/watch?v=_HDLL94sbB0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "6aNlfSOh4ks",
+   "title": "Full Race I 2024 6 Hours of Fuji I FIA WEC",
+   "durationSec": 25554,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240922",
+   "url": "https://www.youtube.com/watch?v=6aNlfSOh4ks"
+  },
+  {
+   "station": "xatmotor",
+   "id": "9Hz9abGiHtI",
+   "title": "FULL RACE |2021 24 Hours of Le Mans | Part 1 | FIA WEC",
+   "durationSec": 28852,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20211021",
+   "url": "https://www.youtube.com/watch?v=9Hz9abGiHtI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "CroCGHxVX_Y",
+   "title": "FULL RACE | 2019 1000 Miles of Sebring | FIA WEC",
+   "durationSec": 32708,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20190405",
+   "url": "https://www.youtube.com/watch?v=CroCGHxVX_Y"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ftEbO9GVFFY",
+   "title": "Full Race I 2024 Qatar Airways Qatar 1812 KM I FIA WEC",
+   "durationSec": 39315,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240309",
+   "url": "https://www.youtube.com/watch?v=ftEbO9GVFFY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "g4QFgKwhva4",
+   "title": "Full Race I 2023 6 Hours of Monza I FIA WEC",
+   "durationSec": 24931,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20230715",
+   "url": "https://www.youtube.com/watch?v=g4QFgKwhva4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "sabM9w6UJNQ",
+   "title": "FULL RACE | 2019 TOTAL 6 Hours of Spa-Francorchamps | FIA WEC",
+   "durationSec": 25136,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20190527",
+   "url": "https://www.youtube.com/watch?v=sabM9w6UJNQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "c2RG9LHn0z0",
+   "title": "Full Race I 2024 Rolex 6 Hours of S\u00e3o Paulo I FIA WEC",
+   "durationSec": 25645,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20240721",
+   "url": "https://www.youtube.com/watch?v=c2RG9LHn0z0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "TuBinceEtzA",
+   "title": "FULL RACE | 2016 6 Hours of Silverstone | FIA WEC",
+   "durationSec": 29380,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20170407",
+   "url": "https://www.youtube.com/watch?v=TuBinceEtzA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "HJq7LMLD7ao",
+   "title": "FULL RACE | 2014 6 Hours of Fuji | FIA WEC",
+   "durationSec": 25193,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20220820",
+   "url": "https://www.youtube.com/watch?v=HJq7LMLD7ao"
+  },
+  {
+   "station": "xatmotor",
+   "id": "8ltsolMB-0s",
+   "title": "Full Race I 2023 FIA WEC 6 Hours of Portim\u00e3o I FIA WEC",
+   "durationSec": 25241,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20230423",
+   "url": "https://www.youtube.com/watch?v=8ltsolMB-0s"
+  },
+  {
+   "station": "xatmotor",
+   "id": "S2mr-RQuVi8",
+   "title": "FULL RACE | 2019 6 Hours of Fuji | FIA WEC",
+   "durationSec": 25694,
+   "channel": "FIA WEC",
+   "channelId": "UCwU7U7PiarcJKLjDJTnANjw",
+   "uploadDate": "20191027",
+   "url": "https://www.youtube.com/watch?v=S2mr-RQuVi8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "dXUjAgaXxPo",
+   "title": "S\u00e3o Paulo FULL race | Season 11 Replay \ud83c\udde7\ud83c\uddf7",
+   "durationSec": 4341,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20251129",
+   "url": "https://www.youtube.com/watch?v=dXUjAgaXxPo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MbXeyZEd8Lc",
+   "title": "Season 11 Mexico City E-Prix Full Race Replay | Formula E",
+   "durationSec": 3015,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260105",
+   "url": "https://www.youtube.com/watch?v=MbXeyZEd8Lc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "cmVeYFVLHno",
+   "title": "FULL RACE REPLAY \u23ea | The Season 10 Title Decider | 2024 London E-Prix Round 16 | Formula E",
+   "durationSec": 3609,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260808",
+   "url": "https://www.youtube.com/watch?v=cmVeYFVLHno"
+  },
+  {
+   "station": "xatmotor",
+   "id": "POXeUm_jWfE",
+   "title": "Season 1 Miami E-Prix Full Race Replay | Formula E",
+   "durationSec": 3475,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260126",
+   "url": "https://www.youtube.com/watch?v=POXeUm_jWfE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "STYLFSNB2JY",
+   "title": "FULL RACE REPLAY | 2024 Monaco E-Prix Round 8 | Formula E",
+   "durationSec": 3763,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260512",
+   "url": "https://www.youtube.com/watch?v=STYLFSNB2JY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "NvUtBAtjwEY",
+   "title": "Formula E 2021 Monaco E-Prix  Full Race Replay | Formula E",
+   "durationSec": 3181,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20251225",
+   "url": "https://www.youtube.com/watch?v=NvUtBAtjwEY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "rjR3eYXoQAI",
+   "title": "FULL RACE REPLAY | 2019 Sanya E-Prix Round 6 | Formula E",
+   "durationSec": 4242,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260615",
+   "url": "https://www.youtube.com/watch?v=rjR3eYXoQAI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "sF1PGXP4kas",
+   "title": "2021 Valencia E-Prix Round 6 Full Race Replay | Formula E",
+   "durationSec": 3749,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260318",
+   "url": "https://www.youtube.com/watch?v=sF1PGXP4kas"
+  },
+  {
+   "station": "xatmotor",
+   "id": "hEJ9COLhaY0",
+   "title": "FULL RACE REPLAY | 2025 Berlin E-Prix Round 14 | Formula E",
+   "durationSec": 3224,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260426",
+   "url": "https://www.youtube.com/watch?v=hEJ9COLhaY0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "aT6esm8y-Lo",
+   "title": "2021 Diriyah E-Prix Round 1 Full Race Replay | Formula E",
+   "durationSec": 3150,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20260212",
+   "url": "https://www.youtube.com/watch?v=aT6esm8y-Lo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "s-_frB4j0Sc",
+   "title": "FULL RACE! Formula E - 2021 Monaco E-Prix | Round 7, Season 7",
+   "durationSec": 3650,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20211022",
+   "url": "https://www.youtube.com/watch?v=s-_frB4j0Sc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "NCUIRiumjCg",
+   "title": "FULL RACE! Formula E - 2021 Rome E-Prix | Round 4, Season 7",
+   "durationSec": 3590,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20211008",
+   "url": "https://www.youtube.com/watch?v=NCUIRiumjCg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "bkVvFtSjBgE",
+   "title": "FULL RACE! Formula E - 2021 London E-Prix | Round 13, Season 7",
+   "durationSec": 3587,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20211112",
+   "url": "https://www.youtube.com/watch?v=bkVvFtSjBgE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "gXquzBs9Z1c",
+   "title": "FULL RACE! Formula E - 2021 Berlin E-Prix | Round 15, Season 7",
+   "durationSec": 5828,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20211119",
+   "url": "https://www.youtube.com/watch?v=gXquzBs9Z1c"
+  },
+  {
+   "station": "xatmotor",
+   "id": "hIg7M3L0Nzc",
+   "title": "FULL RACE! Formula E - 2021 Diriyah E-Prix | Round 1, Season 7",
+   "durationSec": 3807,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20210929",
+   "url": "https://www.youtube.com/watch?v=hIg7M3L0Nzc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "p1hHeWxzJ08",
+   "title": "FULL RACE! Formula E - 2021 Rome E-Prix | Round 3, Season 7",
+   "durationSec": 3733,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20211006",
+   "url": "https://www.youtube.com/watch?v=p1hHeWxzJ08"
+  },
+  {
+   "station": "xatmotor",
+   "id": "myQrpagXaa0",
+   "title": "FULL RACE! Formula E - 2021 Valencia E-Prix | Round 5, Season 7",
+   "durationSec": 3641,
+   "channel": "Formula E",
+   "channelId": "UC-DuRqsBQOEk_5o1q4Ze-Fg",
+   "uploadDate": "20211013",
+   "url": "https://www.youtube.com/watch?v=myQrpagXaa0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "f_H4JO_CYV4",
+   "title": "2004 Malaysian GP | MotoGP\u2122 Full Race",
+   "durationSec": 4470,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20261028",
+   "url": "https://www.youtube.com/watch?v=f_H4JO_CYV4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "KFfJs5BqN2s",
+   "title": "2016 Australian GP | MotoGP\u2122 Full Race",
+   "durationSec": 4539,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20261021",
+   "url": "https://www.youtube.com/watch?v=KFfJs5BqN2s"
+  },
+  {
+   "station": "xatmotor",
+   "id": "U1TRsoq4RIE",
+   "title": "2023 Indonesian GP | MotoGP\u2122 Full Race",
+   "durationSec": 4369,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20261007",
+   "url": "https://www.youtube.com/watch?v=U1TRsoq4RIE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "cQ1O8FhFgAM",
+   "title": "2016 Japanese GP | MotoGP\u2122 Full Race",
+   "durationSec": 4577,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260930",
+   "url": "https://www.youtube.com/watch?v=cQ1O8FhFgAM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "l8XFSAZVi_c",
+   "title": "2018 Austrian GP | MotoGP\u2122 Full Race",
+   "durationSec": 4613,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260916",
+   "url": "https://www.youtube.com/watch?v=l8XFSAZVi_c"
+  },
+  {
+   "station": "xatmotor",
+   "id": "tF9Cw_J5OZ0",
+   "title": "2007 San Marino GP | MotoGP\u2122 Full Race",
+   "durationSec": 4658,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260909",
+   "url": "https://www.youtube.com/watch?v=tF9Cw_J5OZ0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "JIklsdcjwZ0",
+   "title": "2020 Aragon GP | MotoGP\u2122 Full Race",
+   "durationSec": 4388,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260826",
+   "url": "https://www.youtube.com/watch?v=JIklsdcjwZ0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "sBOeGS5KqPE",
+   "title": "2023 British GP | MotoGP\u2122 Full Race",
+   "durationSec": 4508,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260805",
+   "url": "https://www.youtube.com/watch?v=sBOeGS5KqPE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "W-qegqBMf6k",
+   "title": "2023 German GP | MotoGP\u2122 Full Race",
+   "durationSec": 4223,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260708",
+   "url": "https://www.youtube.com/watch?v=W-qegqBMf6k"
+  },
+  {
+   "station": "xatmotor",
+   "id": "zgE2dXI1KRA",
+   "title": "2018 Dutch GP | MotoGP\u2122 Full Race",
+   "durationSec": 4598,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260624",
+   "url": "https://www.youtube.com/watch?v=zgE2dXI1KRA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Ae76y2UswN8",
+   "title": "2016 Czech GP | MotoGP\u2122 Full Race",
+   "durationSec": 4582,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260617",
+   "url": "https://www.youtube.com/watch?v=Ae76y2UswN8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "52beez6bXmE",
+   "title": "2006 Valencia GP | MotoGP\u2122 Full Race",
+   "durationSec": 5851,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260603",
+   "url": "https://www.youtube.com/watch?v=52beez6bXmE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "y3nr7VFMX9U",
+   "title": "2005 Italian GP | MotoGP\u2122 Full Race",
+   "durationSec": 5308,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260527",
+   "url": "https://www.youtube.com/watch?v=y3nr7VFMX9U"
+  },
+  {
+   "station": "xatmotor",
+   "id": "p5hVJyCdzCE",
+   "title": "2003 French GP | MotoGP\u2122 Full Race",
+   "durationSec": 6378,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260506",
+   "url": "https://www.youtube.com/watch?v=p5hVJyCdzCE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "aUWz33Kpdgc",
+   "title": "2021 Spanish GP | MotoGP\u2122 Full Race",
+   "durationSec": 3877,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260422",
+   "url": "https://www.youtube.com/watch?v=aUWz33Kpdgc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "b5MSLIFX3WM",
+   "title": "2023 Americas GP | MotoGP\u2122 Full Race",
+   "durationSec": 3948,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260325",
+   "url": "https://www.youtube.com/watch?v=b5MSLIFX3WM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "7x_7_RqZpo4",
+   "title": "2004 Rio GP | MotoGP\u2122 Full Race",
+   "durationSec": 4368,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260318",
+   "url": "https://www.youtube.com/watch?v=7x_7_RqZpo4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "f4Fg_BZwl3E",
+   "title": "2023 Thai GP | MotoGP\u2122 Full Race",
+   "durationSec": 4988,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260225",
+   "url": "https://www.youtube.com/watch?v=f4Fg_BZwl3E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ew4-cN1tEc0",
+   "title": "2023 French GP | MotoGP\u2122 Full Race",
+   "durationSec": 4005,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260112",
+   "url": "https://www.youtube.com/watch?v=ew4-cN1tEc0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "53ONa1T9jH8",
+   "title": "2015 San Marino GP | MotoGP\u2122 Full Race",
+   "durationSec": 4158,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20260107",
+   "url": "https://www.youtube.com/watch?v=53ONa1T9jH8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "1og17O6msMI",
+   "title": "2013 Dutch GP | MotoGP\u2122 Full Race",
+   "durationSec": 3863,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251229",
+   "url": "https://www.youtube.com/watch?v=1og17O6msMI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "FKKrjtWKCvg",
+   "title": "2008 Indianapolis GP | MotoGP\u2122 Full Race",
+   "durationSec": 3641,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251217",
+   "url": "https://www.youtube.com/watch?v=FKKrjtWKCvg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "x8HqE2Xx2E8",
+   "title": "2006 Turkish GP | MotoGP\u2122 Full Race",
+   "durationSec": 3893,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251210",
+   "url": "https://www.youtube.com/watch?v=x8HqE2Xx2E8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "_TyFk5tfnRk",
+   "title": "2005 Chinese GP | MotoGP\u2122 Full Race",
+   "durationSec": 4418,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251203",
+   "url": "https://www.youtube.com/watch?v=_TyFk5tfnRk"
+  },
+  {
+   "station": "xatmotor",
+   "id": "a9417DRqCFg",
+   "title": "2021 Valencia GP | MotoGP\u2122 Full Race",
+   "durationSec": 5257,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251112",
+   "url": "https://www.youtube.com/watch?v=a9417DRqCFg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "hWt9aRivnEA",
+   "title": "2022 Portuguese GP | MotoGP\u2122 Full Race",
+   "durationSec": 4403,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251105",
+   "url": "https://www.youtube.com/watch?v=hWt9aRivnEA"
+  },
+  {
+   "station": "xatmotor",
+   "id": "-6KlqkYzDQ0",
+   "title": "2005 Malaysian GP | MotoGP\u2122 Full Race",
+   "durationSec": 4076,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251022",
+   "url": "https://www.youtube.com/watch?v=-6KlqkYzDQ0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "4i_LtPGQoNE",
+   "title": "2011 Australian GP | MotoGP\u2122 Full Race",
+   "durationSec": 4424,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251015",
+   "url": "https://www.youtube.com/watch?v=4i_LtPGQoNE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "fE_xxKiCHO0",
+   "title": "2022 Indonesian GP | MotoGP\u2122 Full Race",
+   "durationSec": 3858,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20251001",
+   "url": "https://www.youtube.com/watch?v=fE_xxKiCHO0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "uWFDHtUT39o",
+   "title": "2008 Japanese GP | MotoGP\u2122 Full Race",
+   "durationSec": 4293,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250923",
+   "url": "https://www.youtube.com/watch?v=uWFDHtUT39o"
+  },
+  {
+   "station": "xatmotor",
+   "id": "4XhfRp-3-dg",
+   "title": "2021 Emilia Romagna GP | MotoGP\u2122 Full Race",
+   "durationSec": 5078,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250910",
+   "url": "https://www.youtube.com/watch?v=4XhfRp-3-dg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "MnLvSgj3SkQ",
+   "title": "2022 Catalan GP | MotoGP\u2122 Full Race",
+   "durationSec": 4536,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250903",
+   "url": "https://www.youtube.com/watch?v=MnLvSgj3SkQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "CSstnBOlaLk",
+   "title": "2005 British GP | MotoGP\u2122 Full Race",
+   "durationSec": 4698,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250730",
+   "url": "https://www.youtube.com/watch?v=CSstnBOlaLk"
+  },
+  {
+   "station": "xatmotor",
+   "id": "XZ_nTwAbLk0",
+   "title": "2012 Czech GP | MotoGP\u2122 Full Race",
+   "durationSec": 4503,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250716",
+   "url": "https://www.youtube.com/watch?v=XZ_nTwAbLk0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ZHk21EpTw_I",
+   "title": "2021 German GP | MotoGP\u2122 Full Race",
+   "durationSec": 4467,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250709",
+   "url": "https://www.youtube.com/watch?v=ZHk21EpTw_I"
+  },
+  {
+   "station": "xatmotor",
+   "id": "HI0PYal9rLE",
+   "title": "2022 Dutch GP | MotoGP\u2122 Full Race",
+   "durationSec": 4652,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250625",
+   "url": "https://www.youtube.com/watch?v=HI0PYal9rLE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "wruAVBUY62w",
+   "title": "2005 Italian GP | MotoGP\u2122 Full Race",
+   "durationSec": 3771,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250618",
+   "url": "https://www.youtube.com/watch?v=wruAVBUY62w"
+  },
+  {
+   "station": "xatmotor",
+   "id": "XbunNXoboak",
+   "title": "2021 Aragon GP | MotoGP\u2122 Full Race",
+   "durationSec": 4489,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250604",
+   "url": "https://www.youtube.com/watch?v=XbunNXoboak"
+  },
+  {
+   "station": "xatmotor",
+   "id": "8DhAWNfbwj8",
+   "title": "2022 British GP | MotoGP\u2122 Full Race",
+   "durationSec": 4396,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250521",
+   "url": "https://www.youtube.com/watch?v=8DhAWNfbwj8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "uNN_dIQQRfo",
+   "title": "2007 French GP | MotoGP\u2122 Full Race",
+   "durationSec": 4538,
+   "channel": "MotoGP",
+   "channelId": "UC8pYaQzbBBXg9GIOHRvTmDQ",
+   "uploadDate": "20250507",
+   "url": "https://www.youtube.com/watch?v=uNN_dIQQRfo"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Z7li5rLNvEc",
+   "title": "2026 IMSA Motul Petit Le Mans | WeatherTech Championship | Michelin Raceway Road Atlanta",
+   "durationSec": 37072,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20261004",
+   "url": "https://www.youtube.com/watch?v=Z7li5rLNvEc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "w9rA7fJFFmg",
+   "title": "2026 IMSA TireRack.com Battle on the Bricks | WeatherTech Championship | Indianapolis Motor Speedway",
+   "durationSec": 10695,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260920",
+   "url": "https://www.youtube.com/watch?v=w9rA7fJFFmg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "QbibB_RXnxM",
+   "title": "2026 IMSA Michelin GT Challenge at VIRginia International Raceway | WeatherTech Championship",
+   "durationSec": 10531,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260823",
+   "url": "https://www.youtube.com/watch?v=QbibB_RXnxM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "N1-C_G5hDk0",
+   "title": "2026 IMSA Motul SportsCar Endurance Grand Prix at Road America | WeatherTech Championship",
+   "durationSec": 22913,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260802",
+   "url": "https://www.youtube.com/watch?v=N1-C_G5hDk0"
+  },
+  {
+   "station": "xatmotor",
+   "id": "K8oEQfFD8ls",
+   "title": "2026 IMSA Chevrolet Grand Prix at Canadian Tire Motorsport Park  | WeatherTech Championship | Canada",
+   "durationSec": 10615,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260712",
+   "url": "https://www.youtube.com/watch?v=K8oEQfFD8ls"
+  },
+  {
+   "station": "xatmotor",
+   "id": "qBJ3ExKcu9g",
+   "title": "2026 IMSA Sahlen's Six Hours of the Glen | WeatherTech Championship | Watkins Glen, NY",
+   "durationSec": 22741,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260628",
+   "url": "https://www.youtube.com/watch?v=qBJ3ExKcu9g"
+  },
+  {
+   "station": "xatmotor",
+   "id": "LdZrS0Hr9q8",
+   "title": "2026 IMSA Chevrolet Detroit Sports Car Classic | WeatherTech Championship | Detroit, Michigan",
+   "durationSec": 6778,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260530",
+   "url": "https://www.youtube.com/watch?v=LdZrS0Hr9q8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "B6cAki6EWUw",
+   "title": "2026 IMSA Monterey SportsCar Championship | WeatherTech Championship | Monterey, California",
+   "durationSec": 10668,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260503",
+   "url": "https://www.youtube.com/watch?v=B6cAki6EWUw"
+  },
+  {
+   "station": "xatmotor",
+   "id": "9BpxeC0j2mc",
+   "title": "2026 Lamborghini Super Trofeo at WeatherTech Raceway Laguna Seca | Race 2 | Monterey, CA",
+   "durationSec": 4081,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260503",
+   "url": "https://www.youtube.com/watch?v=9BpxeC0j2mc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "zmkS_wWgZ5E",
+   "title": "2026 IMSA Mustang Challenge at WeatherTech Raceway Laguna Seca | Race 2 | Ford Racing | Monterey, CA",
+   "durationSec": 3367,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260503",
+   "url": "https://www.youtube.com/watch?v=zmkS_wWgZ5E"
+  },
+  {
+   "station": "xatmotor",
+   "id": "OLkTpiyoEcE",
+   "title": "2026 Lamborghini Super Trofeo at WeatherTech Raceway Laguna Seca | Race 1 | Monterey, CA",
+   "durationSec": 3813,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260503",
+   "url": "https://www.youtube.com/watch?v=OLkTpiyoEcE"
+  },
+  {
+   "station": "xatmotor",
+   "id": "4w1JDG1HlqQ",
+   "title": "2026 IMSA WeatherTech Raceway Laguna Seca 120 | Michelin Pilot Challenge | Monterey, CA",
+   "durationSec": 8240,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260502",
+   "url": "https://www.youtube.com/watch?v=4w1JDG1HlqQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "gdWg8xnLnrg",
+   "title": "2026 IMSA Mustang Challenge at WeatherTech Raceway Laguna Seca | Race 1 | Ford Racing | Monterey, CA",
+   "durationSec": 3413,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260502",
+   "url": "https://www.youtube.com/watch?v=gdWg8xnLnrg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "ItfGuXjmUDI",
+   "title": "2026 IMSA Acura Grand Prix of Long Beach | WeatherTech Championship | Long Beach, California",
+   "durationSec": 6658,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260418",
+   "url": "https://www.youtube.com/watch?v=ItfGuXjmUDI"
+  },
+  {
+   "station": "xatmotor",
+   "id": "9qIiCihw0jM",
+   "title": "2026 IMSA Mobil 1 Twelve Hours of Sebring | P:2 | WeatherTech Championship | Sebring, Florida",
+   "durationSec": 23105,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260322",
+   "url": "https://www.youtube.com/watch?v=9qIiCihw0jM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "K591_tYJN54",
+   "title": "2026 IMSA Mobil 1 Twelve Hours of Sebring | P:1 | WeatherTech Championship | Sebring, Florida",
+   "durationSec": 21301,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260321",
+   "url": "https://www.youtube.com/watch?v=K591_tYJN54"
+  },
+  {
+   "station": "xatmotor",
+   "id": "Ouh30W2bK7U",
+   "title": "2026 IMSA Rolex 24 at Daytona | PART 3 | WeatherTech SportsCar Championship | Daytona Beach, FL",
+   "durationSec": 35941,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260126",
+   "url": "https://www.youtube.com/watch?v=Ouh30W2bK7U"
+  },
+  {
+   "station": "xatmotor",
+   "id": "6lqoP9e-YRM",
+   "title": "2026 IMSA Rolex 24 at Daytona | PART 2 | WeatherTech SportsCar Championship | Daytona Beach, FL",
+   "durationSec": 20630,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260125",
+   "url": "https://www.youtube.com/watch?v=6lqoP9e-YRM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "uGOgs9bE-98",
+   "title": "2026 IMSA Rolex 24 at Daytona | PART 1 | WeatherTech SportsCar Championship | Daytona Beach, FL",
+   "durationSec": 31233,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20260125",
+   "url": "https://www.youtube.com/watch?v=uGOgs9bE-98"
+  },
+  {
+   "station": "xatmotor",
+   "id": "DT22KTX3ja8",
+   "title": "2025 IMSA Motul Petit Le Mans at Michelin Raceway Road Atlanta | Race | WeatherTech Championship",
+   "durationSec": 37439,
+   "channel": "IMSA",
+   "channelId": "UC58em84jwiyM20qR-iqBDZw",
+   "uploadDate": "20251012",
+   "url": "https://www.youtube.com/watch?v=DT22KTX3ja8"
+  },
+  {
+   "station": "xatmotor",
+   "id": "yjZP-s5kn14",
+   "title": "2015 ABC Supply 500 at Pocono Raceway | INDYCAR Classic Full Race Replay",
+   "durationSec": 11993,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20150904",
+   "url": "https://www.youtube.com/watch?v=yjZP-s5kn14"
+  },
+  {
+   "station": "xatmotor",
+   "id": "4B8ZwxocPvY",
+   "title": "2024 Ontario Honda Dealers Indy Toronto from Streets of Toronto | INDYCAR SERIES Full Race Replay",
+   "durationSec": 9024,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20250114",
+   "url": "https://www.youtube.com/watch?v=4B8ZwxocPvY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "3GUqqW27XEM",
+   "title": "1996 Indianapolis 500 from Indianapolis Motor Speedway | INDYCAR Classic Full Race Replay",
+   "durationSec": 12907,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20241115",
+   "url": "https://www.youtube.com/watch?v=3GUqqW27XEM"
+  },
+  {
+   "station": "xatmotor",
+   "id": "r_btM6sj4_Y",
+   "title": "2024 Children's of Alabama Indy Grand Prix from Barber | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8519,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20241213",
+   "url": "https://www.youtube.com/watch?v=r_btM6sj4_Y"
+  },
+  {
+   "station": "xatmotor",
+   "id": "dIBnJzLuGcQ",
+   "title": "2022 Chevrolet Detroit Grand Prix from Belle Isle | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8149,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20240530",
+   "url": "https://www.youtube.com/watch?v=dIBnJzLuGcQ"
+  },
+  {
+   "station": "xatmotor",
+   "id": "3TZ6eNr01T4",
+   "title": "2022 Grand Prix of Portland | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8318,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20240822",
+   "url": "https://www.youtube.com/watch?v=3TZ6eNr01T4"
+  },
+  {
+   "station": "xatmotor",
+   "id": "gw_tXISKRSY",
+   "title": "2024 Firestone Grand Prix of Monterey from Laguna Seca | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8054,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20241231",
+   "url": "https://www.youtube.com/watch?v=gw_tXISKRSY"
+  },
+  {
+   "station": "xatmotor",
+   "id": "fWwonhySrWg",
+   "title": "2024 Indianapolis 500 from Indianapolis Motor Speedway | INDYCAR SERIES Full Race Replay",
+   "durationSec": 20625,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20241220",
+   "url": "https://www.youtube.com/watch?v=fWwonhySrWg"
+  },
+  {
+   "station": "xatmotor",
+   "id": "mC86Wq011Yc",
+   "title": "2023 BITNILE.COM Grand Prix of Portland | INDYCAR SERIES Full Race Replay",
+   "durationSec": 8717,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20241126",
+   "url": "https://www.youtube.com/watch?v=mC86Wq011Yc"
+  },
+  {
+   "station": "xatmotor",
+   "id": "CHNZTFXsnlc",
+   "title": "1984 Michigan 500 from Michigan International Speedway | INDYCAR Classic Full Race Replay",
+   "durationSec": 11373,
+   "channel": "INDYCAR",
+   "channelId": "UCy1F61QvUUQXAXi2Voa_fUw",
+   "uploadDate": "20151126",
+   "url": "https://www.youtube.com/watch?v=CHNZTFXsnlc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "zRCElgF5UkY",
+   "title": "Jim Abbott's No-Hitter (Full Game) | 9/4/1993 - CLE @ NYY",
+   "durationSec": 8036,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20260801",
+   "url": "https://www.youtube.com/watch?v=zRCElgF5UkY"
+  },
+  {
+   "station": "xatballpark",
+   "id": "1meDXhXyKZs",
+   "title": "Roy Halladay's PERFECT GAME gem for the Phillies! (Full Game - May 29, 2010)",
+   "durationSec": 6631,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250507",
+   "url": "https://www.youtube.com/watch?v=1meDXhXyKZs"
+  },
+  {
+   "station": "xatballpark",
+   "id": "mkkkHi2e6dw",
+   "title": "Yankees vs. Red Sox - July 24, 2004 (FULL GAME)",
+   "durationSec": 10631,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250605",
+   "url": "https://www.youtube.com/watch?v=mkkkHi2e6dw"
+  },
+  {
+   "station": "xatballpark",
+   "id": "sOMPz5Cl1Kw",
+   "title": "1960 World Series Game 7 (FULL GAME)",
+   "durationSec": 8053,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20260222",
+   "url": "https://www.youtube.com/watch?v=sOMPz5Cl1Kw"
+  },
+  {
+   "station": "xatballpark",
+   "id": "8vp08OFf-wE",
+   "title": "FULL GAME (3/28/2012): 4-hit game for Ichiro at the Tokyo Dome! | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 8673,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250126",
+   "url": "https://www.youtube.com/watch?v=8vp08OFf-wE"
+  },
+  {
+   "station": "xatballpark",
+   "id": "4JGSe2HwkoI",
+   "title": "Nolan Ryan's 6th No-Hitter (FULL GAME) | MLB Classic Games",
+   "durationSec": 8376,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20251226",
+   "url": "https://www.youtube.com/watch?v=4JGSe2HwkoI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "vn-Ow-4C2HQ",
+   "title": "'TURN AHEAD THE CLOCK' Night! (FULL GAME) | KC vs. SEA, 7/18/1998",
+   "durationSec": 9589,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20260829",
+   "url": "https://www.youtube.com/watch?v=vn-Ow-4C2HQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "cLbWyGBoDas",
+   "title": "Dallas Braden's PERFECT GAME on Mother's Day (Full Game - May 9, 2010)",
+   "durationSec": 5916,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250511",
+   "url": "https://www.youtube.com/watch?v=cLbWyGBoDas"
+  },
+  {
+   "station": "xatballpark",
+   "id": "oqLUKvW7lZM",
+   "title": "Braves vs. Mets (Full Game) | Sept. 21, 2001 | NYC's first game after 9/11",
+   "durationSec": 8697,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20260911",
+   "url": "https://www.youtube.com/watch?v=oqLUKvW7lZM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "wgEAZo1kvpU",
+   "title": "Tuffy Rhodes: Opening Day legend (3 home runs vs. Dwight Gooden!) | Full Game",
+   "durationSec": 8437,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250326",
+   "url": "https://www.youtube.com/watch?v=wgEAZo1kvpU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "8Q91PwsauBI",
+   "title": "CC Sabathia's MLB Debut (Baltimore @ Cleveland - April 8, 2001) | Full Game",
+   "durationSec": 7102,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250408",
+   "url": "https://www.youtube.com/watch?v=8Q91PwsauBI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "G7HrAnmKLxU",
+   "title": "Carlos Beltr\u00e1n TAKES OVER (Dodgers @ Cardinals, 2013 NLCS Game 1) | MLB Classic Games",
+   "durationSec": 13046,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20260123",
+   "url": "https://www.youtube.com/watch?v=G7HrAnmKLxU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ERwPNjV4xcY",
+   "title": "Game 163 DRAMA! (Tigers vs. Twins 2009 AL Central tiebreaker) | MLB Classic Games",
+   "durationSec": 13260,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20251217",
+   "url": "https://www.youtube.com/watch?v=ERwPNjV4xcY"
+  },
+  {
+   "station": "xatballpark",
+   "id": "qwU2dCrd5YI",
+   "title": "18-inning CLASSIC: 2018 World Series Game 3 in FULL | Red Sox vs. Dodgers",
+   "durationSec": 27277,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20251028",
+   "url": "https://www.youtube.com/watch?v=qwU2dCrd5YI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "2mJLG5bO6pY",
+   "title": "Peak Bob Gibson DOMINATES 1968 World Series Game 1 | Classic Games",
+   "durationSec": 9156,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250627",
+   "url": "https://www.youtube.com/watch?v=2mJLG5bO6pY"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ttaBUZFLaZY",
+   "title": "MLB's 1st game in Japan! (Cubs vs. Mets, 3/29/2000) | Full Game",
+   "durationSec": 11106,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250317",
+   "url": "https://www.youtube.com/watch?v=ttaBUZFLaZY"
+  },
+  {
+   "station": "xatballpark",
+   "id": "lJXoJJFnCUM",
+   "title": "Expos vs. Mets in Puerto Rico! (FULL GAME)",
+   "durationSec": 8134,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20250219",
+   "url": "https://www.youtube.com/watch?v=lJXoJJFnCUM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "b-BAg0ubnw0",
+   "title": "2022 World Series Game 2: Phillies vs. Astros | Classic Games",
+   "durationSec": 10105,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20241230",
+   "url": "https://www.youtube.com/watch?v=b-BAg0ubnw0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "I5cvGrexhEw",
+   "title": "1990 ALCS Game 4: Red Sox vs. Athletics | Classic Games",
+   "durationSec": 8030,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20241225",
+   "url": "https://www.youtube.com/watch?v=I5cvGrexhEw"
+  },
+  {
+   "station": "xatballpark",
+   "id": "SHNCIS7Uf64",
+   "title": "1990 World Series Game 2: Athletics vs. Reds | Classic Games",
+   "durationSec": 5404,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20241224",
+   "url": "https://www.youtube.com/watch?v=SHNCIS7Uf64"
+  },
+  {
+   "station": "xatballpark",
+   "id": "G-hXSiOui7s",
+   "title": "1999 NLCS Game 6: Mets vs. Braves | Classic Games",
+   "durationSec": 8016,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20241224",
+   "url": "https://www.youtube.com/watch?v=G-hXSiOui7s"
+  },
+  {
+   "station": "xatballpark",
+   "id": "Sdb_b7pCOqM",
+   "title": "2013 ALCS Game 2: Tigers vs. Red Sox | Classic Games",
+   "durationSec": 9553,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240830",
+   "url": "https://www.youtube.com/watch?v=Sdb_b7pCOqM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "EqkPbWSQ3bo",
+   "title": "THE STEVE BARTMAN GAME! 2003 NLCS Game 6: Marlins vs. Cubs | Classic Games",
+   "durationSec": 8281,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240809",
+   "url": "https://www.youtube.com/watch?v=EqkPbWSQ3bo"
+  },
+  {
+   "station": "xatballpark",
+   "id": "cwcbheRTcII",
+   "title": "CURSE BROKEN! 2004 World Series Game 4: Red Sox vs. Cardinals | Classic Games",
+   "durationSec": 11061,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240802",
+   "url": "https://www.youtube.com/watch?v=cwcbheRTcII"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ui8kuVpcpog",
+   "title": "2014 World Series Game 7: Giants vs. Royals | Classic Games",
+   "durationSec": 9298,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240726",
+   "url": "https://www.youtube.com/watch?v=ui8kuVpcpog"
+  },
+  {
+   "station": "xatballpark",
+   "id": "Tmf0b8cshcg",
+   "title": "Roy Halladay's Postseason No-Hitter! 2010 NLDS Game 1: Phillies vs. Reds | Classic Games",
+   "durationSec": 6766,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240712",
+   "url": "https://www.youtube.com/watch?v=Tmf0b8cshcg"
+  },
+  {
+   "station": "xatballpark",
+   "id": "Fay5LnYOCqc",
+   "title": "2011 World Series Game 6: Rangers vs. Cardinals | Classic Games",
+   "durationSec": 13322,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240607",
+   "url": "https://www.youtube.com/watch?v=Fay5LnYOCqc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "7rDPjiiMhYo",
+   "title": "1994 MLB All-Star Game | Classic Games",
+   "durationSec": 10549,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240531",
+   "url": "https://www.youtube.com/watch?v=7rDPjiiMhYo"
+  },
+  {
+   "station": "xatballpark",
+   "id": "p0MjwQkOf2g",
+   "title": "Game 162, 2011: Rays vs. Yankees | Classic Games",
+   "durationSec": 15598,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240524",
+   "url": "https://www.youtube.com/watch?v=p0MjwQkOf2g"
+  },
+  {
+   "station": "xatballpark",
+   "id": "9uHdvAqwsg4",
+   "title": "2016 World Series Game 7 | Classic Games",
+   "durationSec": 15522,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240510",
+   "url": "https://www.youtube.com/watch?v=9uHdvAqwsg4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ds-RCR17xgM",
+   "title": "2023 World Series Game 1: D-backs vs. Rangers | Classic Games",
+   "durationSec": 11189,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20240426",
+   "url": "https://www.youtube.com/watch?v=ds-RCR17xgM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "-IPYodEFe0Y",
+   "title": "1995 World Series, Game 6: Braves @ Indians",
+   "durationSec": 8207,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100915",
+   "url": "https://www.youtube.com/watch?v=-IPYodEFe0Y"
+  },
+  {
+   "station": "xatballpark",
+   "id": "hqZnPQnxO9U",
+   "title": "1952 World Series, Game 7: Yankees @ Dodgers",
+   "durationSec": 10786,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100917",
+   "url": "https://www.youtube.com/watch?v=hqZnPQnxO9U"
+  },
+  {
+   "station": "xatballpark",
+   "id": "99NKMEKPmPc",
+   "title": "1989 World Series, Game 3: Athletics @ Giants",
+   "durationSec": 9531,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101007",
+   "url": "https://www.youtube.com/watch?v=99NKMEKPmPc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "bKxi6-jxbTo",
+   "title": "1996 World Series, Game 6: Braves @ Yankees",
+   "durationSec": 10632,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100915",
+   "url": "https://www.youtube.com/watch?v=bKxi6-jxbTo"
+  },
+  {
+   "station": "xatballpark",
+   "id": "7aQdU1L6CIA",
+   "title": "1987 World Series, Game 7: Cardinals @ Twins",
+   "durationSec": 9805,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101008",
+   "url": "https://www.youtube.com/watch?v=7aQdU1L6CIA"
+  },
+  {
+   "station": "xatballpark",
+   "id": "B0jV_kNs2p0",
+   "title": "1986 World Series, Game 6: Red Sox @ Mets",
+   "durationSec": 13135,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101005",
+   "url": "https://www.youtube.com/watch?v=B0jV_kNs2p0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "cK6_XSf8UL8",
+   "title": "1984 World Series, Game 5: Padres @ Tigers",
+   "durationSec": 8588,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101007",
+   "url": "https://www.youtube.com/watch?v=cK6_XSf8UL8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "IKwinmoAR2w",
+   "title": "1992 World Series, Game 6: Blue Jays @ Braves",
+   "durationSec": 12879,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101005",
+   "url": "https://www.youtube.com/watch?v=IKwinmoAR2w"
+  },
+  {
+   "station": "xatballpark",
+   "id": "LmXius0QBlg",
+   "title": "2000 World Series, Game 2: Mets @ Yankees",
+   "durationSec": 10365,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100921",
+   "url": "https://www.youtube.com/watch?v=LmXius0QBlg"
+  },
+  {
+   "station": "xatballpark",
+   "id": "p_QiPpMzclk",
+   "title": "1977 World Series, Game 6: Dodgers @ Yankees",
+   "durationSec": 7048,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100928",
+   "url": "https://www.youtube.com/watch?v=p_QiPpMzclk"
+  },
+  {
+   "station": "xatballpark",
+   "id": "b1_0373UNDc",
+   "title": "1988 World Series, Game 1: A's @ Dodgers",
+   "durationSec": 9787,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100917",
+   "url": "https://www.youtube.com/watch?v=b1_0373UNDc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "OHSksQbNZD4",
+   "title": "1969 World Series, Game 3: Orioles @ Mets",
+   "durationSec": 8114,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101012",
+   "url": "https://www.youtube.com/watch?v=OHSksQbNZD4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "NbV22cS5GFQ",
+   "title": "1976 World Series, Game 4: Reds @ Yankees",
+   "durationSec": 9075,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101007",
+   "url": "https://www.youtube.com/watch?v=NbV22cS5GFQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "iN2VxjMMwf4",
+   "title": "1952 World Series, Game 6: Yankees @ Dodgers",
+   "durationSec": 10033,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100925",
+   "url": "https://www.youtube.com/watch?v=iN2VxjMMwf4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "_2iX0Q1ITqQ",
+   "title": "2005 World Series Game 4 (White Sox vs. Astros) | #MLBAtHome",
+   "durationSec": 9622,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20200517",
+   "url": "https://www.youtube.com/watch?v=_2iX0Q1ITqQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ZmODgrzd_b8",
+   "title": "1986 World Series, Game 7: Red Sox @ Mets",
+   "durationSec": 9982,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100918",
+   "url": "https://www.youtube.com/watch?v=ZmODgrzd_b8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "0_hRcrIwytg",
+   "title": "2002 World Series Game 6 (Angels vs. Giants) | #MLBAtHome",
+   "durationSec": 11385,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20200524",
+   "url": "https://www.youtube.com/watch?v=0_hRcrIwytg"
+  },
+  {
+   "station": "xatballpark",
+   "id": "SQzL34qH7uo",
+   "title": "1975 World Series, Game 6: Reds @ Red Sox",
+   "durationSec": 12607,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100928",
+   "url": "https://www.youtube.com/watch?v=SQzL34qH7uo"
+  },
+  {
+   "station": "xatballpark",
+   "id": "HeKbktNm0Mk",
+   "title": "1965 World Series, Game 7: Dodgers @ Twins",
+   "durationSec": 9230,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100926",
+   "url": "https://www.youtube.com/watch?v=HeKbktNm0Mk"
+  },
+  {
+   "station": "xatballpark",
+   "id": "Z-hbjI81M8I",
+   "title": "2001 World Series, Game 7: Yankees @ Diamondbacks",
+   "durationSec": 9832,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100920",
+   "url": "https://www.youtube.com/watch?v=Z-hbjI81M8I"
+  },
+  {
+   "station": "xatballpark",
+   "id": "HaAsMEN7qbA",
+   "title": "2005 World Series, Game 4: White Sox @ Astros",
+   "durationSec": 9657,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100918",
+   "url": "https://www.youtube.com/watch?v=HaAsMEN7qbA"
+  },
+  {
+   "station": "xatballpark",
+   "id": "L2yhgmIy0Xk",
+   "title": "2000 World Series, Game 5: Yankees @ Mets",
+   "durationSec": 10493,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100921",
+   "url": "https://www.youtube.com/watch?v=L2yhgmIy0Xk"
+  },
+  {
+   "station": "xatballpark",
+   "id": "xkdv1lBIXCE",
+   "title": "1974 World Series, Game 1: Athletics @ Dodgers",
+   "durationSec": 8332,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100927",
+   "url": "https://www.youtube.com/watch?v=xkdv1lBIXCE"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ViXI5rHNHVo",
+   "title": "1978 World Series, Game 6: Yankees @ Dodgers",
+   "durationSec": 8937,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100930",
+   "url": "https://www.youtube.com/watch?v=ViXI5rHNHVo"
+  },
+  {
+   "station": "xatballpark",
+   "id": "QqAPmdnzxdE",
+   "title": "1985 World Series, Game 7: Cardinals @ Royals",
+   "durationSec": 9149,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101007",
+   "url": "https://www.youtube.com/watch?v=QqAPmdnzxdE"
+  },
+  {
+   "station": "xatballpark",
+   "id": "N6P33TTUC3A",
+   "title": "1980 World Series, Game 6: Royals @ Phillies",
+   "durationSec": 10741,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100930",
+   "url": "https://www.youtube.com/watch?v=N6P33TTUC3A"
+  },
+  {
+   "station": "xatballpark",
+   "id": "nhl_cl4tpzk",
+   "title": "2006 World Series, Game 5: Tigers @ Cardinals",
+   "durationSec": 8129,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100920",
+   "url": "https://www.youtube.com/watch?v=nhl_cl4tpzk"
+  },
+  {
+   "station": "xatballpark",
+   "id": "gR7mFvbd1XM",
+   "title": "1968 World Series, Game 1: Tigers @ Cardinals",
+   "durationSec": 9156,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101004",
+   "url": "https://www.youtube.com/watch?v=gR7mFvbd1XM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "tu7-zlYuNrc",
+   "title": "1999 World Series, Game 4: Braves @ Yankees",
+   "durationSec": 8555,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100921",
+   "url": "https://www.youtube.com/watch?v=tu7-zlYuNrc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "52YyX7_gzrs",
+   "title": "1990 World Series, Game 4: Reds @ Athletics",
+   "durationSec": 8376,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101004",
+   "url": "https://www.youtube.com/watch?v=52YyX7_gzrs"
+  },
+  {
+   "station": "xatballpark",
+   "id": "WbCWUehZKVU",
+   "title": "1969 World Series, Game 5: Orioles @ Mets",
+   "durationSec": 9368,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100925",
+   "url": "https://www.youtube.com/watch?v=WbCWUehZKVU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "1zBhRvQIqW0",
+   "title": "1971 World Series, Game 7: Pirates @ Orioles",
+   "durationSec": 7850,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100928",
+   "url": "https://www.youtube.com/watch?v=1zBhRvQIqW0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "MCesSBgB4yU",
+   "title": "2001 World Series, Game 4: Diamondbacks @ Yankees",
+   "durationSec": 10655,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20100921",
+   "url": "https://www.youtube.com/watch?v=MCesSBgB4yU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "8UZ9GRI7H6Y",
+   "title": "1983 World Series, Game 5: Orioles @ Phillies",
+   "durationSec": 8318,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101008",
+   "url": "https://www.youtube.com/watch?v=8UZ9GRI7H6Y"
+  },
+  {
+   "station": "xatballpark",
+   "id": "dx1yIw0um3w",
+   "title": "2007 ALCS, Game 1: Indians @ Red Sox",
+   "durationSec": 9966,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101016",
+   "url": "https://www.youtube.com/watch?v=dx1yIw0um3w"
+  },
+  {
+   "station": "xatballpark",
+   "id": "RPWi1Nf-EzU",
+   "title": "1998 NLCS, Game 2: Padres @ Braves",
+   "durationSec": 8199,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101016",
+   "url": "https://www.youtube.com/watch?v=RPWi1Nf-EzU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "OnWikVkgSJM",
+   "title": "1986 NLCS, Game 3: Astros @ Mets",
+   "durationSec": 9013,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101001",
+   "url": "https://www.youtube.com/watch?v=OnWikVkgSJM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "0BcWZatcH08",
+   "title": "1993 NLCS, Game 6: Braves @ Phillies",
+   "durationSec": 9011,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101002",
+   "url": "https://www.youtube.com/watch?v=0BcWZatcH08"
+  },
+  {
+   "station": "xatballpark",
+   "id": "U_9hw64Btb8",
+   "title": "2013 ALCS - Game 2  (Tigers vs. Red Sox) | #MLBAtHome",
+   "durationSec": 9750,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20200531",
+   "url": "https://www.youtube.com/watch?v=U_9hw64Btb8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "2-4fWRCCRsU",
+   "title": "1990 ALCS, Game 1: Athletics @ Red Sox",
+   "durationSec": 9918,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101015",
+   "url": "https://www.youtube.com/watch?v=2-4fWRCCRsU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "XkB35gPq9q0",
+   "title": "1992 ALCS, Game 5: Blue Jays @ Athletics",
+   "durationSec": 8001,
+   "channel": "MLB Vault",
+   "channelId": "UCbQ07z3YBi8RUc6nBxJhg2Q",
+   "uploadDate": "20101015",
+   "url": "https://www.youtube.com/watch?v=XkB35gPq9q0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "YNUc_Neq6wA",
+   "title": "FULL GAME (9/18/2009): Ichiro walk-off home run vs. Mo | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 7089,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20261022",
+   "url": "https://www.youtube.com/watch?v=YNUc_Neq6wA"
+  },
+  {
+   "station": "xatballpark",
+   "id": "KXLOEI-TAoM",
+   "title": "2006 NLCS Game 4: Carlos Beltr\u00e1n homers TWICE! (Full game)",
+   "durationSec": 9329,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20260726",
+   "url": "https://www.youtube.com/watch?v=KXLOEI-TAoM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "q3PvKAUOmqQ",
+   "title": "Andruw Jones becomes the first Braves player to hit 50+ home runs in a season! (Full game)",
+   "durationSec": 7836,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20260726",
+   "url": "https://www.youtube.com/watch?v=q3PvKAUOmqQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "7-5ZInoItCs",
+   "title": "1996 World Series Game 1 (19-year old Andruw Jones hits 2 HR for Braves vs. Yankees) | FULL GAME",
+   "durationSec": 8626,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20260122",
+   "url": "https://www.youtube.com/watch?v=7-5ZInoItCs"
+  },
+  {
+   "station": "xatballpark",
+   "id": "SU_bMo561b8",
+   "title": "FULL GAME: 2025 World Series Game 7 goes into EXTRAS! (Dodgers vs. Blue Jays)",
+   "durationSec": 12749,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20260101",
+   "url": "https://www.youtube.com/watch?v=SU_bMo561b8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "tc-kUUJEaDw",
+   "title": "FULL GAME: CLUTCH game-ending double play forces Game 7 for the Dodgers! (World Series Game 6)",
+   "durationSec": 7856,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251231",
+   "url": "https://www.youtube.com/watch?v=tc-kUUJEaDw"
+  },
+  {
+   "station": "xatballpark",
+   "id": "96gSTHfYz6s",
+   "title": "FULL GAME: 22-year old ROOKIE Trey Yesavage makes World Series HISTORY! (2025 World Series Game 5)",
+   "durationSec": 8264,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251230",
+   "url": "https://www.youtube.com/watch?v=96gSTHfYz6s"
+  },
+  {
+   "station": "xatballpark",
+   "id": "l6-5sUsj9J4",
+   "title": "FULL GAME: Vlad Jr.'s big swing, Jays get to Ohtani & Dodgers' bullpen (2025 World Series Game 4)",
+   "durationSec": 7501,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251229",
+   "url": "https://www.youtube.com/watch?v=l6-5sUsj9J4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "4qx-dm9VyVU",
+   "title": "FULL GAME: Yoshinobu Yamamoto\u2019s complete-game gem \ud83d\udc8e (2025 World Series Game 2) | \u5c71\u672c\u7531\u4f38\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 6688,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251227",
+   "url": "https://www.youtube.com/watch?v=4qx-dm9VyVU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "6BrK9Ep5M6o",
+   "title": "FULL GAME: Addison Barger belts pinch-hit slam \u2014 a World Series FIRST! (2025 World Series Game 1)",
+   "durationSec": 9395,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251226",
+   "url": "https://www.youtube.com/watch?v=6BrK9Ep5M6o"
+  },
+  {
+   "station": "xatballpark",
+   "id": "uGhcenWa9ls",
+   "title": "FULL GAME: George Springer's dinger sends the Blue Jays to the World Series! \ud83c\udde8\ud83c\udde6 (2025 ALCS Game 7)",
+   "durationSec": 7772,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251225",
+   "url": "https://www.youtube.com/watch?v=uGhcenWa9ls"
+  },
+  {
+   "station": "xatballpark",
+   "id": "45Rqrp4aZM4",
+   "title": "FULL GAME: Shohei Ohtani's 3-homer + 10-strikeout game! (2025 NLCS Game 4) \ud83e\udd29 | \u5927\u8c37\u7fd4\u5e73\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 7715,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251224",
+   "url": "https://www.youtube.com/watch?v=45Rqrp4aZM4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "kAQ0jOEderM",
+   "title": "FULL GAME: Cal Raleigh homers late, Eugenio Su\u00e1rez grand slam propel Mariners to ALCS Game 5 win!",
+   "durationSec": 8540,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251223",
+   "url": "https://www.youtube.com/watch?v=kAQ0jOEderM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "bI-jTDny344",
+   "title": "FULL GAME: Jorge Polanco and Mariners' ALDS Game 5 walk-off vs. Tigers to advance to 2025 ALCS!",
+   "durationSec": 13720,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251222",
+   "url": "https://www.youtube.com/watch?v=bI-jTDny344"
+  },
+  {
+   "station": "xatballpark",
+   "id": "3sxKL751dfM",
+   "title": "FULL GAME: The Dodgers walk off the Phillies to advance to the 2025 NLCS! (NLDS Game 4)",
+   "durationSec": 10009,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251221",
+   "url": "https://www.youtube.com/watch?v=3sxKL751dfM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "j7vLUX4XyoQ",
+   "title": "FULL GAME: Judge delivers electrifying homer as Yankees rally for 2025 ALDS Game 3 win vs. Blue Jays",
+   "durationSec": 8871,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251220",
+   "url": "https://www.youtube.com/watch?v=j7vLUX4XyoQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "_jc2UrbEm8E",
+   "title": "FULL GAME: Blue Jays hit 5 homers in statement ALDS Game 2 win vs. Yankees",
+   "durationSec": 7696,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251219",
+   "url": "https://www.youtube.com/watch?v=_jc2UrbEm8E"
+  },
+  {
+   "station": "xatballpark",
+   "id": "VCt9rWgqT3c",
+   "title": "FULL GAME: 2025 AL Wild Card Series Game 3 - The Cam Schlittler Game (Red Sox vs. Yankees)",
+   "durationSec": 7756,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251218",
+   "url": "https://www.youtube.com/watch?v=VCt9rWgqT3c"
+  },
+  {
+   "station": "xatballpark",
+   "id": "4lmghWGkh3g",
+   "title": "FULL GAME: Cal Raleigh caps off an IMPRESSIVE 2025 season with HRs 59 AND 60! (Rockies vs. Mariners)",
+   "durationSec": 8026,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251217",
+   "url": "https://www.youtube.com/watch?v=4lmghWGkh3g"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ptIBgr6U1Y8",
+   "title": "FULL GAME: Kyle Schwarber CRUSHES FOUR HOMERS and had chance for No. 5! \ud83d\udca3\ud83d\udca3\ud83d\udca3\ud83d\udca3\u274c (Braves vs. Phillies)",
+   "durationSec": 8228,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251215",
+   "url": "https://www.youtube.com/watch?v=ptIBgr6U1Y8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "9HQ_mYBHO1s",
+   "title": "FULL GAME: Marlins make improbable comeback vs. new-look Yankees bullpen \ud83d\ude33 (Yankees vs. Marlins)",
+   "durationSec": 11641,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251214",
+   "url": "https://www.youtube.com/watch?v=9HQ_mYBHO1s"
+  },
+  {
+   "station": "xatballpark",
+   "id": "PPj97yvNGOo",
+   "title": "FULL GAME: Nick Kurtz becomes first MLB rookie to hit 4 HR in a game! \ud83d\ude33 (Athletics vs. Astros)",
+   "durationSec": 8971,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251213",
+   "url": "https://www.youtube.com/watch?v=PPj97yvNGOo"
+  },
+  {
+   "station": "xatballpark",
+   "id": "R-To0kDHhgI",
+   "title": "FULL GAME: Clayton Kershaw joins the 3,000-strikeout club! (White Sox vs. Dodgers)",
+   "durationSec": 9044,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251210",
+   "url": "https://www.youtube.com/watch?v=R-To0kDHhgI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "bXO0-MgIJMM",
+   "title": "FULL GAME: Dodgers run up score to defeat Yankees 18-2 (ft. Kik\u00e9 pitching \ud83d\udea8)",
+   "durationSec": 8675,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251209",
+   "url": "https://www.youtube.com/watch?v=bXO0-MgIJMM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "Kh6lkGMu1aw",
+   "title": "FULL GAME: Tarik Skubal strikes out 13 in Maddux for first complete game! \ud83d\udd25 (Guardians vs. Tigers)",
+   "durationSec": 6327,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251207",
+   "url": "https://www.youtube.com/watch?v=Kh6lkGMu1aw"
+  },
+  {
+   "station": "xatballpark",
+   "id": "RN21kmv7KiI",
+   "title": "FULL GAME: Eugenio Su\u00e1rez hits 4 home runs - 19th player in MLB history! (Braves vs. Diamondbacks)",
+   "durationSec": 8455,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251206",
+   "url": "https://www.youtube.com/watch?v=RN21kmv7KiI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ql55mP9Fhtc",
+   "title": "FULL GAME: Shohei Ohtani \u5927\u8c37\u7fd4\u5e73 hits a walk-off home run on his bobblehead night! (Braves vs. Dodgers)",
+   "durationSec": 8030,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251205",
+   "url": "https://www.youtube.com/watch?v=ql55mP9Fhtc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "q6gCBtKcac0",
+   "title": "FULL GAME: Mookie Betts calls game with walk-off homer in Ring Ceremony Night! (Tigers vs. Dodgers)",
+   "durationSec": 8149,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251203",
+   "url": "https://www.youtube.com/watch?v=q6gCBtKcac0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "mliob1U9IMA",
+   "title": "FULL GAME: Yamamoto, Shohei Ohtani lead way for Dodgers Tokyo Series Game 1 win (Dodgers vs. Cubs)",
+   "durationSec": 7800,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251202",
+   "url": "https://www.youtube.com/watch?v=mliob1U9IMA"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ZTGZL3pUv0c",
+   "title": "FULL GAME (4/2/2011): Ichiro passes Edgar Martinez as Seattle Mariners' hits king | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 8440,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250125",
+   "url": "https://www.youtube.com/watch?v=ZTGZL3pUv0c"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ucYlRdlNnYc",
+   "title": "FULL GAME (8/7/2016): Ichiro's 3,000th MLB hit! | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 10265,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250125",
+   "url": "https://www.youtube.com/watch?v=ucYlRdlNnYc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "RznklGVg8nY",
+   "title": "FULL GAME (7/23/2012): Ichiro's debut as a Yankee! | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 8211,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250124",
+   "url": "https://www.youtube.com/watch?v=RznklGVg8nY"
+  },
+  {
+   "station": "xatballpark",
+   "id": "1qL_dOtVSO0",
+   "title": "FULL GAME (5/8/2009): CC Sabathia's first shutout with the Yankees!",
+   "durationSec": 6870,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250124",
+   "url": "https://www.youtube.com/watch?v=1qL_dOtVSO0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "_t8Pw_-BqiI",
+   "title": "FULL GAME: 2007 All-Star Game in San Francisco (Ft. Ichiro's inside-the-park home run) | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 7992,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250123",
+   "url": "https://www.youtube.com/watch?v=_t8Pw_-BqiI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "GQPBeE8K-wg",
+   "title": "FULL GAME (10/12/2012): CC Sabathia tosses a complete game for the Yankees (2012 ALDS Game 5)",
+   "durationSec": 7892,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250123",
+   "url": "https://www.youtube.com/watch?v=GQPBeE8K-wg"
+  },
+  {
+   "station": "xatballpark",
+   "id": "A0hb7b5PGs0",
+   "title": "FULL GAME: CC Sabathia's GEM \ud83d\udc8e sends the Brewers to 1st Postseason since 1982 (Called by Bob Uecker)",
+   "durationSec": 7012,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250122",
+   "url": "https://www.youtube.com/watch?v=A0hb7b5PGs0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "tlc9gaUAMeU",
+   "title": "FULL GAME (4/11/2001): Ichiro's ICONIC throw | \u30a4\u30c1\u30ed\u30fc\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 7075,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250122",
+   "url": "https://www.youtube.com/watch?v=tlc9gaUAMeU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "LHHdL1rLriA",
+   "title": "FULL GAME: Bob Uecker calls 2011 NLDS Game 5 \ud83c\udf99\ufe0f (ft. Nyjer Morgan's HEROICS for the Brewers!)",
+   "durationSec": 11098,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250118",
+   "url": "https://www.youtube.com/watch?v=LHHdL1rLriA"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ZIL6pX5RWs4",
+   "title": "FULL GAME: Mets vs. Braves THRILLING BACK-AND-FORTH game to clinch a Postseason berth!",
+   "durationSec": 8538,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250112",
+   "url": "https://www.youtube.com/watch?v=ZIL6pX5RWs4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "SDDG2Piskzs",
+   "title": "FULL GAME: NL Wild Card Game 3 - Mets at Brewers (Pete Alonso hits CLUTCH home run!)",
+   "durationSec": 7514,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250108",
+   "url": "https://www.youtube.com/watch?v=SDDG2Piskzs"
+  },
+  {
+   "station": "xatballpark",
+   "id": "qubig-3NVz8",
+   "title": "FULL GAME: Shohei Ohtani hits WALK-OFF GRAND SLAM to go 40/40! (Rays at Dodgers) | \u5927\u8c37\u7fd4\u5e73\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 6604,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20250105",
+   "url": "https://www.youtube.com/watch?v=qubig-3NVz8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "mgl_JgwAv7w",
+   "title": "FULL GAME: 2024 ALCS Game 3! (Big Christmas w/the BIGGEST GIFT OF ALL, then Fry WALK-OFF MOONSHOT!)",
+   "durationSec": 10195,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241230",
+   "url": "https://www.youtube.com/watch?v=mgl_JgwAv7w"
+  },
+  {
+   "station": "xatballpark",
+   "id": "3Oc4S_1np98",
+   "title": "FULL GAME: Dodgers win 2024 World Series! (Game 5 vs. the Yankees)",
+   "durationSec": 9610,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241229",
+   "url": "https://www.youtube.com/watch?v=3Oc4S_1np98"
+  },
+  {
+   "station": "xatballpark",
+   "id": "crsVxDxyKjU",
+   "title": "FULL GAME: 1989 World Series Game 4 | Athletics vs. Giants (ft. Rickey Henderson HR)",
+   "durationSec": 7993,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241225",
+   "url": "https://www.youtube.com/watch?v=crsVxDxyKjU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "_wro6abNB48",
+   "title": "FULL GAME: 1989 ALCS Game 2 | Blue Jays vs. Athletics (Rickey Henderson steals FOUR bases!)",
+   "durationSec": 8004,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241225",
+   "url": "https://www.youtube.com/watch?v=_wro6abNB48"
+  },
+  {
+   "station": "xatballpark",
+   "id": "rA5tSOuv2uc",
+   "title": "FULL GAME: 50/50. THE GREATEST GAME EVER? Shohei Ohtani's MIND-BLOWING game! \ud83e\udd2f | \u5927\u8c37\u7fd4\u5e73\u30cf\u30a4\u30e9\u30a4\u30c8",
+   "durationSec": 8761,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241223",
+   "url": "https://www.youtube.com/watch?v=rA5tSOuv2uc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "gMm3EODDb6w",
+   "title": "FULL GAME: 2024 World Series Game 1 (Yankees vs. Dodgers -- Freddie Freeman WALK-OFF GRAND SLAM!)",
+   "durationSec": 8231,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241222",
+   "url": "https://www.youtube.com/watch?v=gMm3EODDb6w"
+  },
+  {
+   "station": "xatballpark",
+   "id": "-b2FM325c3M",
+   "title": "FULL GAME: D-backs vs. Padres (EPIC THRILLER w/a Manny Machado WALK-OFF!)",
+   "durationSec": 8211,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241217",
+   "url": "https://www.youtube.com/watch?v=-b2FM325c3M"
+  },
+  {
+   "station": "xatballpark",
+   "id": "g1FSeJz0voM",
+   "title": "FULL GAME: Yankees at Guardians (ALCS Game 5) | Soto sends the Yankees into the World Series!",
+   "durationSec": 9818,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241215",
+   "url": "https://www.youtube.com/watch?v=g1FSeJz0voM"
+  },
+  {
+   "station": "xatballpark",
+   "id": "8r0iChPkggs",
+   "title": "Dodgers vs. Padres FULL GAME! Seoul Series Game 1 (2024 season opener)",
+   "durationSec": 8096,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20241213",
+   "url": "https://www.youtube.com/watch?v=8r0iChPkggs"
+  },
+  {
+   "station": "xatballpark",
+   "id": "VUZPY2biqJU",
+   "title": "United States vs. Japan Full Game (3/21/23) | 2023 World Baseball Classic Final",
+   "durationSec": 11338,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230329",
+   "url": "https://www.youtube.com/watch?v=VUZPY2biqJU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "QvIHc5xHHyU",
+   "title": "Mexico vs. Japan Full Game (3/20/23) | 2023 World Baseball Classic",
+   "durationSec": 10867,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230329",
+   "url": "https://www.youtube.com/watch?v=QvIHc5xHHyU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "RcyE6p6MY4k",
+   "title": "United States vs. Venezuela Full Game (3/18/23) | 2023 World Baseball Classic",
+   "durationSec": 11246,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230328",
+   "url": "https://www.youtube.com/watch?v=RcyE6p6MY4k"
+  },
+  {
+   "station": "xatballpark",
+   "id": "aF1vY6M_4RA",
+   "title": "Puerto Rico vs. Mexico Full Game (3/17/23) | 2023 World Baseball Classic",
+   "durationSec": 9716,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230327",
+   "url": "https://www.youtube.com/watch?v=aF1vY6M_4RA"
+  },
+  {
+   "station": "xatballpark",
+   "id": "y4rUEJq2b1Q",
+   "title": "Italy vs. Japan Full Game (3/16/23) | 2023 World Baseball Classic",
+   "durationSec": 9517,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230326",
+   "url": "https://www.youtube.com/watch?v=y4rUEJq2b1Q"
+  },
+  {
+   "station": "xatballpark",
+   "id": "1eYtZe0NYQI",
+   "title": "Puerto Rico vs. Dominican Republic Full Game (3/15/23) | 2023 World Baseball Classic",
+   "durationSec": 9469,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230325",
+   "url": "https://www.youtube.com/watch?v=1eYtZe0NYQI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "68tE_ogNGF0",
+   "title": "Mexico vs. United States Full Game (3/12/23) | 2023 World Baseball Classic",
+   "durationSec": 11173,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230320",
+   "url": "https://www.youtube.com/watch?v=68tE_ogNGF0"
+  },
+  {
+   "station": "xatballpark",
+   "id": "VgWtmqqamvk",
+   "title": "Italy vs. Chinese Taipei Full Game (3/10/23) | 2023 World Baseball Classic",
+   "durationSec": 12368,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230319",
+   "url": "https://www.youtube.com/watch?v=VgWtmqqamvk"
+  },
+  {
+   "station": "xatballpark",
+   "id": "L3YeX5xftAQ",
+   "title": "Korea vs. Japan Full Game (3/10/23) | 2023 World Baseball Classic",
+   "durationSec": 11793,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230317",
+   "url": "https://www.youtube.com/watch?v=L3YeX5xftAQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "OFNTuHkLBl8",
+   "title": "China vs. Japan Full Game (3/9/23) | 2023 World Baseball Classic",
+   "durationSec": 10535,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20230316",
+   "url": "https://www.youtube.com/watch?v=OFNTuHkLBl8"
+  },
+  {
+   "station": "xatballpark",
+   "id": "62o6uX5PGZ4",
+   "title": "Cardinals rip off CRAZY 9th-inning comeback vs. rival Cubs (9/21/19) | 2019 Full Game",
+   "durationSec": 16456,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=62o6uX5PGZ4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "CDooyNoIApg",
+   "title": "Brewers, Nationals duke it out in EPIC 15-14 14-inning game! (8/17/19) | 2019 FULL GAME",
+   "durationSec": 21007,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=CDooyNoIApg"
+  },
+  {
+   "station": "xatballpark",
+   "id": "3J32Y8nZ9DI",
+   "title": "Bryce Harper's EPIC walk-off grand slam game | 2019 Cubs-Phillies FULL GAME (8/15/19)",
+   "durationSec": 12304,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20200323",
+   "url": "https://www.youtube.com/watch?v=3J32Y8nZ9DI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "YZWY_9HVv_I",
+   "title": "2019 NLDS Game 4 FULL GAME - Braves vs. Cardinals (Yadier Molina walks it off in 10th)",
+   "durationSec": 15008,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20200323",
+   "url": "https://www.youtube.com/watch?v=YZWY_9HVv_I"
+  },
+  {
+   "station": "xatballpark",
+   "id": "ONGTjjR12_M",
+   "title": "Angels throw no-hitter after passing of Tyler Skaggs | Mariners vs. Angels Full Game (7/12/2019)",
+   "durationSec": 11403,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20200322",
+   "url": "https://www.youtube.com/watch?v=ONGTjjR12_M"
+  },
+  {
+   "station": "xatballpark",
+   "id": "MvVqbPJBqcQ",
+   "title": "Nationals vs. Dodgers | 2019 NLDS Game 5 Full Game (Nationals come up huge!)",
+   "durationSec": 15301,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20191203",
+   "url": "https://www.youtube.com/watch?v=MvVqbPJBqcQ"
+  },
+  {
+   "station": "xatballpark",
+   "id": "X2Kbljss_uU",
+   "title": "2019 ALCS Game 6 Full Game (Yankees vs. Astros - Jos\u00e9 Altuve walk-off home run in 9th)",
+   "durationSec": 15308,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20191202",
+   "url": "https://www.youtube.com/watch?v=X2Kbljss_uU"
+  },
+  {
+   "station": "xatballpark",
+   "id": "0KRR-HJXZNY",
+   "title": "2019 World Series Game 7 Full Game (Nationals vs. Astros - Nationals win World Series!)",
+   "durationSec": 13809,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20191129",
+   "url": "https://www.youtube.com/watch?v=0KRR-HJXZNY"
+  },
+  {
+   "station": "xatballpark",
+   "id": "5cB6SUqDlR4",
+   "title": "FULL GAME: 2018 World Series Game 3 - Red Sox vs Dodgers (18-inning classic)",
+   "durationSec": 27277,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20181105",
+   "url": "https://www.youtube.com/watch?v=5cB6SUqDlR4"
+  },
+  {
+   "station": "xatballpark",
+   "id": "qJ-Nu_HhFWI",
+   "title": "FULL GAME (6/4/2017): Albert Pujols hits a GRAND SLAM for his 600th career home run!",
+   "durationSec": 12630,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20171102",
+   "url": "https://www.youtube.com/watch?v=qJ-Nu_HhFWI"
+  },
+  {
+   "station": "xatballpark",
+   "id": "UEv1WTdLpQc",
+   "title": "FULL GAME: Freddie Freeman wins an 18-inning THRILLER for the Dodgers! (2025 World Series Game 3)",
+   "durationSec": 19226,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251228",
+   "url": "https://www.youtube.com/watch?v=UEv1WTdLpQc"
+  },
+  {
+   "station": "xatballpark",
+   "id": "7OUXx8NZc48",
+   "title": "FULL GAME: Yamamoto 8.2 no-hit innings before Orioles orchestrate EPIC comeback on 2,131 anniversary",
+   "durationSec": 8431,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251216",
+   "url": "https://www.youtube.com/watch?v=7OUXx8NZc48"
+  },
+  {
+   "station": "xatballpark",
+   "id": "qGl3DDAy30U",
+   "title": "FULL GAME: Judge, Ohtani homer in 1st inning of star-studded Hollywood clash \ud83e\udd29 (Yankees vs. Dodgers)",
+   "durationSec": 8221,
+   "channel": "MLB",
+   "channelId": "UCoLrcjPV5PbUrUyXq5mjc_A",
+   "uploadDate": "20251208",
+   "url": "https://www.youtube.com/watch?v=qGl3DDAy30U"
+  },
+  {
+   "station": "xathockey",
+   "id": "YXKVkd39ZSw",
+   "title": "FULL REPLAY: Overtime Thriller | Sharks vs. Wild | 2025-26 NHL Regular Season",
+   "durationSec": 4772,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260821",
+   "url": "https://www.youtube.com/watch?v=YXKVkd39ZSw"
+  },
+  {
+   "station": "xathockey",
+   "id": "eZw4UCsNAS0",
+   "title": "FULL REPLAY: Stadium Series Comeback | Bruins vs Lightning | 2025-26 NHL Regular Season",
+   "durationSec": 6352,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260812",
+   "url": "https://www.youtube.com/watch?v=eZw4UCsNAS0"
+  },
+  {
+   "station": "xathockey",
+   "id": "TOc0LCl9wX0",
+   "title": "FULL REPLAY: Game 7 Elimination Game | Canadiens vs Sabres | May 18, 2026",
+   "durationSec": 5168,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260521",
+   "url": "https://www.youtube.com/watch?v=TOc0LCl9wX0"
+  },
+  {
+   "station": "xathockey",
+   "id": "7gCtZ0mktyQ",
+   "title": "Game 4 OT | Avalanche vs Lightning | 2022 Stanley Cup Final | Full Replay",
+   "durationSec": 6025,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260902",
+   "url": "https://www.youtube.com/watch?v=7gCtZ0mktyQ"
+  },
+  {
+   "station": "xathockey",
+   "id": "Fz88yBrqurM",
+   "title": "FULL REPLAY: Stunning Game 7 Upset | Panthers vs Bruins | 2023 Stanley Cup Playoffs",
+   "durationSec": 5798,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260824",
+   "url": "https://www.youtube.com/watch?v=Fz88yBrqurM"
+  },
+  {
+   "station": "xathockey",
+   "id": "7wt9Y_89whY",
+   "title": "FULL REPLAY: Schaefer Leads OT Comeback | Maple Leafs vs. Islanders | Jan 3, 2026",
+   "durationSec": 5037,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260626",
+   "url": "https://www.youtube.com/watch?v=7wt9Y_89whY"
+  },
+  {
+   "station": "xathockey",
+   "id": "efgAdKZD6g4",
+   "title": "Lake Tahoe | Bruins vs Flyers | 2021 NHL Outdoors | Full Replay",
+   "durationSec": 5181,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260916",
+   "url": "https://www.youtube.com/watch?v=efgAdKZD6g4"
+  },
+  {
+   "station": "xathockey",
+   "id": "T5sXtLmnJPI",
+   "title": "FULL REPLAY: Rantanen's Game 7 Revenge | Avalanche vs Stars | 2025 Stanley Cup Playoffs",
+   "durationSec": 4846,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260731",
+   "url": "https://www.youtube.com/watch?v=T5sXtLmnJPI"
+  },
+  {
+   "station": "xathockey",
+   "id": "wNv3lukwAq0",
+   "title": "FULL REPLAY: OT Shocker | Predators vs Wild | 2025 Regular Season",
+   "durationSec": 4541,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260708",
+   "url": "https://www.youtube.com/watch?v=wNv3lukwAq0"
+  },
+  {
+   "station": "xathockey",
+   "id": "uMqvIPzNoCs",
+   "title": "FULL REPLAY: Playoffs RETURN to Buffalo | Bruins vs. Sabres | Apr 19, 2026",
+   "durationSec": 4228,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260514",
+   "url": "https://www.youtube.com/watch?v=uMqvIPzNoCs"
+  },
+  {
+   "station": "xathockey",
+   "id": "60-5C9m7lZo",
+   "title": "FULL REPLAY: Battle of Alberta | Oilers vs Flames | 2019-20 NHL Regular Season",
+   "durationSec": 4901,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260810",
+   "url": "https://www.youtube.com/watch?v=60-5C9m7lZo"
+  },
+  {
+   "station": "xathockey",
+   "id": "bSV3u9zARHI",
+   "title": "FULL REPLAY: Game 3 | Hurricanes vs Golden Knights | 2026 Stanley Cup Final",
+   "durationSec": 6110,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260610",
+   "url": "https://www.youtube.com/watch?v=bSV3u9zARHI"
+  },
+  {
+   "station": "xathockey",
+   "id": "XtpUtr2Vb9A",
+   "title": "FULL REPLAY: Game 7 Thriller | Penguins vs. Red Wings | 2009 Stanley Cup Final",
+   "durationSec": 4245,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260613",
+   "url": "https://www.youtube.com/watch?v=XtpUtr2Vb9A"
+  },
+  {
+   "station": "xathockey",
+   "id": "OsPoeYAO3pU",
+   "title": "FULL REPLAY: Game 5 Shocker | Oilers vs Ducks | 2017 Stanley Cup Playoffs",
+   "durationSec": 6543,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260828",
+   "url": "https://www.youtube.com/watch?v=OsPoeYAO3pU"
+  },
+  {
+   "station": "xathockey",
+   "id": "daLAIWujj6w",
+   "title": "Shocking Comeback | Flyers vs Mammoth | Jan 21, 2026 | Full Replay",
+   "durationSec": 5268,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260911",
+   "url": "https://www.youtube.com/watch?v=daLAIWujj6w"
+  },
+  {
+   "station": "xathockey",
+   "id": "xu_y4dpjmTU",
+   "title": "FULL REPLAY: Game 7 Buzzer Beater | Blues vs Jets | 2025 Stanley Cup Playoffs",
+   "durationSec": 8597,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260807",
+   "url": "https://www.youtube.com/watch?v=xu_y4dpjmTU"
+  },
+  {
+   "station": "xathockey",
+   "id": "ENh12i4MjJs",
+   "title": "FULL REPLAY: 5-Overtime MARATHON | Blue Jackets vs Lightning | 2020 Stanley Cup Playoffs",
+   "durationSec": 9970,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260713",
+   "url": "https://www.youtube.com/watch?v=ENh12i4MjJs"
+  },
+  {
+   "station": "xathockey",
+   "id": "WxXtVLEFjps",
+   "title": "FULL REPLAY: Game 5 | Golden Knights vs Hurricanes | 2026 Stanley Cup Final",
+   "durationSec": 4816,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260614",
+   "url": "https://www.youtube.com/watch?v=WxXtVLEFjps"
+  },
+  {
+   "station": "xathockey",
+   "id": "A5xMc1hSnoQ",
+   "title": "FULL REPLAY: Game 1 | Golden Knights vs. Hurricanes | 2026 Stanley Cup Final",
+   "durationSec": 4539,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260607",
+   "url": "https://www.youtube.com/watch?v=A5xMc1hSnoQ"
+  },
+  {
+   "station": "xathockey",
+   "id": "KGzwpp9X0ts",
+   "title": "FULL REPLAY: First Heritage Classic | Canadiens vs Oilers | Nov 22, 2003",
+   "durationSec": 5453,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20261025",
+   "url": "https://www.youtube.com/watch?v=KGzwpp9X0ts"
+  },
+  {
+   "station": "xathockey",
+   "id": "cgUMKv0HLUc",
+   "title": "FULL REPLAY: Tkachuk Takes Over | Senators vs Islanders | 2024 Regular Season",
+   "durationSec": 4505,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260623",
+   "url": "https://www.youtube.com/watch?v=cgUMKv0HLUc"
+  },
+  {
+   "station": "xathockey",
+   "id": "cHJTdN8keVo",
+   "title": "Game 7 OT | Capitals vs. Rangers | 2015 Stanley Cup Playoffs | Full Replay",
+   "durationSec": 5723,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260904",
+   "url": "https://www.youtube.com/watch?v=cHJTdN8keVo"
+  },
+  {
+   "station": "xathockey",
+   "id": "OEzJFPhsRkc",
+   "title": "FULL REPLAY: Montreal Advance in OT | Golden Knights vs Canadiens | 2021 Stanley Cup Semifinals",
+   "durationSec": 5371,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260817",
+   "url": "https://www.youtube.com/watch?v=OEzJFPhsRkc"
+  },
+  {
+   "station": "xathockey",
+   "id": "LXyz_HBWc-w",
+   "title": "FULL REPLAY: Slafkovsky's walk-off hat trick | Canadiens vs Lightning | April 19, 2026",
+   "durationSec": 4337,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260516",
+   "url": "https://www.youtube.com/watch?v=LXyz_HBWc-w"
+  },
+  {
+   "station": "xathockey",
+   "id": "hDlqSBT4eZQ",
+   "title": "FULL REPLAY: Game 5 Cup Clincher | Capitals vs Golden Knights | 2018 Stanley Cup Final",
+   "durationSec": 5761,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260805",
+   "url": "https://www.youtube.com/watch?v=hDlqSBT4eZQ"
+  },
+  {
+   "station": "xathockey",
+   "id": "Z97Pu0CkhwM",
+   "title": "Game 1 OT | Rangers vs Bruins | 2013 Stanley Cup Playoffs | Full Replay",
+   "durationSec": 6779,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260929",
+   "url": "https://www.youtube.com/watch?v=Z97Pu0CkhwM"
+  },
+  {
+   "station": "xathockey",
+   "id": "J4tD2K4Ew2I",
+   "title": "2023 NHL All-Star Skills Competition FULL REPLAY",
+   "durationSec": 5504,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20230204",
+   "url": "https://www.youtube.com/watch?v=J4tD2K4Ew2I"
+  },
+  {
+   "station": "xathockey",
+   "id": "wHOTwYPrLZk",
+   "title": "FULL REPLAY: Game 7 Double OT | Stars vs Blues | 2019 Stanley Cup Playoffs",
+   "durationSec": 7053,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260722",
+   "url": "https://www.youtube.com/watch?v=wHOTwYPrLZk"
+  },
+  {
+   "station": "xathockey",
+   "id": "Z96MQEpTkQ0",
+   "title": "FULL REPLAY: Game 7 Double OT | Senators vs Penguins | 2017 Eastern Conference Final",
+   "durationSec": 6585,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260803",
+   "url": "https://www.youtube.com/watch?v=Z96MQEpTkQ0"
+  },
+  {
+   "station": "xathockey",
+   "id": "eWaZO5cz1YA",
+   "title": "FULL REPLAY: VEGAS Win the CUP | Panthers vs Golden Knights | 2023 Stanley Cup Game 5",
+   "durationSec": 4826,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260603",
+   "url": "https://www.youtube.com/watch?v=eWaZO5cz1YA"
+  },
+  {
+   "station": "xathockey",
+   "id": "qZSFNc_aQDw",
+   "title": "Gaudreau Forces OT | Ducks vs Flames | 2015 Stanley Cup Playoffs | Full Replay",
+   "durationSec": 5710,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260829",
+   "url": "https://www.youtube.com/watch?v=qZSFNc_aQDw"
+  },
+  {
+   "station": "xathockey",
+   "id": "OcU8IxgT6TQ",
+   "title": "FULL REPLAY: Canes Win First Cup | Oilers vs Hurricanes | 2006 Stanley Cup Game 7",
+   "durationSec": 4759,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260605",
+   "url": "https://www.youtube.com/watch?v=OcU8IxgT6TQ"
+  },
+  {
+   "station": "xathockey",
+   "id": "2LS2fZeYtqI",
+   "title": "USA vs. Canada | 1996 World Cup of Hockey Final | Full Replay",
+   "durationSec": 5450,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260914",
+   "url": "https://www.youtube.com/watch?v=2LS2fZeYtqI"
+  },
+  {
+   "station": "xathockey",
+   "id": "yRlBvtZ0KNs",
+   "title": "Outdoor Hockey | Penguins vs Sabres | 2008 NHL Winter Classic | Full Replay",
+   "durationSec": 6225,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260831",
+   "url": "https://www.youtube.com/watch?v=yRlBvtZ0KNs"
+  },
+  {
+   "station": "xathockey",
+   "id": "brW31GmX1Do",
+   "title": "FULL REPLAY: Dueling Hat Tricks | Penguins vs Capitals | 2009 Stanley Cup Playoffs",
+   "durationSec": 4832,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260717",
+   "url": "https://www.youtube.com/watch?v=brW31GmX1Do"
+  },
+  {
+   "station": "xathockey",
+   "id": "hsklS1i0Tg0",
+   "title": "FULL REPLAY: Malkin Hat Trick | Hurricanes vs Penguins | 2009 Stanley Cup Playoffs",
+   "durationSec": 5393,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260814",
+   "url": "https://www.youtube.com/watch?v=hsklS1i0Tg0"
+  },
+  {
+   "station": "xathockey",
+   "id": "iSY4vliozTs",
+   "title": "Mika Magic | Capitals vs. Rangers | Mar 5, 2020 | Full Replay",
+   "durationSec": 5574,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260924",
+   "url": "https://www.youtube.com/watch?v=iSY4vliozTs"
+  },
+  {
+   "station": "xathockey",
+   "id": "iZWWm9CGgs0",
+   "title": "FULL REPLAY: Epic Game 7 Comeback | Golden Knights vs Sharks | 2019 Stanley Cup Playoffs",
+   "durationSec": 5900,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260710",
+   "url": "https://www.youtube.com/watch?v=iZWWm9CGgs0"
+  },
+  {
+   "station": "xathockey",
+   "id": "HL94VFb6iyA",
+   "title": "FULL REPLAY: David Ayres EBUG Game | Hurricanes vs Maple Leafs | 2019-20 Regular Season",
+   "durationSec": 5542,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260715",
+   "url": "https://www.youtube.com/watch?v=HL94VFb6iyA"
+  },
+  {
+   "station": "xathockey",
+   "id": "kiS27k6zmKo",
+   "title": "FULL REPLAY: Ultimate Shootout | Jets vs. Flyers | 2011-12 Regular Season",
+   "durationSec": 5370,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260819",
+   "url": "https://www.youtube.com/watch?v=kiS27k6zmKo"
+  },
+  {
+   "station": "xathockey",
+   "id": "K_K9vhHb9vY",
+   "title": "FULL REPLAY: Kane's Cup-Winning Goal | Blackhawks vs Flyers | 2010 Stanley Cup Game 6",
+   "durationSec": 5917,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260720",
+   "url": "https://www.youtube.com/watch?v=K_K9vhHb9vY"
+  },
+  {
+   "station": "xathockey",
+   "id": "XoQN32tgAjI",
+   "title": "Game 5 | Blackhawks vs Golden Knights | 2020 Stanley Cup Playoffs | Full Replay",
+   "durationSec": 4626,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260929",
+   "url": "https://www.youtube.com/watch?v=XoQN32tgAjI"
+  },
+  {
+   "station": "xathockey",
+   "id": "nCsYRIoMbxU",
+   "title": "Game 7 OT | Stars vs Flames | 2022 Stanley Cup Playoffs | Full Replay",
+   "durationSec": 6274,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260830",
+   "url": "https://www.youtube.com/watch?v=nCsYRIoMbxU"
+  },
+  {
+   "station": "xathockey",
+   "id": "92nLXRgKZhY",
+   "title": "FULL REPLAY: Cup Winner in 2OT | Rangers vs Kings | 2014 Stanley Cup Final",
+   "durationSec": 8891,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260826",
+   "url": "https://www.youtube.com/watch?v=92nLXRgKZhY"
+  },
+  {
+   "station": "xathockey",
+   "id": "0AMIEzrA28M",
+   "title": "Game 6 OT | Capitals vs Penguins | 2018 Playoffs | Full Replay",
+   "durationSec": 5420,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260918",
+   "url": "https://www.youtube.com/watch?v=0AMIEzrA28M"
+  },
+  {
+   "station": "xathockey",
+   "id": "neny1DRCdwc",
+   "title": "FULL REPLAY: Cup Clincher | Flames vs Lightning | 2004 Stanley Cup Game 7",
+   "durationSec": 4678,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260729",
+   "url": "https://www.youtube.com/watch?v=neny1DRCdwc"
+  },
+  {
+   "station": "xathockey",
+   "id": "E8nCckGKf4Y",
+   "title": "Buzzer-Beating Sweep | Hurricanes vs. Panthers | 2023 Eastern Conference Final | Full Replay",
+   "durationSec": 5086,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260928",
+   "url": "https://www.youtube.com/watch?v=E8nCckGKf4Y"
+  },
+  {
+   "station": "xathockey",
+   "id": "TGduVpjEXKM",
+   "title": "FULL REPLAY: Game 2 | Golden Knights vs. Hurricanes | 2026 Stanley Cup Final",
+   "durationSec": 5142,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260608",
+   "url": "https://www.youtube.com/watch?v=TGduVpjEXKM"
+  },
+  {
+   "station": "xathockey",
+   "id": "RrfcpMf2Zls",
+   "title": "Game 6 OT | Maple Leafs vs Lightning | 2023 Stanley Cup Playoffs | Full Replay",
+   "durationSec": 5426,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260907",
+   "url": "https://www.youtube.com/watch?v=RrfcpMf2Zls"
+  },
+  {
+   "station": "xathockey",
+   "id": "Y3FZm5nXD0A",
+   "title": "Game 7 Cup Clincher | Devils vs Avalanche | 2001 Stanley Cup Final | Full Replay",
+   "durationSec": 5129,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260909",
+   "url": "https://www.youtube.com/watch?v=Y3FZm5nXD0A"
+  },
+  {
+   "station": "xathockey",
+   "id": "c8W1JVx1OQw",
+   "title": "FULL REPLAY: New York ends 54-year Cup Curse | Canucks vs Rangers | 1994 Stanley Cup Game 7",
+   "durationSec": 5381,
+   "channel": "NHL",
+   "channelId": "UCqFMzb-4AUf6WAIbl132QKA",
+   "uploadDate": "20260724",
+   "url": "https://www.youtube.com/watch?v=c8W1JVx1OQw"
+  },
+  {
+   "station": "xatfootball",
+   "id": "8JVJ8RGH-3w",
+   "title": "2023 XFL Championship - Full Game",
+   "durationSec": 7270,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231128",
+   "url": "https://www.youtube.com/watch?v=8JVJ8RGH-3w"
+  },
+  {
+   "station": "xatfootball",
+   "id": "1DpZpnIguic",
+   "title": "XFL: Arlington Renegades vs Houston Roughnecks -  Full Game",
+   "durationSec": 6445,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231119",
+   "url": "https://www.youtube.com/watch?v=1DpZpnIguic"
+  },
+  {
+   "station": "xatfootball",
+   "id": "aQpJgCAyjCQ",
+   "title": "XFL North Division Championship - Full Game",
+   "durationSec": 7237,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231116",
+   "url": "https://www.youtube.com/watch?v=aQpJgCAyjCQ"
+  },
+  {
+   "station": "xatfootball",
+   "id": "KweZjMZYNp4",
+   "title": "XFL FULL GAME: Seattle Sea Dragons vs. St. Louis Battlehawks",
+   "durationSec": 6590,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231113",
+   "url": "https://www.youtube.com/watch?v=KweZjMZYNp4"
+  },
+  {
+   "station": "xatfootball",
+   "id": "HhWqz403jx8",
+   "title": "XFL: Vegas Vipers vs. D.C. Defenders - Full Game",
+   "durationSec": 7376,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231109",
+   "url": "https://www.youtube.com/watch?v=HhWqz403jx8"
+  },
+  {
+   "station": "xatfootball",
+   "id": "fRg9bMQ25Vo",
+   "title": "XFL: San Antonio Brahmas vs. Houston Roughnecks -  Full Game",
+   "durationSec": 7252,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231105",
+   "url": "https://www.youtube.com/watch?v=fRg9bMQ25Vo"
+  },
+  {
+   "station": "xatfootball",
+   "id": "o91Bct5f-ZY",
+   "title": "XFL: St. Louis Battlehawks vs. D.C. Defenders - Full Game",
+   "durationSec": 7575,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231102",
+   "url": "https://www.youtube.com/watch?v=o91Bct5f-ZY"
+  },
+  {
+   "station": "xatfootball",
+   "id": "aMXt_S_GxYA",
+   "title": "XFL: Houston Roughnecks vs. Orlando Guardians - Full Game",
+   "durationSec": 7098,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231029",
+   "url": "https://www.youtube.com/watch?v=aMXt_S_GxYA"
+  },
+  {
+   "station": "xatfootball",
+   "id": "bqL0MTUx6KE",
+   "title": "XFL: Vegas Vipers vs. Seattle Sea Dragons - Full Game",
+   "durationSec": 6374,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231026",
+   "url": "https://www.youtube.com/watch?v=bqL0MTUx6KE"
+  },
+  {
+   "station": "xatfootball",
+   "id": "VYgByjdsIt8",
+   "title": "XFL: Orlando Guardians vs. Arlington Renegades - Full Game",
+   "durationSec": 6216,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231022",
+   "url": "https://www.youtube.com/watch?v=VYgByjdsIt8"
+  },
+  {
+   "station": "xatfootball",
+   "id": "KAvNik0dfU0",
+   "title": "XFL: D.C. Defenders vs. Vegas Vipers - Full Game",
+   "durationSec": 6633,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231019",
+   "url": "https://www.youtube.com/watch?v=KAvNik0dfU0"
+  },
+  {
+   "station": "xatfootball",
+   "id": "u75sz-Ieynk",
+   "title": "XFL: St. Louis Battlehawks vs. Seattle Sea Dragons -  Full Game",
+   "durationSec": 6308,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231016",
+   "url": "https://www.youtube.com/watch?v=u75sz-Ieynk"
+  },
+  {
+   "station": "xatfootball",
+   "id": "GJ_BFuSAQFA",
+   "title": "XFL: Vegas Vipers vs. Houston Roughnecks - Full Game",
+   "durationSec": 7325,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231012",
+   "url": "https://www.youtube.com/watch?v=GJ_BFuSAQFA"
+  },
+  {
+   "station": "xatfootball",
+   "id": "ap-XKBqJ7oM",
+   "title": "XFL: Arlington Renegades vs. San Antonio Brahmas - Full Game",
+   "durationSec": 6637,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20231008",
+   "url": "https://www.youtube.com/watch?v=ap-XKBqJ7oM"
+  },
+  {
+   "station": "xatfootball",
+   "id": "tSIc21ILQhY",
+   "title": "XFL: Seattle Sea Dragons vs. Orlando Guardians - Full Game",
+   "durationSec": 7474,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230924",
+   "url": "https://www.youtube.com/watch?v=tSIc21ILQhY"
+  },
+  {
+   "station": "xatfootball",
+   "id": "cUKfZzkUFi8",
+   "title": "XFL: D.C. Defenders vs. San Antonio Brahmas - Full Game",
+   "durationSec": 6961,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230921",
+   "url": "https://www.youtube.com/watch?v=cUKfZzkUFi8"
+  },
+  {
+   "station": "xatfootball",
+   "id": "h3LDtMyHqls",
+   "title": "XFL: St. Louis Battlehawks vs. Vegas Vipers -  Full Game",
+   "durationSec": 6393,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230917",
+   "url": "https://www.youtube.com/watch?v=h3LDtMyHqls"
+  },
+  {
+   "station": "xatfootball",
+   "id": "OxNLPhhlcws",
+   "title": "XFL South Division Championship - Full Game",
+   "durationSec": 6237,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230914",
+   "url": "https://www.youtube.com/watch?v=OxNLPhhlcws"
+  },
+  {
+   "station": "xatfootball",
+   "id": "yE6QfVY4ROM",
+   "title": "XFL: Seattle Sea Dragons vs. D.C. Defenders - Full Game",
+   "durationSec": 6720,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230910",
+   "url": "https://www.youtube.com/watch?v=yE6QfVY4ROM"
+  },
+  {
+   "station": "xatfootball",
+   "id": "x5ZJ9DiDeYE",
+   "title": "XFL: Orlando Guardians vs. San Antonio Brahmas - Full Game",
+   "durationSec": 6751,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230907",
+   "url": "https://www.youtube.com/watch?v=x5ZJ9DiDeYE"
+  },
+  {
+   "station": "xatfootball",
+   "id": "k-plj-4XVD4",
+   "title": "XFL: Arlington Renegades vs. St. Louis Battlehawks - Full Game",
+   "durationSec": 6029,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230903",
+   "url": "https://www.youtube.com/watch?v=k-plj-4XVD4"
+  },
+  {
+   "station": "xatfootball",
+   "id": "7c3uzYqer_o",
+   "title": "XFL: D.C. Defenders vs. Seattle Sea Dragons - Full Game",
+   "durationSec": 7614,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230831",
+   "url": "https://www.youtube.com/watch?v=7c3uzYqer_o"
+  },
+  {
+   "station": "xatfootball",
+   "id": "bNFL6XDBI9M",
+   "title": "XFL: Orlando Guardians vs. Houston Roughnecks - Full Game",
+   "durationSec": 6785,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230827",
+   "url": "https://www.youtube.com/watch?v=bNFL6XDBI9M"
+  },
+  {
+   "station": "xatfootball",
+   "id": "fP6RVMaP2kI",
+   "title": "XFL: San Antonio Brahmas vs. Vegas Vipers - Full Game",
+   "durationSec": 7509,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230824",
+   "url": "https://www.youtube.com/watch?v=fP6RVMaP2kI"
+  },
+  {
+   "station": "xatfootball",
+   "id": "GBEJ5zytqvw",
+   "title": "XFL: Arlington Renegades vs. D.C. Defenders - Full Game",
+   "durationSec": 7958,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230820",
+   "url": "https://www.youtube.com/watch?v=GBEJ5zytqvw"
+  },
+  {
+   "station": "xatfootball",
+   "id": "CuuzYLEFbTE",
+   "title": "XFL: Orlando Guardians vs. St. Louis Battlehawks - Full Game",
+   "durationSec": 7737,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230817",
+   "url": "https://www.youtube.com/watch?v=CuuzYLEFbTE"
+  },
+  {
+   "station": "xatfootball",
+   "id": "YuTdnpZygLY",
+   "title": "XFL: Houston Roughnecks vs. Seattle Sea Dragons - Full Game",
+   "durationSec": 6969,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230813",
+   "url": "https://www.youtube.com/watch?v=YuTdnpZygLY"
+  },
+  {
+   "station": "xatfootball",
+   "id": "mcwZ9M0hYdc",
+   "title": "XFL: Vegas Vipers vs. Arlington Renegades - Full Game",
+   "durationSec": 7091,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230810",
+   "url": "https://www.youtube.com/watch?v=mcwZ9M0hYdc"
+  },
+  {
+   "station": "xatfootball",
+   "id": "J2OgQFeXESY",
+   "title": "XFL: D.C. Defenders vs. Orlando Guardians - Full Game",
+   "durationSec": 7337,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230807",
+   "url": "https://www.youtube.com/watch?v=J2OgQFeXESY"
+  },
+  {
+   "station": "xatfootball",
+   "id": "IztkA7iLJ64",
+   "title": "XFL: San Antonio Brahmas vs. Arlington Renegades - Full Game",
+   "durationSec": 6360,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230803",
+   "url": "https://www.youtube.com/watch?v=IztkA7iLJ64"
+  },
+  {
+   "station": "xatfootball",
+   "id": "Vx8tD-EONYg",
+   "title": "XFL: Orlando Guardians vs. Vegas Vipers - Full Game",
+   "durationSec": 7187,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230730",
+   "url": "https://www.youtube.com/watch?v=Vx8tD-EONYg"
+  },
+  {
+   "station": "xatfootball",
+   "id": "m3xZkyOuo9w",
+   "title": "XFL: Houston Roughnecks vs. San Antonio Brahmas -  Full Game",
+   "durationSec": 8451,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230723",
+   "url": "https://www.youtube.com/watch?v=m3xZkyOuo9w"
+  },
+  {
+   "station": "xatfootball",
+   "id": "frYRRIxs-yg",
+   "title": "XFL: D.C. Defenders vs St. Louis Battlehawks - Full Game",
+   "durationSec": 7513,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230720",
+   "url": "https://www.youtube.com/watch?v=frYRRIxs-yg"
+  },
+  {
+   "station": "xatfootball",
+   "id": "Oz5a1G3rAbw",
+   "title": "XFL: St. Louis Battlehawks vs. San Antonio Brahmas - Full Game",
+   "durationSec": 7356,
+   "channel": "UFL",
+   "channelId": "UCLe5jAObhLYJqFHEI4aPi4g",
+   "uploadDate": "20230713",
+   "url": "https://www.youtube.com/watch?v=Oz5a1G3rAbw"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "AjNNgqNzpYs",
+   "title": "Portland Timbers First EVER MLS Home Game vs Chicago Fire [Full Match]",
+   "durationSec": 6517,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210415",
+   "url": "https://www.youtube.com/watch?v=AjNNgqNzpYs"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "-aqgqVHztko",
+   "title": "Atlanta United FIRST Game at Mercedes-Benz Stadium vs FC Dallas [Full Match]",
+   "durationSec": 6148,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210408",
+   "url": "https://www.youtube.com/watch?v=-aqgqVHztko"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "ajeKtS2t6hA",
+   "title": "LAFC FIRST EVER Home Game vs Seattle Sounders [Full Match]",
+   "durationSec": 6517,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210403",
+   "url": "https://www.youtube.com/watch?v=ajeKtS2t6hA"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "pz7tzY5amZw",
+   "title": "San Jose Earthquakes NEW Stadium Home Opener vs.Chicago Fire [Full Match]",
+   "durationSec": 5788,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210401",
+   "url": "https://www.youtube.com/watch?v=pz7tzY5amZw"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "BKDVDRmNfZc",
+   "title": "6 Goal Thriller in Minnesota United's Stadium Opener vs NYCFC [Full Match]",
+   "durationSec": 6333,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210327",
+   "url": "https://www.youtube.com/watch?v=BKDVDRmNfZc"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "d6rldLsSypc",
+   "title": "D.C. United STADIUM OPENER vs Whitecaps in 2018 [FULL MATCH]",
+   "durationSec": 5886,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210325",
+   "url": "https://www.youtube.com/watch?v=d6rldLsSypc"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "tE6hgKuE3fg",
+   "title": "Seattle Sounders FIRST EVER HOME GAME in front of  SELL-OUT Crowd [Full Match]",
+   "durationSec": 5633,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210320",
+   "url": "https://www.youtube.com/watch?v=tE6hgKuE3fg"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "6H0ctxByLPs",
+   "title": "MLS All-Stars vs Bayern Munich | Lewandowski vs Thierry Henry | 2014 MLS Full Match",
+   "durationSec": 5819,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200509",
+   "url": "https://www.youtube.com/watch?v=6H0ctxByLPs"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "FE4cA6fb01w",
+   "title": "7 Goal Madness! Seattle Sounders vs LA Galaxy | 2019 MLS FULL MATCH",
+   "durationSec": 6189,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200508",
+   "url": "https://www.youtube.com/watch?v=FE4cA6fb01w"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "a8Y60iiHO84",
+   "title": "CLASSIC FULL MATCH: San Jose Earthquakes vs LA Galaxy | 2013 California Clasico | MLS Remix",
+   "durationSec": 6488,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200501",
+   "url": "https://www.youtube.com/watch?v=a8Y60iiHO84"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "oX1DNLzaIGs",
+   "title": "CLASSIC FULL MATCH: Seattle Sounders vs FC Dallas | Intense 2019 MLS Cup Playoff Game | MLS Remix",
+   "durationSec": 8855,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200429",
+   "url": "https://www.youtube.com/watch?v=oX1DNLzaIGs"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "5xnYcm5T7SY",
+   "title": "CLASSIC FULL MATCH: Philadelphia Union vs NYRB | First-Ever Playoff Win?! | 2019 MLS Remix",
+   "durationSec": 9303,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200424",
+   "url": "https://www.youtube.com/watch?v=5xnYcm5T7SY"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "tFSFyWB9uoQ",
+   "title": "CLASSIC FULL MATCH: San Jose Earthquakes vs LA Galaxy | 2012 California Clasico | MLS Remix",
+   "durationSec": 7859,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200422",
+   "url": "https://www.youtube.com/watch?v=tFSFyWB9uoQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "iHZ_btufuPQ",
+   "title": "FULL MATCH REPLAY: Seattle Sounders vs Toronto FC | MLS Cup 2017 | MLS Classics",
+   "durationSec": 6052,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200328",
+   "url": "https://www.youtube.com/watch?v=iHZ_btufuPQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "szR9wMl26LU",
+   "title": "LA Galaxy vs Houston Dynamo | MLS Cup 2011 | MLS CLASSIC FULL MATCH",
+   "durationSec": 6039,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200327",
+   "url": "https://www.youtube.com/watch?v=szR9wMl26LU"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "-bYquaw3Eow",
+   "title": "Toronto FC 5-2 Montreal Impact | 7 Goals In A Playoff Rivalry Game? |  2016 MLS CLASSIC FULL MATCH",
+   "durationSec": 8118,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200325",
+   "url": "https://www.youtube.com/watch?v=-bYquaw3Eow"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "ZSHY05JJ3mk",
+   "title": "New England Revolution 1-1 Houston Dynamo | MLS Cup 2006 & Penalty Shootout | MLS CLASSIC FULL MATCH",
+   "durationSec": 8674,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=ZSHY05JJ3mk"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "B55P5VWJUTQ",
+   "title": "New York Red Bulls 5-4 LA Galaxy | David Beckham's First MLS Start | MLS CLASSIC FULL MATCH",
+   "durationSec": 5956,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=B55P5VWJUTQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "yZMudTn12bc",
+   "title": "Portland Timbers 2-2 Sporting KC | 2015 MLS Cup Playoffs & PK Shootout | MLS CLASSIC FULL MATCH",
+   "durationSec": 9244,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200321",
+   "url": "https://www.youtube.com/watch?v=yZMudTn12bc"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "ZsepjZDMHCE",
+   "title": "D.C. United 3-2 Orlando City SC | That Wayne Rooney Play | MLS CLASSIC FULL MATCH",
+   "durationSec": 6350,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=ZsepjZDMHCE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "Z7zKlDc_jxY",
+   "title": "Seattle Sounders FC 3-2 Portland Timbers | 2018 Playoff Rivalry Game | MLS CLASSIC FULL MATCH",
+   "durationSec": 8501,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200319",
+   "url": "https://www.youtube.com/watch?v=Z7zKlDc_jxY"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "ACOOkoVyCSs",
+   "title": "San Jose Earthquakes 5-2 LA Galaxy | Craziest Comeback in Soccer History? | MLS CLASSIC FULL MATCH",
+   "durationSec": 6781,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200324",
+   "url": "https://www.youtube.com/watch?v=ACOOkoVyCSs"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "BukNW8GRI5A",
+   "title": "Friendly: Columbus Crew vs. Aston Villa | Full Match | July 27, 2024",
+   "durationSec": 7613,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20240728",
+   "url": "https://www.youtube.com/watch?v=BukNW8GRI5A"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "07sbUhsBAT4",
+   "title": "Orlando City SC Stadium Opener vs New York City FC [Full Match]",
+   "durationSec": 6706,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20210410",
+   "url": "https://www.youtube.com/watch?v=07sbUhsBAT4"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "9zePunTpPmE",
+   "title": "D.C. United vs. LA Galaxy MLS Cup 1996 | Full Match",
+   "durationSec": 7467,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20201020",
+   "url": "https://www.youtube.com/watch?v=9zePunTpPmE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "q6Jb0F3YKp4",
+   "title": "2023 Concacaf Gold Cup | Mexico vs Panama",
+   "durationSec": 9560,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230717",
+   "url": "https://www.youtube.com/watch?v=q6Jb0F3YKp4"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "78IW0sFUNnQ",
+   "title": "2023 Concacaf Gold Cup | Jamaica vs Mexico",
+   "durationSec": 7770,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230713",
+   "url": "https://www.youtube.com/watch?v=78IW0sFUNnQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "1qvrBvYHwyE",
+   "title": "2023 Concacaf Gold Cup | United States vs Panama",
+   "durationSec": 11375,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230713",
+   "url": "https://www.youtube.com/watch?v=1qvrBvYHwyE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "zq2oicnLZL0",
+   "title": "2023 Concacaf Gold Cup | United States vs Canada",
+   "durationSec": 11570,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230710",
+   "url": "https://www.youtube.com/watch?v=zq2oicnLZL0"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "umziKniOzZ4",
+   "title": "2023 Concacaf Gold Cup | Mexico vs Costa Rica",
+   "durationSec": 7610,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230709",
+   "url": "https://www.youtube.com/watch?v=umziKniOzZ4"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "z6TwwGnTa3c",
+   "title": "2023 Concacaf Gold Cup | Panama vs Qatar",
+   "durationSec": 7230,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230709",
+   "url": "https://www.youtube.com/watch?v=z6TwwGnTa3c"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "pwwL2I8_lqs",
+   "title": "2023 Concacaf Gold Cup | Panama vs El Salvador",
+   "durationSec": 7652,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230705",
+   "url": "https://www.youtube.com/watch?v=pwwL2I8_lqs"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "X9c-R9QcazQ",
+   "title": "2023 Concacaf Gold Cup | Martinique vs Panama",
+   "durationSec": 7515,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230701",
+   "url": "https://www.youtube.com/watch?v=X9c-R9QcazQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "PT0A3iZ53tE",
+   "title": "2023 Concacaf Gold Cup | Haiti vs Mexico",
+   "durationSec": 7465,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230630",
+   "url": "https://www.youtube.com/watch?v=PT0A3iZ53tE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "JCXmYkeCyB4",
+   "title": "CLASSIC FULL MATCH: Portland Timbers vs Seattle Sounders | Cascadia Cup | MLS 2014",
+   "durationSec": 6671,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200417",
+   "url": "https://www.youtube.com/watch?v=JCXmYkeCyB4"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "EqOGy586DMI",
+   "title": "CLASSIC FULL MATCH: D.C. United vs New England Revolution | Rumble at RFK | 2004 MLS Remix",
+   "durationSec": 9516,
+   "channel": "MLS",
+   "channelId": "UCSZbXT5TLLW_i-5W8FZpFsg",
+   "uploadDate": "20200415",
+   "url": "https://www.youtube.com/watch?v=EqOGy586DMI"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "dHUy34Mk-XQ",
+   "title": "Barbados vs Bahamas | 2024/25 Concacaf Nations League",
+   "durationSec": 7874,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20241016",
+   "url": "https://www.youtube.com/watch?v=dHUy34Mk-XQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "Ofw1eWtL7SE",
+   "title": "2021 Concacaf Nations League Finals | Honduras vs United States",
+   "durationSec": 7585,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20210604",
+   "url": "https://www.youtube.com/watch?v=Ofw1eWtL7SE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "SlZaDblvXco",
+   "title": "2022 CWQ | Guatemala vs United States Virgin Islands | Group B",
+   "durationSec": 7690,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20220216",
+   "url": "https://www.youtube.com/watch?v=SlZaDblvXco"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "Cv7tFKtI6-k",
+   "title": "2022 CWQ | Cuba vs St. Vincent and the Grenadines | Group E",
+   "durationSec": 8045,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20220216",
+   "url": "https://www.youtube.com/watch?v=Cv7tFKtI6-k"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "NuyJO2RjCZ8",
+   "title": "2022 CWQ | El Salvador vs Belize | Group D",
+   "durationSec": 7750,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20220216",
+   "url": "https://www.youtube.com/watch?v=NuyJO2RjCZ8"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "g0nhiP2PAMI",
+   "title": "2022 CWQ | Puerto Rico vs Antigua and Barbuda | Group A",
+   "durationSec": 7455,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20220217",
+   "url": "https://www.youtube.com/watch?v=g0nhiP2PAMI"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "yolxAyXN8i0",
+   "title": "2022 CWQ | Dominican Republic vs Grenada | Group C",
+   "durationSec": 7170,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20220217",
+   "url": "https://www.youtube.com/watch?v=yolxAyXN8i0"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "sjjtGuMHSXo",
+   "title": "Concacaf Rewind: 2018 Concacaf Under-20 ChampionshipW | Mexico vs United States",
+   "durationSec": 10767,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200613",
+   "url": "https://www.youtube.com/watch?v=sjjtGuMHSXo"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "LvXC9HV84zE",
+   "title": "Concacaf Rewind: 2018 Concacaf W Championship | Canada vs United States",
+   "durationSec": 8012,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200509",
+   "url": "https://www.youtube.com/watch?v=LvXC9HV84zE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "SShw7NnDuvM",
+   "title": "Concacaf Rewind: 2019 Scotiabank Concacaf Champions League | Atlanta United FC vs CF Monterrey",
+   "durationSec": 6683,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200606",
+   "url": "https://www.youtube.com/watch?v=SShw7NnDuvM"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "onKciFYt_is",
+   "title": "Concacaf Rewind: 2019 Gold Cup | Mexico vs United States",
+   "durationSec": 7871,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200704",
+   "url": "https://www.youtube.com/watch?v=onKciFYt_is"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "tvAGE7XXZcM",
+   "title": "Concacaf Rewind: 2018 Concacaf Under-20 ChampionshipW | Mexico vs Canada",
+   "durationSec": 7690,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200613",
+   "url": "https://www.youtube.com/watch?v=tvAGE7XXZcM"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "8dmqbJ2634k",
+   "title": "Concacaf Rewind: 2018 Concacaf W Championship | Panama vs Jamaica",
+   "durationSec": 10327,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200509",
+   "url": "https://www.youtube.com/watch?v=8dmqbJ2634k"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "b9NNPdUj--w",
+   "title": "Concacaf Rewind: 2019 Gold Cup | Haiti vs Canada",
+   "durationSec": 6599,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200801",
+   "url": "https://www.youtube.com/watch?v=b9NNPdUj--w"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "bSWOI57trms",
+   "title": "Concacaf Rewind: 1991 Gold Cup | United States vs Honduras",
+   "durationSec": 9903,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200704",
+   "url": "https://www.youtube.com/watch?v=bSWOI57trms"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "zxjPDGdxhr4",
+   "title": "Concacaf Rewind: 2016/2017 SCCL | Vancouver Whitecaps FC vs New York Red Bulls",
+   "durationSec": 6240,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200606",
+   "url": "https://www.youtube.com/watch?v=zxjPDGdxhr4"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "3U3UH8W7SVw",
+   "title": "Concacaf Rewind: 2017 Gold Cup | United States vs Jamaica",
+   "durationSec": 7622,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200711",
+   "url": "https://www.youtube.com/watch?v=3U3UH8W7SVw"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "cmo4Qf-Lh8g",
+   "title": "Concacaf Rewind: 2019 Gold Cup | Mexico vs Costa Rica",
+   "durationSec": 10118,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200627",
+   "url": "https://www.youtube.com/watch?v=cmo4Qf-Lh8g"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "_uYtOKWe8F8",
+   "title": "Concacaf Rewind: Mexico vs Jamaica (2016)",
+   "durationSec": 7114,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200620",
+   "url": "https://www.youtube.com/watch?v=_uYtOKWe8F8"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "joQ8LYIqQx8",
+   "title": "Concacaf Rewind: 2011 Gold Cup | United States vs Mexico",
+   "durationSec": 7495,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200718",
+   "url": "https://www.youtube.com/watch?v=joQ8LYIqQx8"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "s4fc7jiZjX4",
+   "title": "Concacaf Rewind: United States vs Costa Rica (2016)",
+   "durationSec": 7476,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200620",
+   "url": "https://www.youtube.com/watch?v=s4fc7jiZjX4"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "FZ5m6_B3JNE",
+   "title": "Concacaf Rewind: 2019 CNLQ | Haiti vs Cuba",
+   "durationSec": 6882,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200523",
+   "url": "https://www.youtube.com/watch?v=FZ5m6_B3JNE"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "ZOXveJKv62Q",
+   "title": "Concacaf Rewind: 2018 Scotiabank Concacaf Champions League Final | CD Guadalajara vs Toronto FC",
+   "durationSec": 16390,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200425",
+   "url": "https://www.youtube.com/watch?v=ZOXveJKv62Q"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "8-zF-0nmaQU",
+   "title": "Concacaf Rewind: 2018 SCL Final | FC Motagua vs CS Herediano",
+   "durationSec": 8066,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200530",
+   "url": "https://www.youtube.com/watch?v=8-zF-0nmaQU"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "x1aOluLeo3s",
+   "title": "Concacaf Rewind: 2017 Gold Cup | Jamaica vs Mexico",
+   "durationSec": 7242,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200627",
+   "url": "https://www.youtube.com/watch?v=x1aOluLeo3s"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "F7vwnloX_7M",
+   "title": "Concacaf Rewind: 2019 SCL | Deportivo Saprissa vs CD Olimpia",
+   "durationSec": 7500,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200530",
+   "url": "https://www.youtube.com/watch?v=F7vwnloX_7M"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "XgeWaaf49Y0",
+   "title": "Concacaf Rewind: 2003 Gold Cup | Mexico vs Brazil",
+   "durationSec": 6310,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200711",
+   "url": "https://www.youtube.com/watch?v=XgeWaaf49Y0"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "cv-2ut8LP-c",
+   "title": "Concacaf Rewind: 2015 Gold Cup | Jamaica vs Mexico",
+   "durationSec": 7952,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200725",
+   "url": "https://www.youtube.com/watch?v=cv-2ut8LP-c"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "AIZJ3-uy0JQ",
+   "title": "Concacaf Rewind: 2019 Gold Cup | Honduras vs El Salvador",
+   "durationSec": 6890,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200718",
+   "url": "https://www.youtube.com/watch?v=AIZJ3-uy0JQ"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "IQcihd-VH6Y",
+   "title": "Concacaf Rewind: 2000 Gold Cup | Canada vs Colombia",
+   "durationSec": 6930,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200725",
+   "url": "https://www.youtube.com/watch?v=IQcihd-VH6Y"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "udeO2vt3Hxw",
+   "title": "Concacaf Rewind: 2013 Gold Cup | Mexico vs Panama",
+   "durationSec": 7290,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20200801",
+   "url": "https://www.youtube.com/watch?v=udeO2vt3Hxw"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "PH1KivfsRYI",
+   "title": "Mexico vs United States | 2023/24 Concacaf Nations League Finals",
+   "durationSec": 9525,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20240325",
+   "url": "https://www.youtube.com/watch?v=PH1KivfsRYI"
+  },
+  {
+   "station": "xatsoccer",
+   "id": "KEZOVDJSRbc",
+   "title": "2022/23 Concacaf Nations League Finals | Canada vs United States",
+   "durationSec": 11250,
+   "channel": "Concacaf",
+   "channelId": "UCqn7r-so0mBLaJTtTms9dAQ",
+   "uploadDate": "20230619",
+   "url": "https://www.youtube.com/watch?v=KEZOVDJSRbc"
+  }
+ ]
+}

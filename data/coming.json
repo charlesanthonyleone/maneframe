@@ -1,0 +1,16 @@
+{
+  "headline": "Public Domain Day is January 1, 2027",
+  "blurb": "US works first published in 1931 enter the public domain at midnight. We add a title only after we have checked the rights chain and found a clean copy; announced titles are not yet airing.",
+  "at": "2027-01-01T00:00:00-05:00",
+  "source": { "name": "Internet Archive blog, Nov 10 2026", "url": "https://blog.archive.org/2026/11/" },
+  "caveat": "Rights status is verified per title before airing. Trademarks, later sequels and modern scores or recordings stay protected; foreign films also depend on US restoration law (the 1994 URAA).",
+  "titles": [
+    { "t": "Dracula", "y": 1931, "n": "Tod Browning, Bela Lugosi. The word DRACULA stays a Universal trademark." },
+    { "t": "Frankenstein", "y": 1931, "n": "James Whale, Boris Karloff. Sequels such as Bride of Frankenstein (1935) stay protected." },
+    { "t": "City Lights", "y": 1931, "n": "Charlie Chaplin's silent-era farewell, scored for the talkie age." },
+    { "t": "Monkey Business", "y": 1931, "n": "The Marx Brothers go to sea." },
+    { "t": "Safe in Hell", "y": 1931, "n": "A pre-Code melodrama that pushed the limits." },
+    { "t": "The Moose Hunt", "y": 1931, "n": "Pluto's first appearance with his name. Trademarks on the characters remain." },
+    { "t": "M", "y": 1931, "n": "Fritz Lang with Peter Lorre. Status check needed: it is a foreign (German) film, so US restoration law also applies." }
+  ]
+}
