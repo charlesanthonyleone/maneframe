@@ -172,6 +172,12 @@ for _i in cat:
             _d = _re.sub(r'<[^>]+>', ' ', _e['desc']); _d = _re.sub(r'\s+', ' ', _d).strip()
             _i['desc'] = _d[:420]
         if _e.get('subjects'): _i['subjects'] = [x[:40] for x in _e['subjects']][:5]
+_META = re.compile(r'\s(?:ORIGINAL TITLE|YEAR\s+\d{4}|DIRECTOR\b|SCREENWRITER\b|CINEMATOGRAPHER\b|Country:|Language:|Release Date:|Production Co|Sound Mix|Runtime:|Color:)')
+def tidy_desc(d):
+    d = (d or '').strip(); m = _META.search(d)
+    if m: d = d[:m.start()].strip()
+    return d if len(d) >= 25 else ''
+for _i in cat: _i['desc'] = tidy_desc(_i.get('desc'))
 vids = [i for i in cat if i['kind'] != 'image']
 GK = ('id', 'ch', 'theme', 'kind', 'title', 'creator', 'year', 'dur', 'media', 'thumb', 'license', 'licenseUrl', 'tier', 'basis', 'sourceName', 'sourceUrl', 'also')
 imgs = [{k: i[k] for k in GK if k in i and i[k] is not None} for i in cat if i['kind'] == 'image']
