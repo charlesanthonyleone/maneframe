@@ -97,7 +97,7 @@ export function unpark() { if (!P.parked) return; P.parked = false; sync(); }
 export const factInfo = (k) => FACT[k];
 function setLower(b, sl, it) {
   const ch = P.ch; const k = $('#ltk'), t = $('#ltt'), m = $('#ltm'), w = $('#ltw'), r = $('#ltr'), n = $('#ltn');
-  const kick = b.n ? `${b.nn || 'Themed night'}` : ({ film: 'Feature presentation', episodes: 'Episodes', shorts: 'Short films', gallery: 'Gallery', music: 'Music by the hour' }[b.f] || 'On air');
+  const kick = sl?.inter ? 'Interstitial · short film' : b.n ? `${b.nn || 'Themed night'}` : ({ film: 'Feature presentation', episodes: 'Episodes', shorts: 'Short films', gallery: 'Gallery', music: 'Music by the hour' }[b.f] || 'On air');
   if (!it) { el.lower.style.display = 'none'; return; }
   k.textContent = `${kick}${b.t && b.f !== 'film' ? ' · ' + b.t.replace(/^[^:]+: /, '') : ''}`.slice(0, 80);
   t.textContent = it.title; m.textContent = [it.creator && it.creator !== 'Unknown' ? it.creator : '', it.year || '', it.dur ? fmtDur(it.dur) : ''].filter(Boolean).join(' · ');

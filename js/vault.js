@@ -1,6 +1,7 @@
 // The Vault: watch time, progress, collections, checklists, achievements, XP and Pride Rewards. Anonymous by default (localStorage).
 // Hook for the future optional cross-site encrypted account: exportVault()/importVault() move the whole thing as one JSON blob.
-import { store, etDate, addDays, toast, emit, on } from './util.js';
+import { store, etDate, addDays, toast as _toast, emit, on } from './util.js';
+const toast = (...a) => { if (!location.hash.startsWith('#/admin')) _toast(...a); };
 import { D } from './data.js';
 import { now } from './lineup.js';
 const KEY = 'mf.vault.v1';
@@ -10,11 +11,11 @@ const save = () => { store.set(KEY, S); emit('vault', S); };
 export const vault = () => S;
 export const LEVELS = [0, 100, 250, 450, 700, 1000, 1400, 1900, 2500, 3300, 4200];
 export const REWARDS = [
-  { id: 'lv2', at: 2, kind: 'level', name: 'Bronze Mane frame', blurb: 'A bronze crest frame around your Vault card.' },
+  { id: 'lv2', at: 2, kind: 'level', name: 'Bronze Crest frame', blurb: 'A bronze crest frame around your Vault card.' },
   { id: 'lv3', at: 3, kind: 'level', name: 'Planet tint', blurb: 'Pick the colour of your profile planet.' },
   { id: 'lv4', at: 4, kind: 'level', name: 'Premiere reminders', blurb: 'One-tap reminders for every live premiere.' },
-  { id: 'lv5', at: 5, kind: 'level', name: 'Silver Mane frame', blurb: 'A silver crest frame, and a second Vault collection shelf.' },
-  { id: 'lv7', at: 7, kind: 'level', name: 'Gilded Mane frame', blurb: 'Gold filigree around your card on every leaderboard.' },
+  { id: 'lv5', at: 5, kind: 'level', name: 'Silver Crest frame', blurb: 'A silver crest frame, and a second Vault collection shelf.' },
+  { id: 'lv7', at: 7, kind: 'level', name: 'Gilded Crest frame', blurb: 'Gold filigree around your card on every leaderboard.' },
   { id: 'lv10', at: 10, kind: 'level', name: 'Founder Crest', blurb: 'The Founder Crest, and double votes on the request board.' },
   { id: 's3', at: 3, kind: 'streak', name: 'Ember badge', blurb: 'Three days in a row at the Court.' },
   { id: 's7', at: 7, kind: 'streak', name: 'Seven-day Crest + 100 XP', blurb: 'A full week of tuning in.', xp: 100 },
@@ -67,7 +68,7 @@ export function track(itemId, sec, { pos, live = false, ch = null } = {}) {
 }
 export const visitChannel = (ch) => { if (!S.channels[ch]) { S.channels[ch] = Date.now(); checkAch(); save(); } };
 export const progress = (id) => S.watch[id] || null;
-export function continueList(limit = 12) { return Object.entries(S.watch).filter(([, w]) => !w.done && w.pos > 20 && w.pos < (w.dur || 1e9) * .93).sort((a, b) => b[1].last - a[1].last).slice(0, limit).map(([id, w]) => ({ item: D.byId.get(id), w })).filter(x => x.item); }
+export function continueList(limit = 12) { return Object.entries(S.watch).filter(([, w]) => !w.done && w.pos > 20 && w.sec >= 60 && w.pos < (w.dur || 1e9) * .93).sort((a, b) => b[1].last - a[1].last).slice(0, limit).map(([id, w]) => ({ item: D.byId.get(id), w })).filter(x => x.item); }
 export const setPos = (id, pos, dur) => { const w = (S.watch[id] ||= { sec: 0, pos: 0, dur, done: false, last: 0 }); w.pos = pos; w.last = Date.now(); save(); };
 export const markWatched = (id, v = true) => { const it = D.byId.get(id); const w = (S.watch[id] ||= { sec: 0, pos: 0, dur: it?.dur || 0, done: false, last: Date.now() }); const was = w.done; w.done = v; if (v && !was) award(50); save(); checkAch(); };
 export const isCollected = (id) => S.collected.includes(id);

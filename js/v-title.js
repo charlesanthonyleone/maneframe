@@ -3,7 +3,7 @@ import { D, channelOf } from './data.js';
 import { now, dayBlocks } from './lineup.js';
 import * as vault from './vault.js';
 import { slot } from './ads.js';
-import { card, rail, chBadge, href, tierChip, factChip, TIER, ring, itemByRef, empty, head } from './ui.js';
+import { card, rail, chBadge, href, tierChip, factChip, TIER, ring, itemByRef, empty, head, poster, synopsis } from './ui.js';
 import { watch } from './main.js';
 const natural = (a, b) => a.title.localeCompare(b.title, undefined, { numeric: true });
 export async function t(el, args) {
@@ -13,15 +13,15 @@ export async function t(el, args) {
   const rel = D.items.filter(i => i.id !== it.id && i.kind !== 'image' && !(it.series && i.series === it.series) && (i.theme === it.theme || i.ch === it.ch)).sort((a, b) => ((b.theme === it.theme) - (a.theme === it.theme)) || Math.abs((a.year || 0) - (it.year || 0)) - Math.abs((b.year || 0) - (it.year || 0))).slice(0, 14);
   const cols = Object.keys(vault.vault().collections);
   document.title = `${it.title}: ${D.brand.name}`;
-  el.innerHTML = `<article class="tpage" style="--ch:${ch?.color || '#D9B445'}"><div class="thero"><div class="tbg" style="background-image:url('${esc(it.thumb || '')}')"></div><div class="tmain panel orn"><div class="tposter"><img src="${esc(it.thumb || '')}" alt="" onerror="this.remove()">${it.kind === 'audio' ? '<span class="cdur a">♪ Audio</span>' : ''}</div>
+  el.innerHTML = `<article class="tpage" style="--ch:${ch?.color || '#D9B445'}"><div class="thero"><div class="tbg" style="background-image:url('${esc(it.thumb || '')}')"></div><div class="tmain panel orn">${poster(it)}
   <div class="tinfo"><div class="tchips">${tierChip(it)}${factChip(it)}${ch ? `<a class="chipx" href="#/c/${ch.id}">${esc(ch.name)}</a>` : ''}${it.theme ? `<a class="chipx" href="#/browse?theme=${encodeURIComponent(it.theme)}">${esc(it.theme)}</a>` : ''}</div>
   <h1>${esc(it.title)}</h1><div class="tmeta">${[it.year, it.creator && it.creator !== 'Unknown' ? esc(it.creator) : '', it.dur ? fmtDur(it.dur) : '', it.era ? it.era + 's' : ''].filter(Boolean).join(' · ')}</div>
-  ${it.desc ? `<p class="tdesc">${esc(it.desc)}</p>` : `<p class="tdesc dim">No description is on file for this title yet.</p>`}
+  <p class="tdesc">${esc(synopsis(it))}</p>
   ${it.subjects?.length ? `<div class="chips tsub">${it.subjects.map(s => `<a class="chip" href="#/browse?q=${encodeURIComponent(s)}">${esc(s)}</a>`).join('')}</div>` : ''}
   <div class="tbtns"><button class="btn" id="tplay" type="button">▶ ${w && w.pos > 20 && !w.done ? 'Continue from ' + clock(w.pos) : 'Watch now'}</button>${w && w.pos > 20 ? '<button class="btn ghost" id="tstart" type="button">From the start</button>' : ''}<button class="btn ghost" id="tcol" type="button">${col ? '★ In your Vault' : '☆ Collect'}</button><button class="btn ghost" id="twd" type="button">${w?.done ? '✓ Watched' : 'Mark watched'}</button>${it.party !== false && D.brand.features.watchParties ? '<button class="btn ghost" id="tpar" type="button">⌘ Start a watch party</button>' : ''}<button class="btn ghost" id="tshare" type="button">Copy link</button></div>
   ${nextEp ? `<p class="tnext">Next episode: <a href="${href(nextEp)}">${esc(nextEp.title)}</a></p>` : ''}</div></div></div>
   <div class="tcols"><div class="tleft">
-   <section class="panel tpd"><div class="lbl">Why this is free to show</div><h2>${esc(tier[0])}: public domain basis</h2><p>${esc(it.basis || tier[2])}</p><p class="dim">${esc(tier[2])}</p>
+   <section class="panel tpd"><div class="lbl">Why this is free to show</div><h2>${esc(tier[0])}: public domain basis</h2><p>${esc(it.basis || tier[2])}</p>${it.tier === 'declared' ? '<p class="declnote"><b>Uploader-declared.</b> This basis comes from the archive uploader and has not been independently verified by us. Report a problem if you know otherwise.</p>' : ''}<p class="dim">${esc(tier[2])}</p>
    <dl class="tdl"><div><dt>Licence</dt><dd>${it.licenseUrl ? `<a href="${esc(it.licenseUrl)}" target="_blank" rel="noopener">${esc(it.license || 'Public Domain')}</a>` : esc(it.license || 'Public Domain')}</dd></div><div><dt>Source</dt><dd><a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener">${esc(it.sourceName || 'Source')}</a></dd></div>${it.attribution ? `<div><dt>Credit</dt><dd>${esc(it.attribution)}</dd></div>` : ''}<div><dt>Item ID</dt><dd><code>${esc(it.id)}</code></dd></div></dl>
    <p class="dim">Think this title shouldn't be here? <a href="mailto:${esc(D.brand.legal.dmcaAgent)}?subject=${encodeURIComponent('Rights question: ' + it.title + ' (' + it.id + ')')}">Tell us</a> and it is pulled for review the same day. <a href="#/legal/rights">How we verify.</a></p></section>
    <section class="panel tair" id="tair"><div class="lbl">Where it airs next</div><div id="tairl"><span class="spin"></span></div></section>

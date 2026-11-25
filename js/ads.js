@@ -61,7 +61,7 @@ async function runIMA(stage, info, tag, endMs, alive, cleanup) {
 }
 /** Display slot HTML (fixed size to avoid layout shift). name must exist in ads.json slots. */
 export function slot(name, extraClass = '') {
-  const A = cfg(); const s = A.slots[name]; if (!s || !A.enabled) return '';
+  const A = cfg(); const s = A.slots[name]; if (!s || !A.enabled || !A.display?.enabled) return '';
   const id = uid('ad'); const [w, h] = s.size, [mw, mh] = s.mobile;
   const content = A.networks.adsense.enabled && A.networks.adsense.client ? `<ins class="adsbygoogle" style="display:inline-block;width:${w}px;height:${h}px" data-ad-client="${esc(A.networks.adsense.client)}" data-ad-slot="${esc(A.networks.adsense.slots?.[name] || '')}"></ins>`
     : (A.houseAds.enabled ? houseCard(A.house[(name.length + id.length) % A.house.length]) : '');

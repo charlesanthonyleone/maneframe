@@ -16,7 +16,8 @@
    "classics",
    "comedy",
    "music"
-  ]
+  ],
+  "limited": true
  },
  {
   "id": "music",
@@ -144,7 +145,7 @@
  {
   "id": "atlas",
   "name": "Atlas",
-  "group": "core",
+  "group": "gallery",
   "color": "#C9A66B",
   "adTier": "A",
   "tagline": "Historic maps from the Library of Congress, 1500-1926",
@@ -158,12 +159,13 @@
    "harbor",
    "americana",
    "rails"
-  ]
+  ],
+  "kind": "gallery"
  },
  {
   "id": "flight",
   "name": "Flight",
-  "group": "core",
+  "group": "gallery",
   "color": "#90CAF9",
   "adTier": "A",
   "tagline": "Aircraft and aviators from the Smithsonian Air and Space Museum",
@@ -177,12 +179,13 @@
    "space",
    "war",
    "americana"
-  ]
+  ],
+  "kind": "gallery"
  },
  {
   "id": "wild",
   "name": "Wild",
-  "group": "core",
+  "group": "gallery",
   "color": "#8BC34A",
   "adTier": "A",
   "tagline": "Wildlife photography from Wikimedia Commons",
@@ -195,12 +198,13 @@
   "borrow": [
    "nature",
    "farm"
-  ]
+  ],
+  "kind": "gallery"
  },
  {
   "id": "poster",
   "name": "Poster",
-  "group": "core",
+  "group": "gallery",
   "color": "#E57373",
   "adTier": "A",
   "tagline": "WPA posters, 1936-1943, from the Library of Congress",
@@ -214,12 +218,13 @@
    "war",
    "americana",
    "health"
-  ]
+  ],
+  "kind": "gallery"
  },
  {
   "id": "botanica",
   "name": "Botanica",
-  "group": "core",
+  "group": "gallery",
   "color": "#66BB6A",
   "adTier": "A",
   "tagline": "Botanical plates from Koehler's Medizinal-Pflanzen (1887)",
@@ -233,7 +238,8 @@
    "nature",
    "farm",
    "health"
-  ]
+  ],
+  "kind": "gallery"
  },
  {
   "id": "farm",
@@ -368,7 +374,8 @@
    "war",
    "space",
    "news"
-  ]
+  ],
+  "limited": true
  },
  {
   "id": "nightmare",
@@ -409,7 +416,8 @@
   "borrow": [
    "nightmare",
    "scifi"
-  ]
+  ],
+  "hidden": true
  },
  {
   "id": "spirituality",
@@ -427,7 +435,8 @@
   "borrow": [
    "theology",
    "nightmare"
-  ]
+  ],
+  "limited": true
  },
  {
   "id": "theology",
@@ -444,7 +453,8 @@
   "nights": [],
   "borrow": [
    "spirituality"
-  ]
+  ],
+  "limited": true
  },
  {
   "id": "forbidden",
@@ -472,7 +482,8 @@
   ],
   "borrow": [
    "nightmare"
-  ]
+  ],
+  "limited": true
  },
  {
   "id": "conspiracy",
@@ -506,7 +517,8 @@
    "declassified",
    "disputed",
    "theory"
-  ]
+  ],
+  "limited": true
  },
  {
   "id": "yule",
@@ -529,6 +541,7 @@
    "theme": "christmas",
    "from_": "12-01",
    "until": "01-06"
-  }
+  },
+  "limited": true
  }
 ]

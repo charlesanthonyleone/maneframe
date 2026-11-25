@@ -18,7 +18,7 @@ export function card(it, { showCh = true, cls = '' } = {}) {
   const ch = channelOf(it.ch); const w = vault.progress(it.id); const pct = w && w.dur ? Math.min(100, w.pos / w.dur * 100) : 0;
   const col = vault.isCollected(it.id);
   return `<a class="card ${cls}" href="${href(it)}" style="--ch:${ch?.color || '#D9B445'}" data-id="${esc(it.id)}">
-  <span class="cth"><img loading="lazy" decoding="async" src="${esc(it.thumb || '')}" alt="" onerror="this.remove()"><span class="cph">${esc((it.title || '?').slice(0, 1))}</span>
+  <span class="cth"><span class="cph">${esc((it.title || '?').replace(/^(the|a|an)\s+/i, '').slice(0, 1).toUpperCase())}</span><img loading="lazy" decoding="async" src="${esc(it.thumb || '')}" alt="${esc(it.title)}" onerror="this.remove()">
   ${it.dur ? `<span class="cdur">${fmtDur(it.dur)}</span>` : ''}${it.kind === 'audio' ? '<span class="cdur a">♪ Audio</span>' : ''}${col ? '<span class="ccol" title="In your Vault">★</span>' : ''}${w?.done ? '<span class="cdone" title="Watched">✓</span>' : ''}
   ${pct ? `<span class="cpr"><i style="width:${pct}%"></i></span>` : ''}</span>
   <span class="cti">${esc(it.title)}</span><span class="cme">${[it.year, it.creator && it.creator !== 'Unknown' ? it.creator : ''].filter(Boolean).map(esc).join(' · ')}</span>
@@ -33,3 +33,18 @@ export const post = async (p, body, headers = {}) => { const r = await fetch(api
 export const getj = async (p, headers = {}) => { const r = await fetch(api(p), { headers }); if (!r.ok) throw new Error(r.status); return r.json(); };
 export const deviceId = () => { let d = store.get('mf.dev', null); if (!d) { d = (crypto.randomUUID?.() || Math.random().toString(36).slice(2) + Date.now().toString(36)); store.set('mf.dev', d); } return d; };
 export const when = (ms, fmtT, fmtD) => `${fmtD(ms)} ${fmtT(ms)}`;
+
+/** Poster that can never be an empty frame: image on top of a crest + monogram in the channel colour. */
+export function poster(it, cls = 'tposter') {
+  const ch = channelOf(it.ch); const ini = (it.title || '?').replace(/^(the|a|an)\s+/i, '').slice(0, 1).toUpperCase();
+  return `<div class="${cls}" style="--ch:${ch?.color || '#D9B445'}"><div class="mono"><span class="mi">${esc(ini)}</span><span class="my">${esc(it.year || '')}</span><small>${esc(ch?.name || '')}</small></div><img src="${esc(it.thumb || '')}" alt="${esc(it.title)} poster" loading="eager" onerror="this.remove()">${it.kind === 'audio' ? '<span class="cdur a">♪ Audio</span>' : ''}</div>`;
+}
+const KIND = (it) => it.kind === 'audio' ? 'recording' : it.dur >= 2400 ? 'feature film' : it.dur >= 600 ? 'programme' : 'short film';
+/** A written synopsis: the cleaned archive description when there is one, otherwise a plain sentence built only from catalogue facts. */
+export function synopsis(it) {
+  const d = (it.desc || '').trim(); if (d.length >= 40) return d;
+  const bits = [`${it.title} is a ${it.year ? it.year + ' ' : ''}${KIND(it)}${it.creator && it.creator !== 'Unknown' ? ` from ${it.creator}` : ''}${it.theme ? `, filed under ${it.theme.toLowerCase()}` : ''}.`];
+  if (it.dur) bits.push(`It runs ${Math.round(it.dur / 60)} minutes.`);
+  if (d) bits.unshift(d.replace(/\.?$/, '.'));
+  return bits.join(' ');
+}

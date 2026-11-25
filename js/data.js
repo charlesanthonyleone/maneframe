@@ -7,14 +7,14 @@ export async function loadAll() {
   for (const c of channels) D.byCh[c.id] = c;
   for (const i of D.items) { D.byId.set(i.id, i); if (i.slug) D.bySlug.set(i.slug, i); }
   for (const i of cat.items) if (i.series) { const k = i.series; if (!D.series.has(k)) D.series.set(k, []); D.series.get(k).push(i); }
-  try { const e = await jget('/data/enrich.json'); for (const [id, v] of Object.entries(e)) { const it = D.byId.get(id); if (it && !it.desc) { it.desc = v.desc; it.subjects = v.subjects; } } } catch { }
+  try { const tm = await jget('/data/thumbs/index.json'); D.thumbs = new Set(tm); for (const i of D.items) if (D.thumbs.has(i.id)) { i.rawThumb = i.thumb; i.thumb = `/data/thumbs/${encodeURIComponent(i.id)}.jpg`; } } catch { D.thumbs = new Set(); }
   try { D.coming = await jget('/data/coming.json'); D.premieres = (await jget('/data/premieres.json')).premieres; } catch { }
   return D;
 }
 export const channelOf = (id) => D.byCh[id];
 export function visibleChannels(theme) {
   const m = new Date(); const md = `${String(m.getMonth() + 1).padStart(2, '0')}-${String(m.getDate()).padStart(2, '0')}`;
-  return D.channels.filter(c => { if (!c.seasonal) return true; if (theme?.channels?.includes(c.id)) return true; const { from_, until } = c.seasonal; return from_ <= until ? md >= from_ && md <= until : md >= from_ || md <= until; });
+  return D.channels.filter(c => { if (c.hidden) return false; if (!c.seasonal) return true; if (theme?.channels?.includes(c.id)) return true; const { from_, until } = c.seasonal; return from_ <= until ? md >= from_ && md <= until : md >= from_ || md <= until; });
 }
-export const GROUPS = [['core', 'Core'], ['history', 'History & Record'], ['midnight', 'After Dark'], ['seasonal', 'Seasonal']];
+export const GROUPS = [['core', 'Core'], ['history', 'History & Record'], ['gallery', 'Galleries (stills)'], ['midnight', 'After Dark'], ['seasonal', 'Seasonal']];
 export const search = (q, { ch, kind = 'v' } = {}) => { q = q.toLowerCase().trim(); if (!q) return []; const w = q.split(/\s+/); return D.items.filter(i => i.kind !== 'image' && (!ch || i.ch === ch) && w.every(x => (i.title + ' ' + (i.creator || '') + ' ' + (i.series || '') + ' ' + (i.theme || '') + ' ' + (i.year || '')).toLowerCase().includes(x))).slice(0, 200); };

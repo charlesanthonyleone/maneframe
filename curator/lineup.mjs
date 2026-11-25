@@ -70,7 +70,7 @@ export function buildDay({ ds, channels, pools, premieres = [], state, byCh, opt
     const why = (it, ctx) => { const bits = []; const d = first(it.desc); if (d) bits.push(d); else if (it.theme) bits.push(`Part of “${it.theme}” on ${ch.name}.`); if (ctx?.night) bits.push(`${ctx.night.name}: ${ctx.night.blurb}`); return bits.join(' ').slice(0, 320); };
     const pack = (arr, seconds, t0, ctx, pred, items, excl) => { let left = seconds, cur = t0; for (;;) { const fit = (it) => it.dur <= left && (!pred || pred(it)); const it = choose(arr, fit, 3, excl); if (!it) break; (excl === usedNow ? mark : (x) => state.lastUsed[ch.id][x.id] = dn)(it); if (excl && excl !== usedNow) excl.add(it.id); items.push([it.id, cur, cur + it.dur * 1000, why(it, ctx)]); cur += it.dur * 1000; left -= it.dur; if (left < 8) break; } return { cur, left }; };
     const gallery = (arr, seconds, t0, ctx, items, excl) => { let cur = t0, left = seconds; const theme = (arr.find(x => !excl.has(x.id))?.theme); while (left >= GAL) { const it = choose(arr, (x) => !theme || x.theme === theme, 8, excl) || choose(arr, undefined, 8, excl); if (!it) break; excl.add(it.id); state.lastUsed[ch.id][it.id] = dn; items.push([it.id, cur, cur + GAL * 1000, '']); cur += GAL * 1000; left -= GAL; } return { cur, left }; };
-    const finish = (items, t0, content, cur) => { const end = t0 + content * 1000; const left = (end - cur) / 1000; if (left >= 45) { const fill = P.short.concat(P.episode.filter(i => i.dur < 900)); if (fill.length) { const q = pack(fill, left, cur, {}, null, items, new Set()); cur = q.cur; } } if (cur < end) items.push([IDENT, cur, end, '']); };
+    const finish = (items, t0, content, cur) => { const end = t0 + content * 1000; const left = (end - cur) / 1000; if (left >= 45) { const fill = P.short.concat(P.episode.filter(i => i.dur < 900)); if (fill.length) { const n0 = items.length; const q = pack(fill, left, cur, {}, null, items, new Set()); cur = q.cur; for (let k = n0; k < items.length; k++) items[k][4] = 1; /* 1 = interstitial: shown as such, never as the named feature */ } } if (cur < end) items.push([IDENT, cur, end, '']); };
     const compose = (mode, t0, W, ctx = {}, excl = usedNow, forceItem = null) => {
       const C = W - pod; const items = []; let title = '', theme = '', fmt = mode, cur = t0;
       const pickFrom = (arr) => (ctx.pool ? arr.filter(i => ctx.pool.some(p => p.id === i.id)) : arr);
@@ -152,7 +152,8 @@ export function buildDay({ ds, channels, pools, premieres = [], state, byCh, opt
       const s = cur, e = cur + b.W * 1000; const t = flags.n ? `${flags.nName}: ${b.title}` : b.title;
       const firstItem = P.all.find(i => i.id === b.items[0][0]);
       const intro = (HOST[ch.host.style] || HOST.curator)[Math.floor(r() * 3)](ch.host.name, ch.name, b.title, flags.n ? flags.nBlurb : first(firstItem?.desc, 140) || (firstItem?.theme ? `A ${firstItem.theme.toLowerCase()} selection.` : ''));
-      blocks.push({ s, e, t, h: intro.replace(/\s+/g, ' ').slice(0, 340), f: b.fmt, th: b.theme || '', ...(pod ? { pod: e - pod * 1000 } : {}), ...(flags.n ? { n: flags.n, nn: flags.nName, nb: flags.nBlurb } : {}), ...(flags.prem ? { prem: flags.prem } : {}), ...(b.prime ? { prime: 1 } : {}), it: b.items, W: b.W });
+      const _fe = (() => { const its = b.items; let last = -1; its.forEach((x, k) => { if (!x[4] && x[0] !== IDENT) last = k; }); return last >= 0 && its.slice(last + 1).some(x => x[4]) ? its[last][2] : 0; })();
+      blocks.push({ s, e, t, ...(_fe ? { fe: _fe } : {}), h: intro.replace(/\s+/g, ' ').slice(0, 340), f: b.fmt, th: b.theme || '', ...(pod ? { pod: e - pod * 1000 } : {}), ...(flags.n ? { n: flags.n, nn: flags.nName, nb: flags.nBlurb } : {}), ...(flags.prem ? { prem: flags.prem } : {}), ...(b.prime ? { prime: 1 } : {}), it: b.items, W: b.W });
       cur = e;
     }
     state.ends[ch.id] = cur;
@@ -164,7 +165,7 @@ export function buildDay({ ds, channels, pools, premieres = [], state, byCh, opt
       if (alts.length) b.alts = alts;
     }
     const mine = blocks.filter(b => b.s >= day0 && b.s < dayEnd);
-    light[ch.id] = mine.map(b => [b.s, b.e, b.t, b.f, b.n || 0, (b.prem ? 1 : 0) | (b.alts ? 2 : 0) | (b.pod ? 4 : 0), b.nn || 0]);
+    light[ch.id] = mine.map(b => [b.s, b.e, b.t, b.f, b.n || 0, (b.prem ? 1 : 0) | (b.alts ? 2 : 0) | (b.pod ? 4 : 0), b.nn || 0, b.fe || 0]);
     full[ch.id] = mine.map(({ W, ...b }) => b);
   }
   return { light, full, log };

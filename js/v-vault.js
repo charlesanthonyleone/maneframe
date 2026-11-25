@@ -1,3 +1,4 @@
+import { bus } from './util.js';
 import { $, $$, esc, fmtD, fmtT, dur as fmtDur, store, toast, etDate, addDays } from './util.js';
 import { D, channelOf } from './data.js';
 import * as V from './vault.js';
@@ -8,15 +9,21 @@ import { crest } from './art.js';
 export const RANKS = ['Page', 'Squire', 'Herald', 'Knight', 'Banneret', 'Baron', 'Count', 'Duke', 'Regent', 'Lion', 'High Lion'];
 const frameOf = (l) => l >= 10 ? 'founder' : l >= 7 ? 'gilded' : l >= 5 ? 'silver' : l >= 2 ? 'bronze' : 'plain';
 const hm = (s) => s >= 3600 ? `${Math.floor(s / 3600)}h ${String(Math.floor(s % 3600 / 60)).padStart(2, '0')}m` : `${Math.floor(s / 60)}m`;
+let vaultLive = null;
 export async function vault(el) {
+  await paintVault(el); const sigOf = () => { const S = V.vault(); return [S.xp, Math.floor(S.secs / 30), Object.keys(S.claimed).length, Object.keys(S.watch).length, S.handle].join('|'); }; let last = sigOf(); const tick = () => { if (!location.hash.startsWith('#/vault') || !el.isConnected) return; const g = sigOf(); if (g !== last) { last = g; paintVault(el); } };
+  vaultLive = tick; const h = () => vaultLive === tick && tick(); const iv = setInterval(tick, 4000); bus.addEventListener('vault', h);
+  return () => { clearInterval(iv); bus.removeEventListener('vault', h); vaultLive = null; };
+}
+async function paintVault(el) {
   const S = V.vault(); const lp = V.levelProgress(); const doneN = Object.values(S.watch).filter(w => w.done).length; const day = etDate(now());
   const cont = V.continueList(12); const colItems = S.collected.map(id => D.byId.get(id)).filter(Boolean);
   const streakDots = Array.from({ length: 14 }, (_, i) => { const d = addDays(day, i - 13); const lit = S.streak.last && S.streak.count > 0 && d <= S.streak.last && d > addDays(S.streak.last, -S.streak.count); return `<i class="${lit ? 'on' : ''}" title="${d}"></i>`; }).join('');
   const bySeries = [...D.series.entries()].filter(([, e]) => e.length >= 3).map(([n, e]) => ({ n, e, c: V.checklist(e) })).filter(x => x.c.done > 0).sort((a, b) => b.c.pct - a.c.pct).slice(0, 8);
   const midnight = ['archives', 'nightmare', 'cult', 'spirituality', 'theology', 'forbidden', 'conspiracy'];
   el.innerHTML = `<div class="vault">${head('Your Vault', 'Watch time, checklists, collections and achievements. It lives on this device; nothing to sign up for. Export it any time.', 'Vault')}
-  <section class="vcard panel orn f-${frameOf(lp.level)}"><div class="vcl">${crest(64)}<div><div class="lbl">${esc(RANKS[lp.level - 1] || 'Lion')}</div><h2>${esc(S.handle || 'Anonymous viewer')}</h2><small class="dim">Level ${lp.level} · ${S.xp} XP${lp.level < V.LEVELS.length ? ` · ${lp.need - lp.into} XP to level ${lp.level + 1}` : ' · max level'}</small></div></div><div class="vring">${ring(lp.pct, 92, 'Lv ' + lp.level)}</div>
-   <div class="vstats"><div><b>${hm(S.secs)}</b><small>watched</small></div><div><b>${Object.keys(S.watch).length}</b><small>titles started</small></div><div><b>${doneN}</b><small>finished</small></div><div><b>${S.streak.count}</b><small>day streak (best ${S.streak.best})</small></div></div>
+  <section class="vcard panel orn f-${frameOf(lp.level)}"><div class="vcl">${crest(64)}<div><div class="rankl">${esc(RANKS[lp.level - 1] || 'Lion')} <span>· Level ${lp.level}</span></div><h2>${esc(S.handle || 'Anonymous viewer')}</h2><small class="dim">Level ${lp.level} · ${S.xp} XP${lp.level < V.LEVELS.length ? ` · ${lp.need - lp.into} XP to level ${lp.level + 1}` : ' · max level'}</small></div></div><div class="vring">${ring(lp.pct, 92, 'Lv ' + lp.level)}</div>
+   <div class="vstats"><div><b>${hm(S.secs)}</b><small>watched</small></div><div><b>${Object.values(S.watch).filter(w => w.sec >= 60).length}</b><small>titles started</small></div><div><b>${doneN}</b><small>finished</small></div><div><b>${S.streak.count}</b><small>day streak (best ${S.streak.best})</small></div></div>
    <div class="vstreak"><span class="lbl">Last 14 days</span><div class="sdots">${streakDots}</div><small class="dim">A day counts after five minutes of watching.</small></div></section>
   ${rail('Continue watching', cont.map(x => card(x.item)))}
   <section class="rail"><div class="rh"><h2>Pride Rewards</h2><span class="rs">Earned by levelling up and by streaks</span></div><div class="rewards">${V.REWARDS.map(r => { const got = !!S.claimed[r.id]; return `<div class="rw ${got ? 'got' : ''}"><span class="rwi">${got ? '✦' : '🔒'}</span><b>${esc(r.name)}</b><small>${esc(r.blurb)}</small><em>${r.kind === 'level' ? 'Level ' + r.at : r.at + '-day streak'}</em></div>`; }).join('')}</div></section>

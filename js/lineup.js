@@ -22,7 +22,7 @@ export async function resolveBlock(ch, b, t = now()) {
   if (choice >= 0 && b.alts[choice]) { const a = b.alts[choice]; return { ...b, t: a.t, f: a.f, th: a.th, h: a.h, it: a.it, choice }; }
   return { ...b, choice: -1 };
 }
-export function slotAt(b, t = now()) { const i = b.it.findIndex(x => t >= x[1] && t < x[2]); const s = b.it[i]; return s ? { i, s, id: s[0], start: s[1], end: s[2], why: s[3], offset: (t - s[1]) / 1000, next: b.it[i + 1] } : null; }
+export function slotAt(b, t = now()) { const i = b.it.findIndex(x => t >= x[1] && t < x[2]); const s = b.it[i]; return s ? { i, s, id: s[0], start: s[1], end: s[2], why: s[3], inter: s[4] ? 1 : 0, offset: (t - s[1]) / 1000, next: b.it[i + 1] } : null; }
 export const inPod = (b, t = now()) => !!b.pod && t >= b.pod && t < b.e;
 export const itemOf = (id) => D.byId.get(id);
 export async function dayBlocks(ch, ds) { return (await dayFull(ds, ch))?.blocks || []; }

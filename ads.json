@@ -1,150 +1,154 @@
 {
-  "_readme": "Everything ad-related is controlled from here. Nothing earns money until a network tag is filled in and enabled. House ads run until then.",
+ "_readme": "Everything ad-related is controlled from here. Nothing earns money until a network tag is filled in and enabled. House ads run until then.",
+ "enabled": true,
+ "houseAds": {
   "enabled": true,
-  "houseAds": {
-    "enabled": true,
-    "label": "Advertisement"
+  "label": "Advertisement"
+ },
+ "consent": {
+  "required": true,
+  "cmp": "none",
+  "note": "Plug in a Google-certified CMP (TCF v2.2) before enabling personalised ads in EEA/UK. Until then only non-personalised / house ads run."
+ },
+ "networks": {
+  "ima": {
+   "enabled": false,
+   "sdk": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+   "adTagUrl": "",
+   "testTagUrl": "https://pubads.g.doubleclick.net/gampad/ads?iu=/21775744923/external/single_ad_samples&sz=640x480&cust_params=sample_ct%3Dlinear&ciu_szs=300x250%2C728x90&gdfp_req=1&output=vast&unviewed_position_start=1&env=vp&impl=s",
+   "note": "Fill adTagUrl with your Google Ad Manager / AdSense for Video (AFV) VAST tag, then set enabled:true. testTagUrl is Google's public sample tag: never earns, for QA only.",
+   "useTest": false
   },
-  "consent": {
-    "required": true,
-    "cmp": "none",
-    "note": "Plug in a Google-certified CMP (TCF v2.2) before enabling personalised ads in EEA/UK. Until then only non-personalised / house ads run."
+  "vast": {
+   "enabled": false,
+   "tagUrl": "",
+   "note": "Any VAST 2/3/4 tag from another SSP (SpringServe, Magnite, PubMatic, Equativ...). Played by ManeFrame's built-in VAST player when IMA is off."
   },
-  "networks": {
-    "ima": {
-      "enabled": false,
-      "sdk": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
-      "adTagUrl": "",
-      "testTagUrl": "https://pubads.g.doubleclick.net/gampad/ads?iu=/21775744923/external/single_ad_samples&sz=640x480&cust_params=sample_ct%3Dlinear&ciu_szs=300x250%2C728x90&gdfp_req=1&output=vast&unviewed_position_start=1&env=vp&impl=s",
-      "note": "Fill adTagUrl with your Google Ad Manager / AdSense for Video (AFV) VAST tag, then set enabled:true. testTagUrl is Google's public sample tag: never earns, for QA only.",
-      "useTest": false
-    },
-    "vast": {
-      "enabled": false,
-      "tagUrl": "",
-      "note": "Any VAST 2/3/4 tag from another SSP (SpringServe, Magnite, PubMatic, Equativ...). Played by ManeFrame's built-in VAST player when IMA is off."
-    },
-    "adsense": {
-      "enabled": false,
-      "client": "ca-pub-XXXXXXXXXXXXXXXX",
-      "note": "Display units. Needs an approved AdSense account on your own domain."
-    },
-    "adManagerDisplay": {
-      "enabled": false,
-      "networkCode": ""
-    }
+  "adsense": {
+   "enabled": false,
+   "client": "ca-pub-XXXXXXXXXXXXXXXX",
+   "note": "Display units. Needs an approved AdSense account on your own domain."
   },
-  "break": {
-    "podSeconds": 90,
-    "spotSeconds": 30,
-    "spots": 3,
-    "tiers": {
-      "A": true,
-      "B": true,
-      "C": false,
-      "X": false
-    },
-    "note": "Pod sits at the end of every programme block, on the shared clock. Channels with adTier C or X never show programmatic video ads."
+  "adManagerDisplay": {
+   "enabled": false,
+   "networkCode": ""
+  }
+ },
+ "break": {
+  "podSeconds": 90,
+  "spotSeconds": 30,
+  "spots": 3,
+  "tiers": {
+   "A": true,
+   "B": true,
+   "C": false,
+   "X": false
   },
-  "slots": {
-    "catalogue-top": {
-      "size": [
-        728,
-        90
-      ],
-      "mobile": [
-        320,
-        100
-      ],
-      "where": "catalogue, above the grid"
-    },
-    "catalogue-inline": {
-      "size": [
-        300,
-        250
-      ],
-      "mobile": [
-        300,
-        250
-      ],
-      "where": "catalogue, every 12 titles"
-    },
-    "title-side": {
-      "size": [
-        300,
-        250
-      ],
-      "mobile": [
-        300,
-        250
-      ],
-      "where": "title page, beside details"
-    },
-    "guide-footer": {
-      "size": [
-        728,
-        90
-      ],
-      "mobile": [
-        320,
-        100
-      ],
-      "where": "guide, under the grid"
-    },
-    "home-shelf": {
-      "size": [
-        728,
-        90
-      ],
-      "mobile": [
-        320,
-        100
-      ],
-      "where": "TV page, below the shelves"
-    }
+  "note": "Pod sits at the end of every programme block, on the shared clock. Channels with adTier C or X never show programmatic video ads."
+ },
+ "slots": {
+  "catalogue-top": {
+   "size": [
+    728,
+    90
+   ],
+   "mobile": [
+    320,
+    100
+   ],
+   "where": "catalogue, above the grid"
   },
-  "sponsorships": {
-    "channels": [],
-    "nights": [],
-    "houseSponsorLine": "Sponsorship available: your brand on a channel or a themed night.",
-    "sellUrl": "mailto:ads@maneframe.tv"
+  "catalogue-inline": {
+   "size": [
+    300,
+    250
+   ],
+   "mobile": [
+    300,
+    250
+   ],
+   "where": "catalogue, every 12 titles"
   },
-  "house": [
-    {
-      "id": "h1",
-      "kicker": "ManeFrame",
-      "title": "Free, and staying that way",
-      "body": "The library is paid for by ads like this one. Tell a friend about a channel you love.",
-      "cta": "Open the guide",
-      "url": "#/guide",
-      "hue": 42
-    },
-    {
-      "id": "h2",
-      "kicker": "Advertise",
-      "title": "Your brand, between the classics",
-      "body": "Brand-safe, adult, engaged. Sponsor a channel or a themed night.",
-      "cta": "Advertise with us",
-      "url": "mailto:ads@maneframe.tv",
-      "hue": 205
-    },
-    {
-      "id": "h3",
-      "kicker": "Request a title",
-      "title": "Vote what we clear next",
-      "body": "Requests with the most votes get chased first.",
-      "cta": "Vote now",
-      "url": "#/vote",
-      "hue": 330
-    },
-    {
-      "id": "h4",
-      "kicker": "Watch together",
-      "title": "Start a watch party",
-      "body": "Pick a title, share the link, press play in sync.",
-      "cta": "Start a party",
-      "url": "#/parties",
-      "hue": 160
-    }
-  ]
+  "title-side": {
+   "size": [
+    300,
+    250
+   ],
+   "mobile": [
+    300,
+    250
+   ],
+   "where": "title page, beside details"
+  },
+  "guide-footer": {
+   "size": [
+    728,
+    90
+   ],
+   "mobile": [
+    320,
+    100
+   ],
+   "where": "guide, under the grid"
+  },
+  "home-shelf": {
+   "size": [
+    728,
+    90
+   ],
+   "mobile": [
+    320,
+    100
+   ],
+   "where": "TV page, below the shelves"
+  }
+ },
+ "sponsorships": {
+  "channels": [],
+  "nights": [],
+  "houseSponsorLine": "Sponsorship available: your brand on a channel or a themed night.",
+  "sellUrl": "mailto:ads@maneframe.tv"
+ },
+ "house": [
+  {
+   "id": "h1",
+   "kicker": "ManeFrame",
+   "title": "Free, and staying that way",
+   "body": "The library is paid for by ads like this one. Tell a friend about a channel you love.",
+   "cta": "Open the guide",
+   "url": "#/guide",
+   "hue": 42
+  },
+  {
+   "id": "h2",
+   "kicker": "Advertise",
+   "title": "Your brand, between the classics",
+   "body": "Brand-safe, adult, engaged. Sponsor a channel or a themed night.",
+   "cta": "Advertise with us",
+   "url": "mailto:ads@maneframe.tv",
+   "hue": 205
+  },
+  {
+   "id": "h3",
+   "kicker": "Request a title",
+   "title": "Vote what we clear next",
+   "body": "Requests with the most votes get chased first.",
+   "cta": "Vote now",
+   "url": "#/vote",
+   "hue": 330
+  },
+  {
+   "id": "h4",
+   "kicker": "Watch together",
+   "title": "Start a watch party",
+   "body": "Pick a title, share the link, press play in sync.",
+   "cta": "Start a party",
+   "url": "#/parties",
+   "hue": 160
+  }
+ ],
+ "display": {
+  "enabled": false,
+  "note": "Pluto-style: video ads in-stream are the revenue and pages stay clean. Set enabled:true to also show display units (AdSense / house) in the slots below."
+ }
 }

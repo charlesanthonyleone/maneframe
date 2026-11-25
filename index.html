@@ -21,14 +21,18 @@
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
   <nav class="nav" id="nav" aria-label="Main">
     <a href="#/" data-r="home">TV</a>
-    <div class="dd"><button class="ddb" id="ddch" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="ddchp">Channels <span class="ddcur" id="ddcur"></span><span class="chev">▾</span></button><div class="ddp" id="ddchp" hidden></div></div>
-    <div class="dd"><button class="ddb" id="ddgd" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="ddgdp">Guide <span class="chev">▾</span></button><div class="ddp" id="ddgdp" hidden></div></div>
-    <a href="#/browse" data-r="browse">Catalogue</a><a href="#/eras" data-r="eras">Eras</a><a href="#/live" data-r="live">Live &amp; Sports</a><a href="#/parties" data-r="parties">Parties</a><a href="#/vault" data-r="vault">Vault</a>
+    <a href="#/browse" data-r="browse">Catalogue</a>
   </nav>
   <span class="hsp"></span>
   <form class="search" id="search" role="search" autocomplete="off"><input id="q" type="search" placeholder="Search the catalogue" aria-label="Search the catalogue"><div class="sres" id="sres" hidden></div></form>
-  <span class="clockchip"><span class="dot"></span><span id="clock"></span> ET</span>
-  <a class="chip acct" id="acct" href="#/vault" title="Your Vault (anonymous, stored on this device)"><span class="lvl" id="acctL">Lv 1</span><span class="who" id="acctW">Anonymous</span></a>
+  
+  <div class="dd acctdd"><button class="chip acct" id="acct" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="acctp" title="Profile (stored on this device)"><span class="lvl" id="acctL">Lv 1</span><span class="who" id="acctW">Anonymous</span><span class="chev">▾</span></button><div class="ddp acctp" id="acctp" hidden>
+    <a class="ddi" href="#/vault"><span class="t"><b>Your Vault</b><small>Watch time, checklists, collections, rewards</small></span></a>
+    <a class="ddi" href="#/ranks"><span class="t"><b>Leaderboards</b><small>Opt-in rankings by handle</small></span></a>
+    <a class="ddi" href="#/parties"><span class="t"><b>Watch parties</b><small>Watch a title together, in sync</small></span></a>
+    <a class="ddi" href="#/vote"><span class="t"><b>Request a title</b><small>Vote on what we clear next</small></span></a>
+    <a class="ddi" href="#/account"><span class="t"><b>Handle &amp; backup</b><small>Name, export / import your Vault</small></span></a>
+    <div class="clockrow"><span class="dot"></span><span id="clock"></span> ET</div></div></div>
 </header>
 <main id="shell" data-route="home">
   <div id="main">
@@ -60,9 +64,9 @@
     <section id="view" aria-live="polite"></section>
   </div>
   <aside class="chat" id="chat" aria-label="Live chat">
-    <div class="chead"><span class="ct"><b>Chat</b><span class="ctabs" role="tablist"><button class="ctab on" id="tabroom" type="button" role="tab" data-t="room">Room</button><button class="ctab" id="tabxat" type="button" role="tab" data-t="xat">xat</button></span></span><span class="hsp"></span><button class="ib sm" id="cpop" type="button" title="Pop out chat" aria-label="Pop out chat">⧉</button><button class="ib sm" id="cx" type="button" aria-label="Hide chat" title="Hide chat (C)">×</button></div>
-    <div class="cbody"><div class="rcwrap" id="rcwrap"></div><div class="cwait" hidden><span class="spin"></span>Connecting to chat…</div><iframe id="chatf" hidden title="Live chat (xat)" loading="lazy" allow="clipboard-write" referrerpolicy="origin"></iframe></div>
-    <div class="cfoot"><span id="cnote">Chat by xat.</span> <a id="copen" target="_blank" rel="noopener">Open in a new tab</a></div>
+    <div class="chead"><span class="ct"><b>Live chat</b></span><span class="hsp"></span><button class="ib sm" id="cx" type="button" aria-label="Hide chat" title="Hide chat (C)">×</button></div>
+    <div class="cbody"><div class="rcwrap" id="rcwrap"></div></div>
+    <div class="cfoot"><span>Room chat is built in: no sign-up.</span> <a id="copen" target="_blank" rel="noopener">Also on xat ↗</a></div>
     <div class="votebox" id="votebox" hidden></div>
   </aside>
 </main>

@@ -17,6 +17,7 @@ const catalog = rd('data/catalog.json').items; const byId = new Map(catalog.map(
 let S = { theme: { active: null, previous: null, at: 0 }, votes: {}, requests: [], ranks: {}, mediaerr: {}, curator: { last: null, mode: 'deterministic' }, votesToday: { d: '', n: 0 } };
 try { S = Object.assign(S, JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'))); } catch { }
 let dirty = false; const markDirty = () => { dirty = true; };
+setInterval(() => { if (S.playSeen) { const today = ymdET(Date.now()); for (const k of Object.keys(S.playSeen)) if (!k.endsWith('|' + today)) delete S.playSeen[k]; } }, 3600e3);
 setInterval(() => { if (!dirty) return; dirty = false; try { fs.writeFileSync(STATE_FILE + '.tmp', JSON.stringify(S)); fs.renameSync(STATE_FILE + '.tmp', STATE_FILE); } catch (e) { console.error('save failed', e.message); } }, 5000);
 const brand = rd('brand.json'); if (!S.theme.active) S.theme.active = brand.activeTheme || 'default';
 
@@ -116,6 +117,9 @@ const server = http.createServer(async (req, res) => {
     if (p === '/api/ranks' && post) { const b = await readBody(req, 600); const d = dev(b.dev); const handle = clean(b.handle, 24).replace(/[^\w\- ]/g, ''); if (!d) return send(res, 400, { error: 'bad' }); if (!b.optIn) { delete S.ranks[d]; markDirty(); return send(res, 200, { ok: 1 }); } if (handle.length < 2 || BAD.test(handle)) return send(res, 400, { error: 'pick another handle' }); if (Object.values(S.ranks).some(r => r.handle.toLowerCase() === handle.toLowerCase() && r !== S.ranks[d])) return send(res, 409, { error: 'handle taken' }); if (Object.keys(S.ranks).length > 5000 && !S.ranks[d]) return send(res, 507, { error: 'full' }); const n = (x, m) => Math.max(0, Math.min(m, +x || 0)); S.ranks[d] = { handle, optIn: true, secs: n(b.secs, 3e7), finished: n(b.finished, 5000), best: n(b.best, 4000), level: n(b.level, 11) || 1, t: Date.now() }; markDirty(); return send(res, 200, { ok: 1 }); }
     // parties
     let m;
+    /* ----- title plays (feeds Top Hits) ----- */
+    if (p === '/api/play' && post) { const b = await readBody(req, 300); const d = dev(b.dev); const id = clean(b.id, 120); if (!d || !byId.has(id)) return send(res, 400, { error: 'bad' }); const day = ymdET(Date.now()); const k = `${d}|${id}|${day}`; if (S.playSeen?.[k] || !limit('play:' + d, 60000, 30)) return send(res, 200, { ok: true, counted: false }); (S.playSeen ||= {})[k] = 1; const pl = (S.plays ||= {}); pl[id] = (pl[id] || 0) + 1; markDirty(); return send(res, 200, { ok: true, counted: true }); }
+    if (p === '/api/plays' && !post) { const top = Object.entries(S.plays || {}).sort((a, b) => b[1] - a[1]).slice(0, 80); return send(res, 200, { top, total: Object.values(S.plays || {}).reduce((a, b) => a + b, 0) }); }
     /* ----- built-in room chat (per channel, SSE) ----- */
     if ((m = p.match(/^\/api\/chat\/([a-z0-9-]{2,24})(\/events)?$/))) {
       const cid = m[1]; if (!chanIds.has(cid)) return send(res, 404, { error: 'no such channel' });

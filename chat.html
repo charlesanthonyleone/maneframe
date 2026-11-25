@@ -1,4 +1,0 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ManeFrame chat</title>
-<style>html,body{margin:0;height:100%;background:#07101f;color:#F4EBD7;font:14px system-ui}iframe{width:100%;height:100%;border:0;display:block}</style></head>
-<body><iframe id="f" title="Live chat (xat)"></iframe>
-<script>fetch('/brand.json').then(r=>r.json()).then(b=>{document.getElementById('f').src=b.chat.embedUrl;document.title=b.name+' chat'}).catch(()=>{document.getElementById('f').src='https://xat.com/embed/chat.php#id=4&gn=Flirt'})</script></body></html>
