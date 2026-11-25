@@ -2,6 +2,8 @@
 
 _Status on 25 Nov 2026 (ET): **no ad network account exists yet, so ManeFrame earns nothing today.** House ads (placeholders for sponsors) run in every ad slot and between blocks. Everything else below is wired and waiting for IDs._
 
+> **v2 update (25 Nov 2026, ET): Pluto-style monetisation.** Revenue is **in-stream video ads** (pre-roll and mid-roll breaks between blocks, via IMA/VAST), not page ads. Display slots are **off by default** (`ads.json` → `display.enabled:false`; `slot()` returns nothing), so catalogue, title and TV pages stay clean. Section 2 (AdSense display) is optional and only matters if you later set `display.enabled:true`. The critical path is §3 (Ad Manager/IMA or any VAST tag). Until a real VAST/Ad Manager tag is pasted into `ads.json`, house ads run in the breaks and nothing earns.
+
 ## 1. Why revenue can't start today (and what can start fastest)
 
 Every programmatic network needs three things nobody can do on your behalf: **a real domain you own**, **an account in your (or your company's) legal/tax name**, and **their review of a live site**. ManeFrame's current domain (`maneframe.tv`) is a **placeholder in `brand.json`, `robots.txt` and `ads.txt`**; it is not registered. The Contabo staging box is localhost-only.
