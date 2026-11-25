@@ -118,7 +118,7 @@ function wire() {
   $('#bpip').onclick = () => Player.pip(); $('#bcast').onclick = () => Player.cast();
   const sl = [0, 15, 30, 60]; let si = 0; $('#bsleep').onclick = () => { si = (si + 1) % sl.length; Player.sleep(sl[si]); $('#bsleep').textContent = sl[si] ? `☾ ${sl[si]}m` : '☾ Sleep'; };
   $('#bfs').onclick = () => Player.fullscreen();
-  const H = document.documentElement; if (store.get('mf.nochat', false)) H.classList.add('nochat'); $('#bchat').setAttribute('aria-pressed', String(!H.classList.contains('nochat')));
+  const H = document.documentElement; if (store.get('mf.nochat', matchMedia('(max-width:1040px)').matches)) H.classList.add('nochat'); $('#bchat').setAttribute('aria-pressed', String(!H.classList.contains('nochat')));
   const toggleChat = () => { if (curRoute === 'home') { H.classList.toggle('nochat'); store.set('mf.nochat', H.classList.contains('nochat')); $('#bchat').setAttribute('aria-pressed', String(!H.classList.contains('nochat'))); } else H.classList.toggle('chatopen'); ensureChat(); };
   $('#bchat').onclick = toggleChat; $('#cx').onclick = toggleChat;
   $('#btheater').onclick = () => { H.classList.toggle('theater'); $('#btheater').setAttribute('aria-pressed', String(H.classList.contains('theater'))); };

@@ -21,7 +21,7 @@ def disp(t, year=None):
     t = t.replace(' - ', ': ', 1) if re.match(r'^[^:]+ - [^:]+$', t) and len(t) > 30 else t
     return t[:1].upper() + t[1:]
 def norm(t): return re.sub(r'[^a-z0-9]', '', re.sub(r'^(the|a|an)\s', '', disp(t).lower()))
-STUDIO = re.compile(r'metro|mgm|goldwyn|warner|paramount|universal|columbia|rko\b|20th century|twentieth|fox\b|disney|united artists|republic pictures|monogram|selznick|arthur freed|lippert|allied artists|hal roach|rank organi', re.I)
+STUDIO = re.compile(r'metro|mgm|goldwyn|warner|paramount|universal|columbia|rko\b|20th century|twentieth|fox\b|disney|united artists|republic pictures|monogram|selznick|arthur freed|lippert|allied artists|hal roach|rank organi|famous studios|kneitel|sparber|fleischer|terrytoons|lantz|screen gems|tom and jerry|looney tunes|merrie melodies', re.I)
 JUNK = re.compile(r'^(gen x|baby boomer|millennial|boomer|silent film|public domain|pdmovies|movies?|film|video|archive|misc.*)$|^.{0,2}$', re.I)
 def subj(lst):
     out = []
@@ -43,6 +43,12 @@ def hold(i):
     if y >= 1931 and STUDIO.search(blob): return 'Studio-era title on an uploader declaration only: held until a rights review.'
     if y >= 1946 and feat: return 'Post-war feature on an uploader declaration only: held until a rights review.'
     return None
+JUNKS = re.compile(r'https?://|www\.|archive\.org|DV25|machines and players|compatibility before|file was made by|download\b|IMDb|imdb|click here|please (visit|see)|uploaded by|transferred from|dvd|vhs|torrent|subscribe|uncompressed|HD version|restored version|high-quality', re.I)
+def clean_desc(d):
+    d = re.sub(r'\s+', ' ', d or '').strip()
+    out = [x for x in re.split(r'(?<=[.!?])\s+', d) if x and not JUNKS.search(x)]
+    d = ' '.join(out).strip()
+    return d if len(d) >= 25 else ''
 keep, seen = [], {}
 rank = {'verified': 3, 'attributed': 2, 'declared': 1}
 for i in items: i['rawTitle'] = i.get('rawTitle') or i['title']; i['title'] = disp(i['rawTitle'], i.get('year'))
@@ -52,7 +58,7 @@ for i in sorted(items, key=lambda x: (-rank.get(x['tier'], 0), -(len(x.get('desc
     if r: Q.append(dict(id=i['id'], title=i['title'], reason=r)); qids.add(i['id']); continue
     k = (norm(i['title']), i.get('year'))
     if i.get('kind') == 'video' and i.get('dur', 0) >= 1200 and k in seen: Q.append(dict(id=i['id'], title=i['title'], reason=f"Duplicate of {seen[k]}")); qids.add(i['id']); continue
-    seen[k] = i['id']; i['subjects'] = subj(i.get('subjects'))
+    i['desc'] = clean_desc(i.get('desc')); seen[k] = i['id']; i['subjects'] = subj(i.get('subjects'))
     if i.get('series'): i['series'] = re.sub(r"\s+", ' ', i['series'].replace("''", '"').replace('""', '"')).strip(' "')
     keep.append(i)
 order = {i['id']: n for n, i in enumerate(items)}; keep.sort(key=lambda x: order[x['id']])
