@@ -11,3 +11,4 @@ data/new-candidates*.json
 /about/
 sitemap.xml
 data/thumbs/
+download/*.apk

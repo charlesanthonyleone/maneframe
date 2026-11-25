@@ -22,7 +22,7 @@ setInterval(() => { if (!dirty) return; dirty = false; try { fs.writeFileSync(ST
 const brand = rd('brand.json'); if (!S.theme.active) S.theme.active = brand.activeTheme || 'default';
 
 /* ---------- helpers ---------- */
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.xml': 'application/xml', '.ico': 'image/x-icon' };
+const MIME = { '.apk': 'application/vnd.android.package-archive', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.xml': 'application/xml', '.ico': 'image/x-icon' };
 const send = (res, code, body, headers = {}) => { const b = typeof body === 'string' || Buffer.isBuffer(body) ? body : JSON.stringify(body); res.writeHead(code, { 'content-type': typeof body === 'object' && !Buffer.isBuffer(body) ? 'application/json; charset=utf-8' : 'text/plain; charset=utf-8', 'cache-control': 'no-store', ...headers }); res.end(b); };
 const readBody = (req, max = 20000) => new Promise((ok, no) => { let n = 0; const ch = []; req.on('data', (c) => { n += c.length; if (n > max) { no(new Error('too large')); req.destroy(); } else ch.push(c); }); req.on('end', () => { try { ok(ch.length ? JSON.parse(Buffer.concat(ch).toString()) : {}); } catch { no(new Error('bad json')); } }); req.on('error', no); });
 const safeEq = (a, b) => { const x = Buffer.from(String(a)), y = Buffer.from(String(b)); return x.length === y.length && crypto.timingSafeEqual(x, y); };
@@ -77,14 +77,14 @@ setTimeout(() => { if (lineupDays() < 10) runCurator('startup'); }, 4000);
 /* ---------- static ---------- */
 const zcache = new Map();
 const serveStatic = (req, res, urlPath) => {
-  let p = decodeURIComponent(urlPath); if (p.endsWith('/')) p += 'index.html'; if (p === '') p = '/index.html';
+  let p = decodeURIComponent(urlPath); if (p === '/download') { res.writeHead(302, { location: '/download/' }); return res.end(); } if (p.endsWith('/')) p += 'index.html'; if (p === '') p = '/index.html';
   const full = path.normalize(path.join(ROOT, p)); if (!full.startsWith(ROOT + path.sep) && full !== ROOT) return send(res, 403, 'forbidden');
-  const rel = path.relative(ROOT, full); if (/^(api|curator|scripts|var|\.git|node_modules)(\/|$)/.test(rel) || /(^|\/)\.(env|git)/.test(rel) || /^Dockerfile|docker-compose|\.log$/.test(rel) || rel.startsWith('data/ingest') || rel.startsWith('data/new-')) return send(res, 404, 'not found');
+  const rel = path.relative(ROOT, full); if (/^(api|curator|scripts|var|firetv|\.git|node_modules)(\/|$)/.test(rel) || /(^|\/)\.(env|git)/.test(rel) || /^Dockerfile|docker-compose|\.log$/.test(rel) || rel.startsWith('data/ingest') || rel.startsWith('data/new-')) return send(res, 404, 'not found');
   fs.stat(full, (e, st) => { if (e || !st.isFile()) { if (!path.extname(p)) return serveStatic(req, res, '/index.html'); return send(res, 404, 'not found'); }
     const ext = path.extname(full); const type = MIME[ext] || 'application/octet-stream'; const etag = `W/"${st.size}-${st.mtimeMs | 0}"`;
     const cc = ext === '.html' || rel === 'sw.js' ? 'no-cache' : rel.startsWith('data/lineup/') ? 'public, max-age=60' : rel.startsWith('assets/') ? 'public, max-age=86400' : 'public, max-age=300, must-revalidate';
     if (req.headers['if-none-match'] === etag) { res.writeHead(304, { etag, 'cache-control': cc }); return res.end(); }
-    const h = { 'content-type': type, etag, 'cache-control': cc, 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' };
+    const h = { 'content-type': type, ...(ext === '.apk' ? { 'content-disposition': 'attachment; filename="ManeFrame-FireTV.apk"' } : {}), etag, 'cache-control': cc, 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' };
     const gz = /gzip/.test(req.headers['accept-encoding'] || '') && /^(text|application\/(json|javascript|xml|manifest)|image\/svg)/.test(type) && st.size > 600;
     if (!gz) { res.writeHead(200, { ...h, 'content-length': st.size }); return req.method === 'HEAD' ? res.end() : fs.createReadStream(full).pipe(res); }
     const z = zcache.get(full); if (z && z.etag === etag) { res.writeHead(200, { ...h, 'content-encoding': 'gzip', vary: 'accept-encoding', 'content-length': z.buf.length }); return req.method === 'HEAD' ? res.end() : res.end(z.buf); }
@@ -124,6 +124,7 @@ const server = http.createServer(async (req, res) => {
     if ((m = p.match(/^\/api\/chat\/([a-z0-9-]{2,24})(\/events)?$/))) {
       const cid = m[1]; if (!chanIds.has(cid)) return send(res, 404, { error: 'no such channel' });
       const cr = chatRoom(cid);
+      if (!m[2] && req.method === 'GET') { const since = +new URL(req.url, 'http://x').searchParams.get('since') || 0; return send(res, 200, { msgs: cr.msgs.filter((x) => x.id > since).slice(-60), n: cr.clients.size, last: cr.seq }); }
       if (m[2]) { if (cr.clients.size >= 400) return send(res, 503, { error: 'room full' }); res.writeHead(200, { 'content-type': 'text/event-stream', 'cache-control': 'no-store', connection: 'keep-alive', 'x-accel-buffering': 'no' }); const c = { res }; cr.clients.add(c); res.write(`data: ${JSON.stringify({ type: 'init', msgs: cr.msgs.slice(-40), n: cr.clients.size })}\n\n`); chatBcast(cr, { type: 'n', n: cr.clients.size }); const ka = setInterval(() => { try { res.write(': k\n\n'); } catch { } }, 25000); req.on('close', () => { clearInterval(ka); cr.clients.delete(c); chatBcast(cr, { type: 'n', n: cr.clients.size }); }); return; }
       if (post) { const b = await readBody(req, 800); const d = dev(b.dev); const text = clean(b.text, 200).replace(/\s+/g, ' '); const name = clean(b.name, 20).replace(/[^\w\- ]/g, '').trim() || 'Viewer';
         if (!d || !text) return send(res, 400, { error: 'empty' });

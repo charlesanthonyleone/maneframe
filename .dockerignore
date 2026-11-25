@@ -9,3 +9,5 @@ about
 *.log
 data/new-candidates*.json
 __pycache__
+firetv/build
+firetv/out

@@ -1,0 +1,13 @@
+# Optional: a Cloudflare *quick* tunnel (no account, no DNS) giving ManeFrame a temporary public https URL for the Fire TV app.
+# Use:  docker compose -f docker-compose.yml -f docker-compose.tunnel.yml up -d tunnel   then   docker logs maneframe-tunnel 2>&1 | grep trycloudflare
+# The URL changes whenever this container is recreated. For a permanent address use a named tunnel or a DNS record + reverse proxy, then rebuild the APK (firetv/build.sh <url>).
+services:
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    container_name: maneframe-tunnel
+    restart: unless-stopped
+    command: tunnel --no-autoupdate --url http://maneframe:8080
+    depends_on: [maneframe]
+    cpus: "0.25"
+    mem_limit: 128m
+    logging: { driver: json-file, options: { max-size: "5m", max-file: "2" } }
