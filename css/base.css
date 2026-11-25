@@ -1,7 +1,7 @@
 [hidden]{display:none!important}
 :root{--bg0:#040913;--bg1:#07101f;--bg2:#0b1a33;--panel:rgba(10,22,44,.72);--panel2:rgba(14,30,58,.82);--line:rgba(217,180,69,.28);--line2:rgba(217,180,69,.55);--gold:#D9B445;--gold-hi:#FBEFB5;--gold-lo:#7C5A12;--ocean:#2E86C1;--ocean-deep:#12335e;--ink:#F4EBD7;--ink2:#B9C2D6;--ink3:#7C88A3;--accent:#D9B445;--live:#E5484D;--ok:#4CC38A;--ch:#D9B445;--glow:1;--vignette:.55;--chat-w:380px;--r:14px;--serif:'Cormorant Garamond','Iowan Old Style','Palatino Linotype',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--hdr:62px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-variant-numeric:lining-nums;margin:0;background:var(--bg0);color:var(--ink);font:500 15px/1.5 var(--sans);min-height:100vh;}
+body{margin:0;background:var(--bg0);color:var(--ink);font:500 15px/1.5 var(--sans);min-height:100vh;}
 #sky{position:fixed;inset:0;z-index:-3;width:100%;height:100%}
 .veil{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,transparent 30%,rgba(2,5,12,calc(var(--vignette)*1.1)) 100%),linear-gradient(180deg,rgba(4,9,19,.55),rgba(4,9,19,.78) 40%,rgba(4,9,19,.9))}
 a{color:var(--gold-hi);text-decoration:none}a:hover{text-decoration:underline}
@@ -78,3 +78,4 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:.00
 @media (max-width:1040px){.burger{display:flex}.nav{position:absolute;left:0;right:0;top:var(--hdr);flex-direction:column;align-items:stretch;background:rgba(4,9,19,.98);border-bottom:1px solid var(--line);padding:10px 16px 16px;display:none;margin:0;max-height:calc(100vh - var(--hdr));overflow:auto}.nav.open{display:flex}.nav>a,.ddb{padding:12px 10px;width:100%;justify-content:space-between}.ddp{position:static;min-width:0;width:100%!important;margin-top:4px;box-shadow:none;max-height:50vh}.ddc{grid-template-columns:1fr}.search{display:none}.clockchip{display:none}.top{padding:0 14px;gap:10px}}
 @media (max-width:640px){.wm{font-size:23px}.acct .who{display:none}.house{grid-template-columns:auto 1fr;grid-template-areas:"c k" "c t" "b b" "cta cta";padding:12px 14px}.house .hc{justify-self:start;margin-top:6px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+*{font-feature-settings:"lnum" 1!important}
