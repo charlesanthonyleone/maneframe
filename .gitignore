@@ -1,5 +1,4 @@
 node_modules/
-data/lineup/
 data/*.log
 data/new-candidates*.json
 .env
@@ -14,3 +13,4 @@ data/thumbs/
 download/*.apk
 __pycache__/
 *.pyc
+_site/

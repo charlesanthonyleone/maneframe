@@ -1,0 +1,49 @@
+name: Deploy ManeFrame to GitHub Pages
+# Static ManeFrame: the TV, the catalogue, the guide, the achievements. The live API (chat, votes, watch parties, leaderboards) is not on Pages.
+# Every night the curator extends the published lineup (append-only: a day viewers already saw never changes), the guard
+# refuses any quarantined or declared title, the lineup is committed back, and the site is rebuilt.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '35 5 * * *'   # 12:35 AM Eastern (standard time)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Extend lineup (21 days ahead) and prune old days
+        run: |
+          node curator/build-lineup.mjs extend 21
+          today=$(TZ=America/New_York date +%F); cutoff=$(TZ=America/New_York date -d "$today -3 days" +%F)
+          for f in data/lineup/20??-??-??.json; do d=$(basename "$f" .json); if [[ "$d" < "$cutoff" ]]; then rm -rf "$f" "data/lineup/$d"; fi; done
+      - name: Lineup guard
+        run: node scripts/lineup_guard.mjs
+      - name: Commit lineup
+        run: |
+          git config user.name "ManeFrame curator"; git config user.email "curator@users.noreply.github.com"
+          git add -A data/lineup
+          if ! git diff --cached --quiet; then git commit -m "curator: extend lineup [skip ci]" && git push; fi
+      - name: Build Pages bundle
+        env:
+          MF_BASE: /${{ github.event.repository.name }}
+          MF_ORIGIN: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: node scripts/pages-build.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: deployment
+        uses: actions/deploy-pages@v4
