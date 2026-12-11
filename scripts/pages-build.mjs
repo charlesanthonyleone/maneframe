@@ -11,7 +11,8 @@ const BASE = (process.env.MF_BASE ?? '/maneframe').replace(/\/$/, ''); const ORI
 execFileSync('node', [path.join(R, 'scripts/gen-static.mjs')], { cwd: R, stdio: 'inherit', env: { ...process.env, MF_ORIGIN: ORIGIN } });
 fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync(OUT, { recursive: true });
 const SKIP = new Set(['.git', '.github', '_site', 'node_modules', 'api', 'curator', 'scripts', 'docs', 'firetv', 'Dockerfile', 'docker-compose.yml', 'docker-compose.tunnel.yml', 'README.md', '.gitignore', '.dockerignore']);
-const skipFile = (rel) => /\.(log|pid|apk)$/.test(rel) || /^data\/new-candidates/.test(rel) || /^data\/(ingest-extra|ingest-midnight)\.json$/.test(rel) || rel === 'data/lineup/state.json';
+const QUAR = new Set(JSON.parse(fs.readFileSync(path.join(R, 'data/quarantine.json'), 'utf8')).map((x) => x.id));
+const skipFile = (rel) => (/^data\/thumbs\/.+\.(jpg|webp|png)$/.test(rel) && QUAR.has(path.basename(rel).replace(/\.(jpg|webp|png)$/, ''))) || /\.(log|pid|apk)$/.test(rel) || /^data\/new-candidates/.test(rel) || /^data\/(ingest-extra|ingest-midnight)\.json$/.test(rel) || rel === 'data/lineup/state.json';
 const copy = (src, dst, rel = '') => { for (const e of fs.readdirSync(src, { withFileTypes: true })) { const r = rel ? rel + '/' + e.name : e.name; if (!rel && SKIP.has(e.name)) continue; if (e.isDirectory()) { fs.mkdirSync(path.join(dst, e.name), { recursive: true }); copy(path.join(src, e.name), path.join(dst, e.name), r); } else if (!skipFile(r)) fs.copyFileSync(path.join(src, e.name), path.join(dst, e.name)); } };
 copy(R, OUT);
 // 2. prefix root-absolute references

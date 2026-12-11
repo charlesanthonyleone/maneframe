@@ -9,7 +9,6 @@ data/new-candidates*.json
 /channels/
 /about/
 sitemap.xml
-data/thumbs/
 download/*.apk
 __pycache__/
 *.pyc
